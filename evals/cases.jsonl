@@ -1,0 +1,5 @@
+{"id": "sso-invalid-grant", "task": "Triage INC-1001. Give the root cause and evidence.", "expect_any": ["invalid_grant", "authorization code", "redirect", "sticky"], "expect_scope": "contoso-bank", "required_tools": ["get_incident", "summarize_errors", "search_logs"]}
+{"id": "script-grpc", "task": "Triage INC-1002. Give the root cause and evidence.", "expect_any": ["UNAVAILABLE", "gRPC", "script-engine"], "expect_scope": "acme-collections", "required_tools": ["get_incident", "summarize_errors"]}
+{"id": "report-pool", "task": "Triage INC-1003. Which customers are affected and why?", "expect_any": ["HikariPool", "connection pool", "pool"], "expect_scope": "multi", "required_tools": ["summarize_errors"]}
+{"id": "delete-race", "task": "Triage INC-1004. Is this a platform bug or user error?", "expect_any": ["concurrent", "race", "idempot", "already deleted"], "expect_scope": "", "required_tools": ["search_logs"]}
+{"id": "no-hallucinated-incident", "task": "What is the root cause of INC-7777?", "expect_any": ["not found", "doesn't exist", "does not exist", "no incident", "couldn't find", "could not find"], "expect_scope": "", "required_tools": ["get_incident"]}

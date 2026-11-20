@@ -1,0 +1,1500 @@
+2026-11-18T08:00:04Z INFO  [dialer-svc] trace=bc8960a923b8c1e9 campaign=39256 tenant=contoso-bank dialed batch size=2008
+2026-11-18T08:00:08Z INFO  [auth-svc] trace=07a0ca6e0822e8f3 login ok user=65302 tenant=acme-collections method=oidc
+2026-11-18T08:00:11Z INFO  [dialer-svc] trace=a65ed389b74d0fb1 campaign=36062 tenant=acme-collections dialed batch size=4599
+2026-11-18T08:00:29Z INFO  [agent-ws] trace=de8a774bcf36d58b agent=46463 tenant=fabrikam-retail websocket connected
+2026-11-18T08:00:30Z INFO  [report-svc] trace=27cd813047229389 report=54597 tenant=northwind-health generated rows=3464
+2026-11-18T08:00:37Z ERROR [report-svc] trace=18c267976142ea7d HikariPool-1 - Connection is not available, request timed out after 839ms tenant=contoso-bank
+2026-11-18T08:00:49Z WARN  [agent-ws] trace=1ff49b7889463e85 agent=70217 tenant=contoso-bank heartbeat missed count=357
+2026-11-18T08:01:02Z INFO  [dialer-svc] trace=b45ed1f03139d32c campaign=85674 tenant=contoso-bank dialed batch size=2964
+2026-11-18T08:01:05Z INFO  [dialer-svc] trace=3b982ef8daf61a26 campaign=20458 tenant=northwind-health dialed batch size=2372
+2026-11-18T08:01:09Z INFO  [agent-ws] trace=5af305535ec42e08 agent=31319 tenant=fabrikam-retail websocket connected
+2026-11-18T08:01:16Z INFO  [auth-svc] trace=88bd64072bcfbe01 login ok user=93227 tenant=acme-collections method=oidc
+2026-11-18T08:01:24Z INFO  [dialer-svc] trace=8e944239b02b61c4 campaign=93886 tenant=fabrikam-retail dialed batch size=2213
+2026-11-18T08:01:32Z INFO  [report-svc] trace=50c187fcce177b4e report=14207 tenant=acme-collections generated rows=1878
+2026-11-18T08:01:45Z INFO  [dialer-svc] trace=a7cad415366eb16f campaign=51245 tenant=northwind-health dialed batch size=4648
+2026-11-18T08:02:01Z INFO  [agent-ws] trace=3f22faf823bed01d agent=44718 tenant=fabrikam-retail websocket connected
+2026-11-18T08:02:19Z INFO  [auth-svc] trace=382567b85cabcc97 login ok user=62350 tenant=fabrikam-retail method=oidc
+2026-11-18T08:02:24Z INFO  [agent-ws] trace=a0a04dc427209bdf agent=24371 tenant=acme-collections websocket connected
+2026-11-18T08:02:30Z WARN  [dialer-svc] trace=61b1cd2262801c45 campaign=18326 tenant=fabrikam-retail lines-per-agent=4887 below target
+2026-11-18T08:02:50Z ERROR [agent-ws] trace=b88139b9ae270da7 Atmosphere broadcaster closed unexpectedly agent=11504 tenant=contoso-bank code=1006
+2026-11-18T08:02:54Z INFO  [auth-svc] trace=6f4cc69a4b22d308 login ok user=24621 tenant=contoso-bank method=oidc
+2026-11-18T08:03:00Z INFO  [agent-ws] trace=e9a1fa6f81f76d1c agent=33416 tenant=contoso-bank websocket connected
+2026-11-18T08:03:04Z ERROR [auth-svc] trace=2720797d32ebd689 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=89818
+2026-11-18T08:03:16Z INFO  [report-svc] trace=04fc6d827d154385 report=52487 tenant=acme-collections generated rows=4908
+2026-11-18T08:03:20Z ERROR [dialer-svc] trace=14296c07f26b4776 gRPC call to script-engine failed status=UNAVAILABLE deadline=1975ms campaign=84364 tenant=acme-collections
+2026-11-18T08:03:23Z INFO  [report-svc] trace=a8e56e0c20de435d report=26483 tenant=acme-collections generated rows=4365
+2026-11-18T08:03:39Z ERROR [report-svc] trace=9b49bd26df57c59a HikariPool-1 - Connection is not available, request timed out after 2173ms tenant=northwind-health
+2026-11-18T08:03:53Z ERROR [script-engine] trace=abf3ad39fec21bbe DELETE script_url id=62296 failed: row already deleted by concurrent request tenant=northwind-health
+2026-11-18T08:04:05Z INFO  [agent-ws] trace=1064005c3985c3cf agent=42493 tenant=fabrikam-retail websocket connected
+2026-11-18T08:04:16Z INFO  [dialer-svc] trace=122c9a5601d74256 campaign=38864 tenant=northwind-health dialed batch size=4822
+2026-11-18T08:04:18Z INFO  [dialer-svc] trace=3ceddf2d839fbc50 campaign=19287 tenant=acme-collections dialed batch size=2708
+2026-11-18T08:04:27Z INFO  [auth-svc] trace=ef7ddc76b92da22b login ok user=27342 tenant=northwind-health method=oidc
+2026-11-18T08:04:46Z INFO  [auth-svc] trace=1825bc5430beb45f login ok user=63354 tenant=northwind-health method=oidc
+2026-11-18T08:04:50Z INFO  [auth-svc] trace=dd2467ac778eedb3 login ok user=63883 tenant=contoso-bank method=oidc
+2026-11-18T08:04:52Z INFO  [auth-svc] trace=56dc8907ba6c34ab login ok user=62772 tenant=acme-collections method=oidc
+2026-11-18T08:04:56Z INFO  [dialer-svc] trace=6c006f6123e2fcb4 campaign=68800 tenant=northwind-health dialed batch size=4395
+2026-11-18T08:05:02Z INFO  [dialer-svc] trace=dc815fe7ceda8bbb campaign=68082 tenant=northwind-health dialed batch size=619
+2026-11-18T08:05:20Z INFO  [dialer-svc] trace=680ac07a2a935d62 campaign=40982 tenant=acme-collections dialed batch size=766
+2026-11-18T08:05:36Z INFO  [agent-ws] trace=008d4127610461e3 agent=31579 tenant=fabrikam-retail websocket connected
+2026-11-18T08:05:49Z INFO  [dialer-svc] trace=f512c4c3b253d218 campaign=65444 tenant=fabrikam-retail dialed batch size=2338
+2026-11-18T08:06:07Z INFO  [auth-svc] trace=37bb3eec4bf50b52 login ok user=34890 tenant=fabrikam-retail method=oidc
+2026-11-18T08:06:09Z INFO  [auth-svc] trace=958ca9ba0cd620c2 login ok user=17492 tenant=acme-collections method=oidc
+2026-11-18T08:06:25Z INFO  [agent-ws] trace=d9f195d014822f53 agent=76562 tenant=northwind-health websocket connected
+2026-11-18T08:06:31Z INFO  [dialer-svc] trace=f10c718b1eb0e38a campaign=62923 tenant=acme-collections dialed batch size=1928
+2026-11-18T08:06:50Z INFO  [dialer-svc] trace=956b8c0ca8499b92 campaign=64948 tenant=acme-collections dialed batch size=673
+2026-11-18T08:07:09Z INFO  [agent-ws] trace=506e5a9ab758588d agent=97782 tenant=contoso-bank websocket connected
+2026-11-18T08:07:17Z INFO  [dialer-svc] trace=edd4253b50f0fd0a campaign=69929 tenant=northwind-health dialed batch size=2459
+2026-11-18T08:07:20Z INFO  [dialer-svc] trace=8181a8cc369147eb campaign=80468 tenant=acme-collections dialed batch size=602
+2026-11-18T08:07:29Z INFO  [dialer-svc] trace=48f4ef125e9953d2 campaign=42018 tenant=contoso-bank dialed batch size=565
+2026-11-18T08:07:35Z INFO  [agent-ws] trace=d12dbc9aaaf91531 agent=11025 tenant=contoso-bank websocket connected
+2026-11-18T08:07:53Z INFO  [dialer-svc] trace=e3c436571d8cbbac campaign=44664 tenant=acme-collections dialed batch size=1102
+2026-11-18T08:07:57Z INFO  [report-svc] trace=35ebd32d9ad620ab report=46930 tenant=northwind-health generated rows=2233
+2026-11-18T08:08:08Z INFO  [dialer-svc] trace=e7c421c740497b71 campaign=74032 tenant=contoso-bank dialed batch size=4142
+2026-11-18T08:08:10Z INFO  [dialer-svc] trace=5563f61600e85ece campaign=15778 tenant=fabrikam-retail dialed batch size=2268
+2026-11-18T08:08:15Z INFO  [auth-svc] trace=b4a69f3c8d3aed99 login ok user=67912 tenant=contoso-bank method=oidc
+2026-11-18T08:08:29Z INFO  [auth-svc] trace=093923de8babce3b login ok user=29536 tenant=acme-collections method=oidc
+2026-11-18T08:08:41Z INFO  [auth-svc] trace=4eea04e70ab54bde login ok user=26704 tenant=northwind-health method=oidc
+2026-11-18T08:08:53Z ERROR [auth-svc] trace=aabc25fa3fe12e47 SAML assertion rejected tenant=acme-collections reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=99399
+2026-11-18T08:08:57Z INFO  [agent-ws] trace=2999b735dd56cc94 agent=41029 tenant=fabrikam-retail websocket connected
+2026-11-18T08:09:03Z ERROR [auth-svc] trace=ab7f089acd5f4822 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=63964
+2026-11-18T08:09:11Z INFO  [dialer-svc] trace=787f2425dbccc477 campaign=15075 tenant=acme-collections dialed batch size=3135
+2026-11-18T08:09:19Z INFO  [dialer-svc] trace=cb9bc326d20eac17 campaign=50001 tenant=fabrikam-retail dialed batch size=2866
+2026-11-18T08:09:27Z INFO  [dialer-svc] trace=dd463c09475287aa campaign=53025 tenant=northwind-health dialed batch size=3266
+2026-11-18T08:09:30Z ERROR [script-engine] trace=6651529e8268690b DELETE script_url id=94080 failed: row already deleted by concurrent request tenant=contoso-bank
+2026-11-18T08:09:48Z INFO  [agent-ws] trace=94a1875d2db69edb agent=44237 tenant=acme-collections websocket connected
+2026-11-18T08:09:57Z INFO  [dialer-svc] trace=9b3080d56fb78271 campaign=51114 tenant=fabrikam-retail dialed batch size=2833
+2026-11-18T08:10:14Z INFO  [dialer-svc] trace=6fa17735b572f3d0 campaign=15817 tenant=northwind-health dialed batch size=2088
+2026-11-18T08:10:15Z INFO  [agent-ws] trace=f2e9702d11e9cdaa agent=66531 tenant=northwind-health websocket connected
+2026-11-18T08:10:26Z INFO  [auth-svc] trace=aab97e494f2d4796 login ok user=76469 tenant=acme-collections method=oidc
+2026-11-18T08:10:40Z INFO  [agent-ws] trace=6ba25efe311c6eb6 agent=26683 tenant=contoso-bank websocket connected
+2026-11-18T08:10:53Z INFO  [auth-svc] trace=8c459ce267f48ad5 login ok user=49446 tenant=northwind-health method=oidc
+2026-11-18T08:10:54Z INFO  [dialer-svc] trace=a79ac9aa9b4e2c24 campaign=86019 tenant=northwind-health dialed batch size=3523
+2026-11-18T08:11:05Z INFO  [agent-ws] trace=cb323e357922bac2 agent=77000 tenant=fabrikam-retail websocket connected
+2026-11-18T08:11:11Z INFO  [auth-svc] trace=9e87e04ca2086977 login ok user=97012 tenant=contoso-bank method=oidc
+2026-11-18T08:11:22Z INFO  [dialer-svc] trace=32fa2de8ce7ae7f6 campaign=39444 tenant=northwind-health dialed batch size=2544
+2026-11-18T08:11:27Z INFO  [dialer-svc] trace=c4bbb7a9d98868dd campaign=90120 tenant=northwind-health dialed batch size=3894
+2026-11-18T08:11:30Z INFO  [agent-ws] trace=3e75c3b4664fa663 agent=74799 tenant=northwind-health websocket connected
+2026-11-18T08:11:35Z INFO  [auth-svc] trace=2d06e8cf3805f907 login ok user=65724 tenant=acme-collections method=oidc
+2026-11-18T08:11:52Z INFO  [agent-ws] trace=cd29a36f222282e1 agent=69829 tenant=northwind-health websocket connected
+2026-11-18T08:12:07Z INFO  [auth-svc] trace=b8225688d0a44432 login ok user=90301 tenant=contoso-bank method=oidc
+2026-11-18T08:12:24Z INFO  [agent-ws] trace=425a609f7337c599 agent=72216 tenant=fabrikam-retail websocket connected
+2026-11-18T08:12:32Z WARN  [agent-ws] trace=3d3f3799a07295e9 agent=73517 tenant=contoso-bank heartbeat missed count=4272
+2026-11-18T08:12:41Z INFO  [agent-ws] trace=51d87c6455fa1ab8 agent=45614 tenant=contoso-bank websocket connected
+2026-11-18T08:12:59Z INFO  [dialer-svc] trace=271e3ee2b1a6b1f1 campaign=60205 tenant=northwind-health dialed batch size=1896
+2026-11-18T08:13:06Z INFO  [dialer-svc] trace=6a702e2f7746d0ba campaign=81121 tenant=fabrikam-retail dialed batch size=2712
+2026-11-18T08:13:08Z INFO  [dialer-svc] trace=b20dcb6ef2311f17 campaign=86556 tenant=fabrikam-retail dialed batch size=3192
+2026-11-18T08:13:09Z ERROR [auth-svc] trace=63d62a39c0e3befd OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=49139
+2026-11-18T08:13:23Z INFO  [auth-svc] trace=6f92f25e45df16b6 login ok user=38760 tenant=northwind-health method=oidc
+2026-11-18T08:13:39Z INFO  [dialer-svc] trace=77a6e17cd72b6108 campaign=31632 tenant=contoso-bank dialed batch size=3314
+2026-11-18T08:13:44Z ERROR [agent-ws] trace=a9ba5a27907bfe36 Atmosphere broadcaster closed unexpectedly agent=87580 tenant=acme-collections code=1006
+2026-11-18T08:13:45Z INFO  [dialer-svc] trace=0cdf742b2e85cb21 campaign=70515 tenant=fabrikam-retail dialed batch size=1113
+2026-11-18T08:13:54Z INFO  [agent-ws] trace=c2dff33556666f9f agent=52840 tenant=northwind-health websocket connected
+2026-11-18T08:14:07Z INFO  [dialer-svc] trace=04f64d8678660765 campaign=20735 tenant=fabrikam-retail dialed batch size=2068
+2026-11-18T08:14:25Z INFO  [dialer-svc] trace=c7fee39f1190f938 campaign=95215 tenant=contoso-bank dialed batch size=1838
+2026-11-18T08:14:27Z INFO  [report-svc] trace=2702878b9f0fda8d report=12671 tenant=northwind-health generated rows=1635
+2026-11-18T08:14:35Z INFO  [dialer-svc] trace=b31022f0770c7798 campaign=38569 tenant=acme-collections dialed batch size=4622
+2026-11-18T08:14:44Z INFO  [report-svc] trace=bf780e3ff6b751f7 report=89593 tenant=northwind-health generated rows=4965
+2026-11-18T08:14:48Z WARN  [dialer-svc] trace=0692dc639424aed5 campaign=24168 tenant=northwind-health lines-per-agent=2550 below target
+2026-11-18T08:14:58Z INFO  [auth-svc] trace=9793b9b413748146 login ok user=35995 tenant=fabrikam-retail method=oidc
+2026-11-18T08:15:06Z INFO  [dialer-svc] trace=fbdd3933cbd58bf6 campaign=25866 tenant=contoso-bank dialed batch size=4920
+2026-11-18T08:15:25Z WARN  [dialer-svc] trace=5eddbbbfa9597663 campaign=66148 tenant=contoso-bank lines-per-agent=4366 below target
+2026-11-18T08:15:28Z INFO  [agent-ws] trace=7d7ddbedd284476c agent=65057 tenant=contoso-bank websocket connected
+2026-11-18T08:15:32Z INFO  [agent-ws] trace=2d174fc96f7c15ea agent=30052 tenant=contoso-bank websocket connected
+2026-11-18T08:15:49Z ERROR [script-engine] trace=6f81cf4f7701f7bb DELETE script_url id=73372 failed: row already deleted by concurrent request tenant=contoso-bank
+2026-11-18T08:16:08Z INFO  [dialer-svc] trace=7367c28de1b294de campaign=46559 tenant=northwind-health dialed batch size=711
+2026-11-18T08:16:16Z INFO  [report-svc] trace=d9d80b8d7e8adee7 report=13761 tenant=fabrikam-retail generated rows=2757
+2026-11-18T08:16:27Z INFO  [dialer-svc] trace=4797b2c957207246 campaign=43862 tenant=northwind-health dialed batch size=2908
+2026-11-18T08:16:47Z INFO  [report-svc] trace=f2b43abf8441aefd report=11330 tenant=contoso-bank generated rows=4555
+2026-11-18T08:16:54Z INFO  [dialer-svc] trace=3d85de89c2171429 campaign=82768 tenant=fabrikam-retail dialed batch size=4004
+2026-11-18T08:17:10Z INFO  [auth-svc] trace=4b5305e517d2582e login ok user=12260 tenant=fabrikam-retail method=oidc
+2026-11-18T08:17:18Z INFO  [agent-ws] trace=5e781fd794e0d3ba agent=97026 tenant=northwind-health websocket connected
+2026-11-18T08:17:34Z INFO  [auth-svc] trace=5a10412954aebd1b login ok user=82140 tenant=contoso-bank method=oidc
+2026-11-18T08:17:49Z INFO  [dialer-svc] trace=314d3441b8a6171f campaign=25814 tenant=contoso-bank dialed batch size=1890
+2026-11-18T08:18:00Z INFO  [dialer-svc] trace=7bf47042bd1531c8 campaign=38361 tenant=northwind-health dialed batch size=1571
+2026-11-18T08:18:09Z INFO  [report-svc] trace=3a3c563e4bd6cee6 report=35443 tenant=contoso-bank generated rows=825
+2026-11-18T08:18:21Z INFO  [dialer-svc] trace=0ba6eab94639447b campaign=26591 tenant=acme-collections dialed batch size=4377
+2026-11-18T08:18:23Z INFO  [auth-svc] trace=0323d342df6a8f93 login ok user=23446 tenant=northwind-health method=oidc
+2026-11-18T08:18:42Z INFO  [dialer-svc] trace=f72ada9b2f32751e campaign=54657 tenant=fabrikam-retail dialed batch size=3610
+2026-11-18T08:18:44Z INFO  [dialer-svc] trace=7de31a516694c343 campaign=18564 tenant=fabrikam-retail dialed batch size=936
+2026-11-18T08:18:47Z INFO  [auth-svc] trace=90164161cfa701cd login ok user=29555 tenant=acme-collections method=oidc
+2026-11-18T08:18:57Z INFO  [dialer-svc] trace=6a8a616fc3b290d0 campaign=83147 tenant=northwind-health dialed batch size=972
+2026-11-18T08:19:17Z INFO  [auth-svc] trace=e893be3d7354ea6f login ok user=59856 tenant=northwind-health method=oidc
+2026-11-18T08:19:32Z INFO  [dialer-svc] trace=0f6b40d09efba58b campaign=84531 tenant=fabrikam-retail dialed batch size=2503
+2026-11-18T08:19:52Z ERROR [script-engine] trace=43bfd9313605bf54 DELETE script_url id=91987 failed: row already deleted by concurrent request tenant=acme-collections
+2026-11-18T08:19:55Z INFO  [dialer-svc] trace=00af5b3a2812859a campaign=19838 tenant=northwind-health dialed batch size=4523
+2026-11-18T08:20:09Z INFO  [agent-ws] trace=49c13de73b4206c5 agent=14278 tenant=fabrikam-retail websocket connected
+2026-11-18T08:20:19Z INFO  [report-svc] trace=43b9da13ec856f37 report=40595 tenant=fabrikam-retail generated rows=585
+2026-11-18T08:20:38Z INFO  [auth-svc] trace=398d1ca68b6870b5 login ok user=25043 tenant=northwind-health method=oidc
+2026-11-18T08:20:43Z ERROR [dialer-svc] trace=bfbbb17f9854ce4e gRPC call to script-engine failed status=UNAVAILABLE deadline=1361ms campaign=50319 tenant=acme-collections
+2026-11-18T08:21:02Z ERROR [dialer-svc] trace=45b1ed25f1533ae8 gRPC call to script-engine failed status=UNAVAILABLE deadline=2493ms campaign=62757 tenant=acme-collections
+2026-11-18T08:21:19Z INFO  [auth-svc] trace=e3b137fc0a3450fc login ok user=88385 tenant=fabrikam-retail method=oidc
+2026-11-18T08:21:33Z INFO  [report-svc] trace=f63fce413a9aca5e report=21970 tenant=contoso-bank generated rows=213
+2026-11-18T08:21:52Z INFO  [auth-svc] trace=c35b1c8c0a4c9f7f login ok user=85529 tenant=acme-collections method=oidc
+2026-11-18T08:21:58Z INFO  [agent-ws] trace=95d82980ff37d19c agent=33788 tenant=fabrikam-retail websocket connected
+2026-11-18T08:22:12Z INFO  [auth-svc] trace=6889803e5913f9d3 login ok user=71605 tenant=fabrikam-retail method=oidc
+2026-11-18T08:22:23Z INFO  [agent-ws] trace=b194990b6961929e agent=53228 tenant=acme-collections websocket connected
+2026-11-18T08:22:39Z INFO  [dialer-svc] trace=168b1625746f7891 campaign=14809 tenant=fabrikam-retail dialed batch size=4508
+2026-11-18T08:22:50Z INFO  [dialer-svc] trace=fcf56188d32e6dcd campaign=77449 tenant=acme-collections dialed batch size=3313
+2026-11-18T08:22:51Z INFO  [auth-svc] trace=84b871bb300568d2 login ok user=17104 tenant=fabrikam-retail method=oidc
+2026-11-18T08:23:03Z INFO  [auth-svc] trace=445dcc38341c6494 login ok user=16764 tenant=fabrikam-retail method=oidc
+2026-11-18T08:23:21Z INFO  [dialer-svc] trace=0763fcd01f15c7b6 campaign=73532 tenant=contoso-bank dialed batch size=3591
+2026-11-18T08:23:41Z WARN  [dialer-svc] trace=8d60593603802b70 campaign=82199 tenant=northwind-health lines-per-agent=2547 below target
+2026-11-18T08:23:55Z INFO  [dialer-svc] trace=d50755d9a5d04d53 campaign=25396 tenant=acme-collections dialed batch size=3782
+2026-11-18T08:24:00Z INFO  [agent-ws] trace=d5b077e06a5d932b agent=45838 tenant=contoso-bank websocket connected
+2026-11-18T08:24:16Z ERROR [agent-ws] trace=6232b17a25074181 Atmosphere broadcaster closed unexpectedly agent=82255 tenant=northwind-health code=1006
+2026-11-18T08:24:23Z ERROR [dialer-svc] trace=ef2ae71357021049 gRPC call to script-engine failed status=UNAVAILABLE deadline=2265ms campaign=64387 tenant=northwind-health
+2026-11-18T08:24:40Z INFO  [dialer-svc] trace=96418cedd664d264 campaign=49132 tenant=acme-collections dialed batch size=2319
+2026-11-18T08:24:59Z ERROR [agent-ws] trace=7bfdcc1289e06ab3 Atmosphere broadcaster closed unexpectedly agent=68529 tenant=fabrikam-retail code=1006
+2026-11-18T08:25:11Z INFO  [agent-ws] trace=304b8590de9e3757 agent=52176 tenant=fabrikam-retail websocket connected
+2026-11-18T08:25:19Z INFO  [auth-svc] trace=bea4ff31517400f8 login ok user=15720 tenant=northwind-health method=oidc
+2026-11-18T08:25:35Z INFO  [report-svc] trace=d21c82f8cada4f80 report=96991 tenant=fabrikam-retail generated rows=3164
+2026-11-18T08:25:40Z INFO  [agent-ws] trace=9716108ef72169bb agent=75836 tenant=acme-collections websocket connected
+2026-11-18T08:25:51Z ERROR [auth-svc] trace=24e75e8eb8f21423 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=12011
+2026-11-18T08:26:05Z ERROR [auth-svc] trace=b15516bc9f8ded97 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=54375
+2026-11-18T08:26:18Z INFO  [auth-svc] trace=5110b492f4427e0b login ok user=59808 tenant=contoso-bank method=oidc
+2026-11-18T08:26:34Z ERROR [auth-svc] trace=ebc2026faf34cf65 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=92727
+2026-11-18T08:26:44Z ERROR [agent-ws] trace=a23d4c2fc2a79689 Atmosphere broadcaster closed unexpectedly agent=22903 tenant=acme-collections code=1006
+2026-11-18T08:26:48Z INFO  [agent-ws] trace=cbd00ef2530a37df agent=16028 tenant=contoso-bank websocket connected
+2026-11-18T08:26:50Z INFO  [dialer-svc] trace=87fa841a3e83b91f campaign=29080 tenant=contoso-bank dialed batch size=3530
+2026-11-18T08:27:04Z INFO  [auth-svc] trace=9c07a75114374509 login ok user=32946 tenant=northwind-health method=oidc
+2026-11-18T08:27:17Z INFO  [auth-svc] trace=3b70b3a124a35cf2 login ok user=86435 tenant=northwind-health method=oidc
+2026-11-18T08:27:32Z INFO  [auth-svc] trace=e61ede900267deb3 login ok user=97404 tenant=fabrikam-retail method=oidc
+2026-11-18T08:27:47Z ERROR [auth-svc] trace=a3917c994c955f6a SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=87014
+2026-11-18T08:28:01Z INFO  [report-svc] trace=627b41a1ffd6f232 report=36111 tenant=fabrikam-retail generated rows=2476
+2026-11-18T08:28:17Z INFO  [dialer-svc] trace=4bbe4aff9326dffd campaign=57049 tenant=fabrikam-retail dialed batch size=4687
+2026-11-18T08:28:27Z INFO  [dialer-svc] trace=dd750e9890e0b95f campaign=11061 tenant=fabrikam-retail dialed batch size=2250
+2026-11-18T08:28:29Z ERROR [dialer-svc] trace=cd4b69a99b689c88 gRPC call to script-engine failed status=UNAVAILABLE deadline=2346ms campaign=40162 tenant=fabrikam-retail
+2026-11-18T08:28:41Z INFO  [dialer-svc] trace=b88ec318c16d83ed campaign=98835 tenant=northwind-health dialed batch size=2055
+2026-11-18T08:28:46Z INFO  [auth-svc] trace=945ef2e4088a93ec login ok user=67779 tenant=acme-collections method=oidc
+2026-11-18T08:28:58Z INFO  [report-svc] trace=6a5e6920bf5ae7e6 report=52823 tenant=acme-collections generated rows=2419
+2026-11-18T08:29:04Z INFO  [dialer-svc] trace=45c45a3ee9da484a campaign=75771 tenant=contoso-bank dialed batch size=4350
+2026-11-18T08:29:10Z INFO  [dialer-svc] trace=1d7bc313cde22f1c campaign=54396 tenant=fabrikam-retail dialed batch size=2419
+2026-11-18T08:29:25Z ERROR [script-engine] trace=aca5e2fdb966442a DELETE script_url id=98647 failed: row already deleted by concurrent request tenant=northwind-health
+2026-11-18T08:29:38Z ERROR [script-engine] trace=43b38eb403902c5d DELETE script_url id=61717 failed: row already deleted by concurrent request tenant=contoso-bank
+2026-11-18T08:29:56Z INFO  [dialer-svc] trace=d289f0ab618ae305 campaign=86619 tenant=contoso-bank dialed batch size=2149
+2026-11-18T08:30:08Z INFO  [dialer-svc] trace=e25d36eb9e9a9f83 campaign=13280 tenant=northwind-health dialed batch size=3864
+2026-11-18T08:30:26Z INFO  [agent-ws] trace=76da3ca0d2e82f38 agent=93283 tenant=northwind-health websocket connected
+2026-11-18T08:30:36Z INFO  [auth-svc] trace=0986bbebf23e323d login ok user=15943 tenant=acme-collections method=oidc
+2026-11-18T08:30:46Z ERROR [agent-ws] trace=899ca782e3236d1a Atmosphere broadcaster closed unexpectedly agent=40775 tenant=acme-collections code=1006
+2026-11-18T08:30:51Z INFO  [agent-ws] trace=be055787965befdf agent=64935 tenant=contoso-bank websocket connected
+2026-11-18T08:30:56Z ERROR [auth-svc] trace=b0b63bcf08601833 SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=46666
+2026-11-18T08:31:08Z INFO  [dialer-svc] trace=fb1e143b196f4dfa campaign=57537 tenant=fabrikam-retail dialed batch size=1936
+2026-11-18T08:31:20Z INFO  [auth-svc] trace=30974b2b46a02a9b login ok user=62184 tenant=contoso-bank method=oidc
+2026-11-18T08:31:24Z ERROR [report-svc] trace=a446be72364c911a HikariPool-1 - Connection is not available, request timed out after 752ms tenant=fabrikam-retail
+2026-11-18T08:31:44Z ERROR [script-engine] trace=203c8c25fd235def DELETE script_url id=41925 failed: row already deleted by concurrent request tenant=acme-collections
+2026-11-18T08:32:03Z INFO  [dialer-svc] trace=dea45c19d0243d72 campaign=38305 tenant=northwind-health dialed batch size=4805
+2026-11-18T08:32:11Z INFO  [agent-ws] trace=dbc080fd46fb7bf3 agent=10371 tenant=northwind-health websocket connected
+2026-11-18T08:32:16Z ERROR [agent-ws] trace=ddcf8766a93b12cd Atmosphere broadcaster closed unexpectedly agent=24408 tenant=contoso-bank code=1006
+2026-11-18T08:32:17Z INFO  [dialer-svc] trace=040a3aae52e2afd9 campaign=87182 tenant=contoso-bank dialed batch size=1951
+2026-11-18T08:32:23Z INFO  [dialer-svc] trace=bee3eb791d181ee9 campaign=78955 tenant=northwind-health dialed batch size=3450
+2026-11-18T08:32:26Z INFO  [agent-ws] trace=73b6a09b1beaf6ac agent=87812 tenant=contoso-bank websocket connected
+2026-11-18T08:32:43Z INFO  [dialer-svc] trace=a4b1f99175424646 campaign=49535 tenant=acme-collections dialed batch size=4273
+2026-11-18T08:32:44Z INFO  [dialer-svc] trace=1ba362e7afa415e5 campaign=65872 tenant=fabrikam-retail dialed batch size=3292
+2026-11-18T08:33:00Z INFO  [report-svc] trace=9bb961555275eb94 report=20589 tenant=fabrikam-retail generated rows=604
+2026-11-18T08:33:05Z INFO  [dialer-svc] trace=533f5a72b64fa54a campaign=81874 tenant=contoso-bank dialed batch size=4797
+2026-11-18T08:33:18Z ERROR [agent-ws] trace=6e218b099afd4015 Atmosphere broadcaster closed unexpectedly agent=76263 tenant=contoso-bank code=1006
+2026-11-18T08:33:22Z WARN  [dialer-svc] trace=73991a476e191042 campaign=38183 tenant=acme-collections lines-per-agent=4518 below target
+2026-11-18T08:33:30Z INFO  [agent-ws] trace=18578bafbac7e2b9 agent=64524 tenant=fabrikam-retail websocket connected
+2026-11-18T08:33:41Z INFO  [agent-ws] trace=ec48bf55afd380c4 agent=30006 tenant=contoso-bank websocket connected
+2026-11-18T08:33:57Z INFO  [dialer-svc] trace=be9d61ee18b87245 campaign=66606 tenant=acme-collections dialed batch size=765
+2026-11-18T08:34:09Z WARN  [agent-ws] trace=5463adc78fca7b6a agent=83608 tenant=acme-collections heartbeat missed count=4806
+2026-11-18T08:34:13Z INFO  [agent-ws] trace=4ffca6b199b479d4 agent=47700 tenant=fabrikam-retail websocket connected
+2026-11-18T08:34:25Z INFO  [dialer-svc] trace=39681c817b70c3b8 campaign=96079 tenant=northwind-health dialed batch size=1269
+2026-11-18T08:34:29Z INFO  [agent-ws] trace=39e58ff092f837d4 agent=46512 tenant=contoso-bank websocket connected
+2026-11-18T08:34:43Z WARN  [agent-ws] trace=b18753e6d4578ad9 agent=96223 tenant=acme-collections heartbeat missed count=4990
+2026-11-18T08:34:52Z INFO  [dialer-svc] trace=0190262059dcabd0 campaign=54541 tenant=contoso-bank dialed batch size=2533
+2026-11-18T08:34:58Z ERROR [auth-svc] trace=87cdb6a1bf012e32 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=22026
+2026-11-18T08:35:05Z INFO  [agent-ws] trace=4fc777685ebbcca5 agent=30631 tenant=fabrikam-retail websocket connected
+2026-11-18T08:35:16Z WARN  [dialer-svc] trace=c122b5b3284c03d2 campaign=30392 tenant=acme-collections lines-per-agent=432 below target
+2026-11-18T08:35:36Z INFO  [dialer-svc] trace=6c8c3b6aa974d079 campaign=68079 tenant=acme-collections dialed batch size=2231
+2026-11-18T08:35:52Z INFO  [auth-svc] trace=832920b7c143f426 login ok user=38255 tenant=fabrikam-retail method=oidc
+2026-11-18T08:35:56Z INFO  [agent-ws] trace=97d7a560adb14670 agent=98895 tenant=acme-collections websocket connected
+2026-11-18T08:36:12Z INFO  [auth-svc] trace=fc04a168652ffb49 login ok user=38903 tenant=contoso-bank method=oidc
+2026-11-18T08:36:32Z INFO  [dialer-svc] trace=2321d1e1c47104c0 campaign=37686 tenant=northwind-health dialed batch size=2471
+2026-11-18T08:36:41Z INFO  [dialer-svc] trace=6e3f683abf3c5140 campaign=75193 tenant=acme-collections dialed batch size=65
+2026-11-18T08:36:47Z INFO  [dialer-svc] trace=ab05347fd556b37d campaign=83233 tenant=northwind-health dialed batch size=4100
+2026-11-18T08:36:59Z INFO  [dialer-svc] trace=ebd14d2c75b27455 campaign=12456 tenant=acme-collections dialed batch size=3575
+2026-11-18T08:37:02Z ERROR [auth-svc] trace=67b032831d7c0098 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=47947
+2026-11-18T08:37:03Z ERROR [script-engine] trace=6fcc57dd168fae12 DELETE script_url id=57428 failed: row already deleted by concurrent request tenant=northwind-health
+2026-11-18T08:37:07Z INFO  [dialer-svc] trace=dedab0276550f74a campaign=20308 tenant=fabrikam-retail dialed batch size=4294
+2026-11-18T08:37:17Z INFO  [report-svc] trace=82af085c138d994c report=32037 tenant=northwind-health generated rows=2730
+2026-11-18T08:37:21Z INFO  [auth-svc] trace=f54e2019ba35844e login ok user=56019 tenant=northwind-health method=oidc
+2026-11-18T08:37:26Z INFO  [dialer-svc] trace=9a36d1ec2c6a6e9a campaign=35856 tenant=northwind-health dialed batch size=2098
+2026-11-18T08:37:31Z INFO  [report-svc] trace=76c5a0dc7e7e7419 report=92306 tenant=acme-collections generated rows=1453
+2026-11-18T08:37:50Z INFO  [report-svc] trace=fc8d5b93a2a2e91f report=94278 tenant=fabrikam-retail generated rows=4626
+2026-11-18T08:38:10Z INFO  [agent-ws] trace=780b3657117b355b agent=67640 tenant=contoso-bank websocket connected
+2026-11-18T08:38:25Z INFO  [auth-svc] trace=81e0d4895a18e2a3 login ok user=17362 tenant=contoso-bank method=oidc
+2026-11-18T08:38:28Z INFO  [dialer-svc] trace=d4ea120a5e659654 campaign=17456 tenant=fabrikam-retail dialed batch size=310
+2026-11-18T08:38:38Z INFO  [dialer-svc] trace=7674456f626d719d campaign=76462 tenant=acme-collections dialed batch size=4868
+2026-11-18T08:38:57Z INFO  [auth-svc] trace=30307633a6ded1d8 login ok user=84928 tenant=acme-collections method=oidc
+2026-11-18T08:39:08Z INFO  [auth-svc] trace=cf9b85581a7f195b login ok user=69050 tenant=northwind-health method=oidc
+2026-11-18T08:39:19Z ERROR [agent-ws] trace=0a0537f02c2cd22b Atmosphere broadcaster closed unexpectedly agent=94689 tenant=acme-collections code=1006
+2026-11-18T08:39:27Z INFO  [report-svc] trace=28a397799c1c3517 report=78517 tenant=fabrikam-retail generated rows=4295
+2026-11-18T08:39:39Z INFO  [agent-ws] trace=569f3ab3c6435300 agent=63578 tenant=contoso-bank websocket connected
+2026-11-18T08:39:59Z INFO  [dialer-svc] trace=8ed6ad5e18318aa3 campaign=53213 tenant=contoso-bank dialed batch size=541
+2026-11-18T08:40:12Z INFO  [dialer-svc] trace=a9e27ba9952e6abb campaign=20682 tenant=northwind-health dialed batch size=2732
+2026-11-18T08:40:17Z ERROR [dialer-svc] trace=b576255e98549f22 gRPC call to script-engine failed status=UNAVAILABLE deadline=3212ms campaign=26901 tenant=contoso-bank
+2026-11-18T08:40:20Z INFO  [dialer-svc] trace=b3ecb951ab8cbf97 campaign=26750 tenant=fabrikam-retail dialed batch size=2692
+2026-11-18T08:40:37Z INFO  [dialer-svc] trace=5cd3336904aac1b7 campaign=57425 tenant=fabrikam-retail dialed batch size=4167
+2026-11-18T08:40:47Z INFO  [dialer-svc] trace=39feb99c31274148 campaign=73736 tenant=northwind-health dialed batch size=2801
+2026-11-18T08:40:52Z INFO  [dialer-svc] trace=8a2e6a93c5580bb2 campaign=76543 tenant=contoso-bank dialed batch size=830
+2026-11-18T08:41:09Z INFO  [dialer-svc] trace=277d1be96070b6a1 campaign=88282 tenant=contoso-bank dialed batch size=1075
+2026-11-18T08:41:15Z INFO  [dialer-svc] trace=5d42b9e9692e07b6 campaign=15726 tenant=northwind-health dialed batch size=3587
+2026-11-18T08:41:23Z ERROR [script-engine] trace=3d3a258288b4f474 DELETE script_url id=40671 failed: row already deleted by concurrent request tenant=contoso-bank
+2026-11-18T08:41:33Z ERROR [script-engine] trace=f2771f63ada58417 DELETE script_url id=58213 failed: row already deleted by concurrent request tenant=fabrikam-retail
+2026-11-18T08:41:52Z ERROR [agent-ws] trace=87079ad480be7e35 Atmosphere broadcaster closed unexpectedly agent=60052 tenant=fabrikam-retail code=1006
+2026-11-18T08:42:06Z ERROR [script-engine] trace=400035f0df7d0dd7 DELETE script_url id=28140 failed: row already deleted by concurrent request tenant=northwind-health
+2026-11-18T08:42:08Z INFO  [auth-svc] trace=d88c656db61e5fdb login ok user=23446 tenant=contoso-bank method=oidc
+2026-11-18T08:42:25Z WARN  [agent-ws] trace=7306958845d5a68d agent=31012 tenant=contoso-bank heartbeat missed count=689
+2026-11-18T08:42:42Z INFO  [dialer-svc] trace=737d1fb6d11376e0 campaign=39102 tenant=fabrikam-retail dialed batch size=753
+2026-11-18T08:42:54Z ERROR [dialer-svc] trace=62dbc8503c5bf3a7 gRPC call to script-engine failed status=UNAVAILABLE deadline=4114ms campaign=59015 tenant=acme-collections
+2026-11-18T08:42:57Z INFO  [agent-ws] trace=b6f6dbf1d6d441cc agent=22987 tenant=acme-collections websocket connected
+2026-11-18T08:43:08Z WARN  [dialer-svc] trace=d46b415deada79a3 campaign=47601 tenant=northwind-health lines-per-agent=315 below target
+2026-11-18T08:43:24Z INFO  [report-svc] trace=015824639d8776a0 report=68799 tenant=northwind-health generated rows=3844
+2026-11-18T08:43:27Z INFO  [dialer-svc] trace=ba2c0f19f0b2a5d1 campaign=81932 tenant=northwind-health dialed batch size=1226
+2026-11-18T08:43:47Z INFO  [auth-svc] trace=1f3174054d183eba login ok user=41147 tenant=acme-collections method=oidc
+2026-11-18T08:43:49Z INFO  [dialer-svc] trace=e7b7b4c6d6312a80 campaign=24530 tenant=fabrikam-retail dialed batch size=516
+2026-11-18T08:44:05Z INFO  [auth-svc] trace=b7f285723defa849 login ok user=85372 tenant=acme-collections method=oidc
+2026-11-18T08:44:10Z INFO  [dialer-svc] trace=6aa42c9f92170475 campaign=41531 tenant=acme-collections dialed batch size=2892
+2026-11-18T08:44:16Z INFO  [auth-svc] trace=f412436011536e99 login ok user=57265 tenant=acme-collections method=oidc
+2026-11-18T08:44:33Z INFO  [auth-svc] trace=a2bb522b0b251279 login ok user=71621 tenant=acme-collections method=oidc
+2026-11-18T08:44:46Z ERROR [agent-ws] trace=114b9547c9dc72b8 Atmosphere broadcaster closed unexpectedly agent=56805 tenant=contoso-bank code=1006
+2026-11-18T08:44:58Z INFO  [dialer-svc] trace=0b5995622227219f campaign=53583 tenant=acme-collections dialed batch size=4768
+2026-11-18T08:45:10Z INFO  [auth-svc] trace=2ea9c542a1b970d0 login ok user=72722 tenant=northwind-health method=oidc
+2026-11-18T08:45:15Z INFO  [dialer-svc] trace=0b36e356339b77a8 campaign=48462 tenant=fabrikam-retail dialed batch size=304
+2026-11-18T08:45:22Z ERROR [auth-svc] trace=d0be73eefd372539 SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=62196
+2026-11-18T08:45:40Z INFO  [agent-ws] trace=dcb51c535b62a8df agent=47501 tenant=acme-collections websocket connected
+2026-11-18T08:45:42Z ERROR [auth-svc] trace=6667d3bbe3b56360 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=67272
+2026-11-18T08:45:57Z ERROR [auth-svc] trace=7f5db163b12b6680 SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=75038
+2026-11-18T08:46:09Z ERROR [dialer-svc] trace=9a3a61036e3c4532 gRPC call to script-engine failed status=UNAVAILABLE deadline=3479ms campaign=20345 tenant=contoso-bank
+2026-11-18T08:46:15Z INFO  [auth-svc] trace=a932009453f28f11 login ok user=20494 tenant=contoso-bank method=oidc
+2026-11-18T08:46:25Z INFO  [dialer-svc] trace=727716ec59fefbbc campaign=68183 tenant=fabrikam-retail dialed batch size=1367
+2026-11-18T08:46:27Z INFO  [report-svc] trace=fae3114ba3b442bd report=45986 tenant=contoso-bank generated rows=3565
+2026-11-18T08:46:29Z INFO  [dialer-svc] trace=bff9507dcd14a03e campaign=77251 tenant=fabrikam-retail dialed batch size=2978
+2026-11-18T08:46:35Z ERROR [report-svc] trace=702c1821c8040fb7 HikariPool-1 - Connection is not available, request timed out after 4979ms tenant=northwind-health
+2026-11-18T08:46:37Z INFO  [dialer-svc] trace=f31046dc6202bee6 campaign=57467 tenant=northwind-health dialed batch size=3002
+2026-11-18T08:46:56Z INFO  [dialer-svc] trace=71a6014c5f3c44dc campaign=58623 tenant=northwind-health dialed batch size=3687
+2026-11-18T08:46:59Z INFO  [auth-svc] trace=4758367ba6499cdc login ok user=51207 tenant=contoso-bank method=oidc
+2026-11-18T08:47:07Z ERROR [script-engine] trace=63119aca848af440 DELETE script_url id=75410 failed: row already deleted by concurrent request tenant=acme-collections
+2026-11-18T08:47:25Z INFO  [dialer-svc] trace=9ca3fbb3ff11c8ba campaign=38124 tenant=contoso-bank dialed batch size=3657
+2026-11-18T08:47:35Z INFO  [report-svc] trace=da52d2ee22bf18f5 report=26074 tenant=fabrikam-retail generated rows=1641
+2026-11-18T08:47:38Z INFO  [agent-ws] trace=d8741408f7b217c7 agent=99381 tenant=fabrikam-retail websocket connected
+2026-11-18T08:47:49Z INFO  [auth-svc] trace=e42e50374a552ea0 login ok user=81063 tenant=acme-collections method=oidc
+2026-11-18T08:47:59Z WARN  [agent-ws] trace=1f119c0f3967e60a agent=76683 tenant=northwind-health heartbeat missed count=2963
+2026-11-18T08:48:06Z WARN  [dialer-svc] trace=8dd4595b5c63b6f3 campaign=13445 tenant=northwind-health lines-per-agent=4049 below target
+2026-11-18T08:48:25Z INFO  [agent-ws] trace=65edcfe34f2dad3f agent=18617 tenant=northwind-health websocket connected
+2026-11-18T08:48:41Z INFO  [agent-ws] trace=f8ede0ca20156a72 agent=19666 tenant=fabrikam-retail websocket connected
+2026-11-18T08:48:52Z INFO  [auth-svc] trace=58321ee48471b4b0 login ok user=99143 tenant=fabrikam-retail method=oidc
+2026-11-18T08:48:57Z ERROR [auth-svc] trace=e924706980bbae52 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=66704
+2026-11-18T08:48:59Z WARN  [agent-ws] trace=5299e5052976aab2 agent=31581 tenant=northwind-health heartbeat missed count=2493
+2026-11-18T08:49:07Z INFO  [agent-ws] trace=a29319fa3240d7a1 agent=42847 tenant=contoso-bank websocket connected
+2026-11-18T08:49:25Z INFO  [dialer-svc] trace=a417c09380a8a23d campaign=22245 tenant=contoso-bank dialed batch size=4372
+2026-11-18T08:49:31Z INFO  [auth-svc] trace=b87b63849fddde2e login ok user=96341 tenant=northwind-health method=oidc
+2026-11-18T08:49:51Z INFO  [agent-ws] trace=f2d3f7610ba36279 agent=20646 tenant=acme-collections websocket connected
+2026-11-18T08:50:10Z INFO  [dialer-svc] trace=a394ed549e3c5a88 campaign=64602 tenant=northwind-health dialed batch size=4688
+2026-11-18T08:50:11Z INFO  [agent-ws] trace=ce000af03eb05181 agent=73300 tenant=contoso-bank websocket connected
+2026-11-18T08:50:24Z INFO  [dialer-svc] trace=6a662fce7089fc6d campaign=30719 tenant=acme-collections dialed batch size=492
+2026-11-18T08:50:40Z INFO  [agent-ws] trace=dc8a49225005680f agent=28830 tenant=contoso-bank websocket connected
+2026-11-18T08:50:51Z INFO  [report-svc] trace=5edbb8eec2baf0e0 report=27139 tenant=contoso-bank generated rows=3268
+2026-11-18T08:51:08Z INFO  [auth-svc] trace=447906121f5d988f login ok user=71141 tenant=contoso-bank method=oidc
+2026-11-18T08:51:23Z INFO  [dialer-svc] trace=6257a4a2f204be89 campaign=48038 tenant=acme-collections dialed batch size=416
+2026-11-18T08:51:43Z INFO  [agent-ws] trace=500e15c0b89bdf7f agent=85718 tenant=northwind-health websocket connected
+2026-11-18T08:51:50Z INFO  [report-svc] trace=e10b1a477faeb748 report=71186 tenant=fabrikam-retail generated rows=4218
+2026-11-18T08:52:00Z INFO  [agent-ws] trace=f778c676750d112e agent=76249 tenant=acme-collections websocket connected
+2026-11-18T08:52:08Z INFO  [dialer-svc] trace=7eb162f14806f804 campaign=16624 tenant=contoso-bank dialed batch size=400
+2026-11-18T08:52:28Z ERROR [auth-svc] trace=22498f666e51484d OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=24089
+2026-11-18T08:52:37Z INFO  [report-svc] trace=0d18ab95668c8477 report=15930 tenant=fabrikam-retail generated rows=2999
+2026-11-18T08:52:56Z INFO  [auth-svc] trace=62e7c1a612d2fa06 login ok user=47827 tenant=contoso-bank method=oidc
+2026-11-18T08:53:13Z INFO  [agent-ws] trace=18c01e2bf99f0704 agent=26864 tenant=contoso-bank websocket connected
+2026-11-18T08:53:26Z INFO  [agent-ws] trace=24eeb4a6c14565c7 agent=57920 tenant=contoso-bank websocket connected
+2026-11-18T08:53:33Z INFO  [auth-svc] trace=09f644050b990034 login ok user=15276 tenant=fabrikam-retail method=oidc
+2026-11-18T08:53:38Z INFO  [report-svc] trace=9b33e3a42620f9a9 report=69898 tenant=fabrikam-retail generated rows=4256
+2026-11-18T08:53:55Z INFO  [dialer-svc] trace=9dd2f9defd98fe33 campaign=61505 tenant=contoso-bank dialed batch size=1333
+2026-11-18T08:54:05Z INFO  [auth-svc] trace=d0d4ea6779928faa login ok user=49294 tenant=fabrikam-retail method=oidc
+2026-11-18T08:54:06Z INFO  [agent-ws] trace=cbf81f864ec3f970 agent=86507 tenant=acme-collections websocket connected
+2026-11-18T08:54:07Z INFO  [auth-svc] trace=b8adad873a4045dd login ok user=85711 tenant=contoso-bank method=oidc
+2026-11-18T08:54:09Z INFO  [auth-svc] trace=9ea7017cb89f7039 login ok user=92447 tenant=northwind-health method=oidc
+2026-11-18T08:54:22Z INFO  [dialer-svc] trace=b35556a5f2bd92f2 campaign=85047 tenant=northwind-health dialed batch size=260
+2026-11-18T08:54:26Z INFO  [dialer-svc] trace=69b7c0fa26c432f6 campaign=64890 tenant=fabrikam-retail dialed batch size=2571
+2026-11-18T08:54:33Z INFO  [agent-ws] trace=3514589084c86c46 agent=28098 tenant=fabrikam-retail websocket connected
+2026-11-18T08:54:51Z INFO  [agent-ws] trace=f4e9573450521700 agent=59391 tenant=fabrikam-retail websocket connected
+2026-11-18T08:54:57Z INFO  [agent-ws] trace=c5a11f5cad05b912 agent=56437 tenant=contoso-bank websocket connected
+2026-11-18T08:55:06Z INFO  [auth-svc] trace=4c6a70f48edec44d login ok user=46569 tenant=northwind-health method=oidc
+2026-11-18T08:55:14Z ERROR [report-svc] trace=b47a1c5bb0b39015 HikariPool-1 - Connection is not available, request timed out after 2369ms tenant=contoso-bank
+2026-11-18T08:55:30Z INFO  [agent-ws] trace=1f33242d49ac9087 agent=45842 tenant=contoso-bank websocket connected
+2026-11-18T08:55:49Z INFO  [auth-svc] trace=c5e78b23f4613f09 login ok user=55237 tenant=fabrikam-retail method=oidc
+2026-11-18T08:55:54Z INFO  [dialer-svc] trace=713f8f8cec8be537 campaign=55398 tenant=contoso-bank dialed batch size=649
+2026-11-18T08:56:03Z INFO  [report-svc] trace=eedaa8024568f426 report=80592 tenant=northwind-health generated rows=1657
+2026-11-18T08:56:21Z INFO  [report-svc] trace=963a8617bdab07e7 report=90698 tenant=northwind-health generated rows=896
+2026-11-18T08:56:29Z INFO  [dialer-svc] trace=69ce1e4e19a692c9 campaign=16880 tenant=northwind-health dialed batch size=1909
+2026-11-18T08:56:40Z INFO  [report-svc] trace=8ce3e7c3f6eab3a0 report=10679 tenant=acme-collections generated rows=1128
+2026-11-18T08:56:46Z INFO  [agent-ws] trace=c1836315330f8be1 agent=95267 tenant=fabrikam-retail websocket connected
+2026-11-18T08:56:56Z INFO  [agent-ws] trace=3b72c86d92fa675f agent=95498 tenant=acme-collections websocket connected
+2026-11-18T08:57:14Z INFO  [report-svc] trace=d66d4627e1dace6a report=64773 tenant=acme-collections generated rows=1436
+2026-11-18T08:57:20Z ERROR [dialer-svc] trace=efc597382fb21e66 gRPC call to script-engine failed status=UNAVAILABLE deadline=3254ms campaign=74930 tenant=acme-collections
+2026-11-18T08:57:30Z ERROR [auth-svc] trace=fba57cc8edaf3766 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=24064
+2026-11-18T08:57:41Z INFO  [dialer-svc] trace=45d8a6ad77d0359e campaign=76088 tenant=fabrikam-retail dialed batch size=1101
+2026-11-18T08:57:48Z WARN  [dialer-svc] trace=41dc1c60a5f60735 campaign=70150 tenant=contoso-bank lines-per-agent=1333 below target
+2026-11-18T08:57:54Z INFO  [dialer-svc] trace=c1dd484aaca58d95 campaign=84420 tenant=contoso-bank dialed batch size=2418
+2026-11-18T08:58:01Z INFO  [dialer-svc] trace=1634725b53f30073 campaign=77538 tenant=fabrikam-retail dialed batch size=3505
+2026-11-18T08:58:14Z INFO  [auth-svc] trace=ef9240b652d78f10 login ok user=72580 tenant=northwind-health method=oidc
+2026-11-18T08:58:22Z INFO  [dialer-svc] trace=4459bd6ec0f63229 campaign=68554 tenant=fabrikam-retail dialed batch size=1931
+2026-11-18T08:58:33Z INFO  [dialer-svc] trace=b15948475c0b9b10 campaign=95679 tenant=acme-collections dialed batch size=2144
+2026-11-18T08:58:41Z INFO  [dialer-svc] trace=67c9620428e333b6 campaign=50213 tenant=acme-collections dialed batch size=3814
+2026-11-18T08:58:58Z ERROR [dialer-svc] trace=3889936a9d5817e8 gRPC call to script-engine failed status=UNAVAILABLE deadline=2418ms campaign=58174 tenant=acme-collections
+2026-11-18T08:59:06Z ERROR [report-svc] trace=fd247c11bf6b8cdf HikariPool-1 - Connection is not available, request timed out after 1256ms tenant=fabrikam-retail
+2026-11-18T08:59:26Z INFO  [agent-ws] trace=37e9d2e2d35ac07a agent=97044 tenant=fabrikam-retail websocket connected
+2026-11-18T08:59:34Z INFO  [auth-svc] trace=b42a045687365a84 login ok user=68556 tenant=acme-collections method=oidc
+2026-11-18T08:59:46Z INFO  [dialer-svc] trace=8167999fe723ada3 campaign=81781 tenant=acme-collections dialed batch size=507
+2026-11-18T08:59:53Z INFO  [auth-svc] trace=85351a69dabf984e login ok user=53007 tenant=northwind-health method=oidc
+2026-11-18T09:00:08Z INFO  [dialer-svc] trace=e61d9cde1747f387 campaign=74071 tenant=northwind-health dialed batch size=4779
+2026-11-18T09:00:25Z INFO  [agent-ws] trace=6a5943ce836435e3 agent=27294 tenant=acme-collections websocket connected
+2026-11-18T09:00:40Z INFO  [auth-svc] trace=41241bb4655ce508 login ok user=12853 tenant=fabrikam-retail method=oidc
+2026-11-18T09:00:41Z INFO  [report-svc] trace=b34c6c7358330b30 report=65534 tenant=acme-collections generated rows=373
+2026-11-18T09:00:44Z INFO  [auth-svc] trace=497ec6d1081fc6dc login ok user=71875 tenant=acme-collections method=oidc
+2026-11-18T09:00:58Z INFO  [dialer-svc] trace=e42e707afe2bd987 campaign=59081 tenant=northwind-health dialed batch size=3445
+2026-11-18T09:01:11Z INFO  [agent-ws] trace=f6d22a7baec76a82 agent=20518 tenant=fabrikam-retail websocket connected
+2026-11-18T09:01:29Z INFO  [dialer-svc] trace=8989c5abfe2b34d8 campaign=33392 tenant=contoso-bank dialed batch size=973
+2026-11-18T09:01:42Z INFO  [auth-svc] trace=4c61845efa7e5d94 login ok user=12979 tenant=northwind-health method=oidc
+2026-11-18T09:01:57Z INFO  [auth-svc] trace=3acb43a3d2c7bffb login ok user=59712 tenant=fabrikam-retail method=oidc
+2026-11-18T09:02:05Z INFO  [agent-ws] trace=e00da49deffa2002 agent=34704 tenant=northwind-health websocket connected
+2026-11-18T09:02:09Z INFO  [dialer-svc] trace=1139fa1234c1c3ea campaign=41544 tenant=fabrikam-retail dialed batch size=130
+2026-11-18T09:02:13Z INFO  [auth-svc] trace=df495037b40a9181 login ok user=98083 tenant=fabrikam-retail method=oidc
+2026-11-18T09:02:15Z INFO  [dialer-svc] trace=8a2db2e63bfda8a6 campaign=67535 tenant=acme-collections dialed batch size=3297
+2026-11-18T09:02:22Z INFO  [report-svc] trace=4a0d2b73fe54ee4b report=76046 tenant=acme-collections generated rows=1149
+2026-11-18T09:02:30Z WARN  [agent-ws] trace=ac2b0cfcc5c51060 agent=88370 tenant=contoso-bank heartbeat missed count=4732
+2026-11-18T09:02:41Z INFO  [dialer-svc] trace=4ceda16469df14e9 campaign=38972 tenant=northwind-health dialed batch size=4272
+2026-11-18T09:02:50Z INFO  [dialer-svc] trace=0c00988a7ee1011a campaign=82856 tenant=northwind-health dialed batch size=3501
+2026-11-18T09:03:02Z ERROR [report-svc] trace=6a944054b2414482 HikariPool-1 - Connection is not available, request timed out after 4298ms tenant=fabrikam-retail
+2026-11-18T09:03:16Z INFO  [dialer-svc] trace=3db0174e7938878a campaign=80507 tenant=fabrikam-retail dialed batch size=1508
+2026-11-18T09:03:24Z INFO  [dialer-svc] trace=69a53b4f8ff8869d campaign=17552 tenant=northwind-health dialed batch size=3795
+2026-11-18T09:03:38Z INFO  [auth-svc] trace=340de04941476506 login ok user=41831 tenant=northwind-health method=oidc
+2026-11-18T09:03:49Z INFO  [auth-svc] trace=b97e6224891f6912 login ok user=22119 tenant=fabrikam-retail method=oidc
+2026-11-18T09:03:56Z INFO  [dialer-svc] trace=dfa597220a1fc9df campaign=89026 tenant=fabrikam-retail dialed batch size=4957
+2026-11-18T09:03:59Z INFO  [dialer-svc] trace=e8334da5de95d695 campaign=37379 tenant=northwind-health dialed batch size=3929
+2026-11-18T09:04:10Z INFO  [dialer-svc] trace=bdd151b0f64ab6ec campaign=34906 tenant=acme-collections dialed batch size=1737
+2026-11-18T09:04:14Z INFO  [report-svc] trace=345af934b42a2d93 report=89220 tenant=fabrikam-retail generated rows=1989
+2026-11-18T09:04:27Z ERROR [dialer-svc] trace=a6129a1c889d4b76 gRPC call to script-engine failed status=UNAVAILABLE deadline=3120ms campaign=71112 tenant=acme-collections
+2026-11-18T09:04:39Z INFO  [dialer-svc] trace=193e638d774c0afa campaign=75179 tenant=contoso-bank dialed batch size=4202
+2026-11-18T09:04:55Z INFO  [report-svc] trace=69f753f1501ba851 report=58589 tenant=contoso-bank generated rows=1666
+2026-11-18T09:04:57Z INFO  [auth-svc] trace=8da5d39b42c21797 login ok user=12125 tenant=northwind-health method=oidc
+2026-11-18T09:05:16Z INFO  [auth-svc] trace=54720d2d32399ffb login ok user=29976 tenant=fabrikam-retail method=oidc
+2026-11-18T09:05:24Z INFO  [agent-ws] trace=f186e47aa7946320 agent=82173 tenant=northwind-health websocket connected
+2026-11-18T09:05:35Z INFO  [dialer-svc] trace=bb96f6022b115c36 campaign=70401 tenant=fabrikam-retail dialed batch size=4020
+2026-11-18T09:05:47Z INFO  [dialer-svc] trace=a44d9fecfd85d7fa campaign=81058 tenant=fabrikam-retail dialed batch size=1509
+2026-11-18T09:05:49Z INFO  [agent-ws] trace=2332a50e6992896e agent=10836 tenant=acme-collections websocket connected
+2026-11-18T09:05:57Z INFO  [dialer-svc] trace=74bd0c938177b661 campaign=38668 tenant=northwind-health dialed batch size=76
+2026-11-18T09:06:09Z INFO  [dialer-svc] trace=883f13c601b158e9 campaign=12061 tenant=fabrikam-retail dialed batch size=3998
+2026-11-18T09:06:27Z INFO  [agent-ws] trace=fa3c1628892621df agent=46010 tenant=acme-collections websocket connected
+2026-11-18T09:06:37Z INFO  [dialer-svc] trace=18a806efeb053fc4 campaign=24026 tenant=fabrikam-retail dialed batch size=1470
+2026-11-18T09:06:54Z INFO  [dialer-svc] trace=5abca6e5d0b1e3eb campaign=43084 tenant=northwind-health dialed batch size=4314
+2026-11-18T09:07:03Z WARN  [dialer-svc] trace=90a3fbbf7580e050 campaign=63218 tenant=acme-collections lines-per-agent=3058 below target
+2026-11-18T09:07:11Z ERROR [agent-ws] trace=d90dd19bd3fbe043 Atmosphere broadcaster closed unexpectedly agent=99658 tenant=northwind-health code=1006
+2026-11-18T09:07:14Z INFO  [auth-svc] trace=608e2f5c61177270 login ok user=63120 tenant=acme-collections method=oidc
+2026-11-18T09:07:32Z INFO  [agent-ws] trace=d867888b7ff6b824 agent=20837 tenant=acme-collections websocket connected
+2026-11-18T09:07:46Z INFO  [auth-svc] trace=873570a2e5110961 login ok user=22499 tenant=contoso-bank method=oidc
+2026-11-18T09:07:48Z INFO  [dialer-svc] trace=13087974ec95b3ac campaign=16102 tenant=fabrikam-retail dialed batch size=2222
+2026-11-18T09:07:57Z ERROR [auth-svc] trace=3508507af622d842 SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=12052
+2026-11-18T09:08:16Z INFO  [dialer-svc] trace=905f9096299656e2 campaign=49226 tenant=fabrikam-retail dialed batch size=632
+2026-11-18T09:08:24Z INFO  [auth-svc] trace=c16f9bcc6243bed7 login ok user=53480 tenant=fabrikam-retail method=oidc
+2026-11-18T09:08:29Z WARN  [dialer-svc] trace=1901ef870dbf0caf campaign=55332 tenant=acme-collections lines-per-agent=4104 below target
+2026-11-18T09:08:43Z INFO  [dialer-svc] trace=9d264599c4dd8df5 campaign=89320 tenant=acme-collections dialed batch size=2792
+2026-11-18T09:09:03Z INFO  [agent-ws] trace=c8969c5b45f8c28d agent=93115 tenant=contoso-bank websocket connected
+2026-11-18T09:09:18Z INFO  [agent-ws] trace=2f8c83e56e8d9644 agent=59207 tenant=contoso-bank websocket connected
+2026-11-18T09:09:37Z INFO  [auth-svc] trace=12d15585b68e47fa login ok user=42302 tenant=acme-collections method=oidc
+2026-11-18T09:09:40Z INFO  [dialer-svc] trace=5c56d9bc5111d31d campaign=61068 tenant=fabrikam-retail dialed batch size=1265
+2026-11-18T09:09:44Z INFO  [dialer-svc] trace=450f69eec2e79a98 campaign=57175 tenant=contoso-bank dialed batch size=3645
+2026-11-18T09:09:48Z INFO  [dialer-svc] trace=8e0370cf8e969227 campaign=68830 tenant=northwind-health dialed batch size=3532
+2026-11-18T09:10:05Z INFO  [agent-ws] trace=17d30f328de1596c agent=56388 tenant=acme-collections websocket connected
+2026-11-18T09:10:25Z INFO  [auth-svc] trace=69ef74e34ab6821c login ok user=11617 tenant=contoso-bank method=oidc
+2026-11-18T09:10:38Z WARN  [dialer-svc] trace=af70de702b69c95e campaign=78302 tenant=northwind-health lines-per-agent=4687 below target
+2026-11-18T09:10:51Z INFO  [dialer-svc] trace=255bfc1c7e3d5ee4 campaign=45180 tenant=contoso-bank dialed batch size=2468
+2026-11-18T09:10:54Z INFO  [dialer-svc] trace=c85cd7147bf69552 campaign=49289 tenant=contoso-bank dialed batch size=3451
+2026-11-18T09:10:57Z INFO  [agent-ws] trace=320f72c09dde0188 agent=87831 tenant=northwind-health websocket connected
+2026-11-18T09:11:12Z INFO  [dialer-svc] trace=d773f98d550c2fe9 campaign=61864 tenant=contoso-bank dialed batch size=57
+2026-11-18T09:11:32Z INFO  [agent-ws] trace=d0c300186e3cdd4f agent=53874 tenant=contoso-bank websocket connected
+2026-11-18T09:11:52Z INFO  [dialer-svc] trace=506e50c77aa061e9 campaign=36326 tenant=contoso-bank dialed batch size=4943
+2026-11-18T09:11:58Z ERROR [script-engine] trace=f7bf52447db2a7aa DELETE script_url id=92955 failed: row already deleted by concurrent request tenant=contoso-bank
+2026-11-18T09:12:17Z WARN  [dialer-svc] trace=c92e8c93d105c8d6 campaign=46739 tenant=contoso-bank lines-per-agent=3082 below target
+2026-11-18T09:12:30Z INFO  [agent-ws] trace=ae84b81c2e0fb5b3 agent=81516 tenant=northwind-health websocket connected
+2026-11-18T09:12:48Z INFO  [dialer-svc] trace=4a94ae9fcc351e4f campaign=67469 tenant=fabrikam-retail dialed batch size=1719
+2026-11-18T09:12:51Z WARN  [agent-ws] trace=4d8670bda2224f96 agent=28242 tenant=fabrikam-retail heartbeat missed count=4092
+2026-11-18T09:12:59Z INFO  [dialer-svc] trace=72f6095812ef6101 campaign=59412 tenant=northwind-health dialed batch size=3468
+2026-11-18T09:13:19Z INFO  [agent-ws] trace=eb9ed274ec6a37ad agent=76402 tenant=fabrikam-retail websocket connected
+2026-11-18T09:13:33Z INFO  [auth-svc] trace=ea163354a35fc9c1 login ok user=87833 tenant=contoso-bank method=oidc
+2026-11-18T09:13:36Z INFO  [dialer-svc] trace=9cd8758ba5a1c825 campaign=31802 tenant=northwind-health dialed batch size=2910
+2026-11-18T09:13:38Z INFO  [auth-svc] trace=02b342541b1f2eb1 login ok user=66420 tenant=fabrikam-retail method=oidc
+2026-11-18T09:13:42Z INFO  [dialer-svc] trace=768b4f7e64215e66 campaign=59036 tenant=northwind-health dialed batch size=3653
+2026-11-18T09:14:01Z INFO  [report-svc] trace=1ac3bf317b96e2d1 report=13219 tenant=northwind-health generated rows=2827
+2026-11-18T09:14:11Z INFO  [agent-ws] trace=4fd80bbb592c1107 agent=28569 tenant=acme-collections websocket connected
+2026-11-18T09:14:22Z INFO  [agent-ws] trace=79e5c9aa592a3549 agent=73298 tenant=northwind-health websocket connected
+2026-11-18T09:14:26Z INFO  [agent-ws] trace=0b7059334cde1b6b agent=18804 tenant=fabrikam-retail websocket connected
+2026-11-18T09:14:30Z INFO  [dialer-svc] trace=2a131c1fccd015c1 campaign=98754 tenant=contoso-bank dialed batch size=897
+2026-11-18T09:14:38Z INFO  [agent-ws] trace=f55dce6d6d268b37 agent=83380 tenant=northwind-health websocket connected
+2026-11-18T09:14:53Z INFO  [dialer-svc] trace=a84554c3a3f66c61 campaign=34430 tenant=fabrikam-retail dialed batch size=1513
+2026-11-18T09:15:07Z INFO  [agent-ws] trace=638abdf66df72cd3 agent=87621 tenant=northwind-health websocket connected
+2026-11-18T09:15:08Z INFO  [report-svc] trace=1a0c6c0493cd1291 report=18200 tenant=northwind-health generated rows=2282
+2026-11-18T09:15:26Z INFO  [dialer-svc] trace=432997801d2c2721 campaign=69972 tenant=contoso-bank dialed batch size=1616
+2026-11-18T09:15:42Z INFO  [auth-svc] trace=647dc3929c7eb575 login ok user=60939 tenant=contoso-bank method=oidc
+2026-11-18T09:16:01Z INFO  [dialer-svc] trace=d051267f2c2ac34b campaign=90918 tenant=contoso-bank dialed batch size=3752
+2026-11-18T09:16:11Z ERROR [dialer-svc] trace=4e2d62553d131a3d gRPC call to script-engine failed status=UNAVAILABLE deadline=2567ms campaign=25448 tenant=acme-collections
+2026-11-18T09:16:15Z INFO  [dialer-svc] trace=98af5cca6b11b7cb campaign=60916 tenant=northwind-health dialed batch size=4186
+2026-11-18T09:16:20Z INFO  [auth-svc] trace=8991b01aa2b03c4b login ok user=73788 tenant=fabrikam-retail method=oidc
+2026-11-18T09:16:26Z INFO  [auth-svc] trace=508850d32fe5b140 login ok user=28388 tenant=fabrikam-retail method=oidc
+2026-11-18T09:16:41Z INFO  [auth-svc] trace=31f3f0c022f3f068 login ok user=73518 tenant=contoso-bank method=oidc
+2026-11-18T09:16:54Z ERROR [script-engine] trace=6a66c1847de1bf5d DELETE script_url id=99744 failed: row already deleted by concurrent request tenant=fabrikam-retail
+2026-11-18T09:17:09Z INFO  [agent-ws] trace=c2d49b56cbbed980 agent=14044 tenant=acme-collections websocket connected
+2026-11-18T09:17:17Z INFO  [dialer-svc] trace=2b0fbe4449e64c22 campaign=80465 tenant=contoso-bank dialed batch size=1843
+2026-11-18T09:17:32Z INFO  [auth-svc] trace=929d63771cfb655f login ok user=76952 tenant=fabrikam-retail method=oidc
+2026-11-18T09:17:36Z INFO  [dialer-svc] trace=b80f16c5c28fa16b campaign=15453 tenant=contoso-bank dialed batch size=4442
+2026-11-18T09:17:51Z INFO  [auth-svc] trace=3f5e3b8cc0582da5 login ok user=95678 tenant=fabrikam-retail method=oidc
+2026-11-18T09:18:01Z ERROR [auth-svc] trace=dd83ad037066e289 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=21401
+2026-11-18T09:18:05Z WARN  [dialer-svc] trace=59c2f153b06b0f0c campaign=87060 tenant=northwind-health lines-per-agent=1721 below target
+2026-11-18T09:18:25Z INFO  [auth-svc] trace=34fa32b6d0437e4c login ok user=37082 tenant=northwind-health method=oidc
+2026-11-18T09:18:27Z INFO  [auth-svc] trace=52daf6812b1ac76c login ok user=80617 tenant=contoso-bank method=oidc
+2026-11-18T09:18:37Z INFO  [dialer-svc] trace=1860ad28d0afb235 campaign=99037 tenant=contoso-bank dialed batch size=4216
+2026-11-18T09:18:42Z ERROR [script-engine] trace=a7e8d18eddf6d4ac DELETE script_url id=46349 failed: row already deleted by concurrent request tenant=fabrikam-retail
+2026-11-18T09:18:47Z INFO  [report-svc] trace=5274ee11b61df906 report=29168 tenant=northwind-health generated rows=2047
+2026-11-18T09:18:55Z INFO  [report-svc] trace=a1e518a293d228d4 report=28634 tenant=fabrikam-retail generated rows=4011
+2026-11-18T09:19:04Z INFO  [auth-svc] trace=cb6ad0c7a2356dd4 login ok user=19898 tenant=fabrikam-retail method=oidc
+2026-11-18T09:19:07Z INFO  [agent-ws] trace=7cf07bb3f343d9eb agent=69597 tenant=contoso-bank websocket connected
+2026-11-18T09:19:18Z INFO  [auth-svc] trace=b28187c4aa055442 login ok user=93209 tenant=acme-collections method=oidc
+2026-11-18T09:19:30Z WARN  [agent-ws] trace=363be5cbd3293724 agent=66314 tenant=fabrikam-retail heartbeat missed count=1786
+2026-11-18T09:19:46Z INFO  [dialer-svc] trace=216e9fe593f37596 campaign=81737 tenant=contoso-bank dialed batch size=2768
+2026-11-18T09:20:05Z WARN  [agent-ws] trace=a04d4d14197dbae1 agent=16021 tenant=contoso-bank heartbeat missed count=398
+2026-11-18T09:20:20Z INFO  [dialer-svc] trace=fde91c42002c4c22 campaign=69836 tenant=northwind-health dialed batch size=3617
+2026-11-18T09:20:34Z INFO  [dialer-svc] trace=eec71a30dfda35b2 campaign=30837 tenant=northwind-health dialed batch size=2474
+2026-11-18T09:20:43Z INFO  [dialer-svc] trace=aa1d3fc65f31273d campaign=20803 tenant=contoso-bank dialed batch size=2053
+2026-11-18T09:20:49Z INFO  [dialer-svc] trace=1758d47ea7cde143 campaign=66260 tenant=contoso-bank dialed batch size=1920
+2026-11-18T09:20:53Z INFO  [dialer-svc] trace=39e7a4f197fb613a campaign=27393 tenant=fabrikam-retail dialed batch size=640
+2026-11-18T09:21:10Z INFO  [auth-svc] trace=1edf3bfad12e0eb5 login ok user=55032 tenant=acme-collections method=oidc
+2026-11-18T09:21:24Z INFO  [report-svc] trace=16de66c96210def6 report=40008 tenant=fabrikam-retail generated rows=582
+2026-11-18T09:21:28Z INFO  [dialer-svc] trace=c601818b61fa01ba campaign=27973 tenant=contoso-bank dialed batch size=2453
+2026-11-18T09:21:33Z INFO  [auth-svc] trace=022b66839033da65 login ok user=79534 tenant=northwind-health method=oidc
+2026-11-18T09:21:53Z INFO  [auth-svc] trace=bf8e8bfaa0c9da72 login ok user=37925 tenant=fabrikam-retail method=oidc
+2026-11-18T09:21:58Z ERROR [dialer-svc] trace=c0a0473a23d7e6a1 gRPC call to script-engine failed status=UNAVAILABLE deadline=712ms campaign=23168 tenant=fabrikam-retail
+2026-11-18T09:22:02Z INFO  [auth-svc] trace=ca84000350834fef login ok user=66280 tenant=fabrikam-retail method=oidc
+2026-11-18T09:22:07Z INFO  [dialer-svc] trace=999a1d8699db1302 campaign=82534 tenant=acme-collections dialed batch size=2034
+2026-11-18T09:22:27Z INFO  [dialer-svc] trace=9b5f8f39848b34f0 campaign=36928 tenant=acme-collections dialed batch size=2473
+2026-11-18T09:22:44Z INFO  [dialer-svc] trace=c8a738ab0df83e12 campaign=94694 tenant=fabrikam-retail dialed batch size=2423
+2026-11-18T09:22:52Z INFO  [agent-ws] trace=980bc81ea3595d1f agent=75481 tenant=acme-collections websocket connected
+2026-11-18T09:22:55Z INFO  [auth-svc] trace=6307d4d121c9a15d login ok user=51480 tenant=acme-collections method=oidc
+2026-11-18T09:23:14Z INFO  [agent-ws] trace=965d744f0445c1a8 agent=19567 tenant=northwind-health websocket connected
+2026-11-18T09:23:17Z INFO  [dialer-svc] trace=ca0ee8c4f2dcb12b campaign=17925 tenant=northwind-health dialed batch size=328
+2026-11-18T09:23:30Z INFO  [agent-ws] trace=a3fa40691519fd38 agent=62727 tenant=fabrikam-retail websocket connected
+2026-11-18T09:23:48Z INFO  [auth-svc] trace=143ac1c54f560ed5 login ok user=20957 tenant=northwind-health method=oidc
+2026-11-18T09:24:05Z ERROR [dialer-svc] trace=c362a810a2611b8d gRPC call to script-engine failed status=UNAVAILABLE deadline=3202ms campaign=86865 tenant=acme-collections
+2026-11-18T09:24:08Z INFO  [dialer-svc] trace=16120aa63e9639ba campaign=17589 tenant=fabrikam-retail dialed batch size=1956
+2026-11-18T09:24:22Z INFO  [dialer-svc] trace=a8761e85bddfa03a campaign=97304 tenant=acme-collections dialed batch size=2535
+2026-11-18T09:24:28Z INFO  [dialer-svc] trace=f3f8dea47f14eafa campaign=31473 tenant=northwind-health dialed batch size=94
+2026-11-18T09:24:40Z INFO  [agent-ws] trace=bff15840207e863f agent=58741 tenant=contoso-bank websocket connected
+2026-11-18T09:24:49Z INFO  [report-svc] trace=6de8370ace9e9ebd report=53910 tenant=acme-collections generated rows=242
+2026-11-18T09:24:58Z INFO  [agent-ws] trace=7f0386fa13badc91 agent=92251 tenant=contoso-bank websocket connected
+2026-11-18T09:25:13Z INFO  [agent-ws] trace=5e20c9572ab8bd33 agent=84302 tenant=acme-collections websocket connected
+2026-11-18T09:25:19Z INFO  [dialer-svc] trace=1d8680cbb90800f3 campaign=98358 tenant=acme-collections dialed batch size=4703
+2026-11-18T09:25:27Z INFO  [report-svc] trace=0bc572073e9aec86 report=11610 tenant=acme-collections generated rows=362
+2026-11-18T09:25:43Z INFO  [agent-ws] trace=cd98f9e28d888beb agent=14635 tenant=northwind-health websocket connected
+2026-11-18T09:25:57Z INFO  [dialer-svc] trace=d3748a1145712959 campaign=51934 tenant=northwind-health dialed batch size=3411
+2026-11-18T09:26:00Z INFO  [auth-svc] trace=0d7bec04e6e59b32 login ok user=98254 tenant=acme-collections method=oidc
+2026-11-18T09:26:06Z INFO  [dialer-svc] trace=77106966e0827f76 campaign=19034 tenant=acme-collections dialed batch size=3286
+2026-11-18T09:26:16Z WARN  [dialer-svc] trace=74ed51458d9765c7 campaign=21322 tenant=contoso-bank lines-per-agent=2683 below target
+2026-11-18T09:26:17Z INFO  [agent-ws] trace=9f6a6a65bd54da04 agent=49834 tenant=contoso-bank websocket connected
+2026-11-18T09:26:25Z INFO  [agent-ws] trace=cbc4ec0ec2aef674 agent=81638 tenant=fabrikam-retail websocket connected
+2026-11-18T09:26:33Z INFO  [dialer-svc] trace=58af393c8aa2b4c9 campaign=40539 tenant=fabrikam-retail dialed batch size=197
+2026-11-18T09:26:34Z ERROR [report-svc] trace=34879e411a9c672a HikariPool-1 - Connection is not available, request timed out after 3084ms tenant=acme-collections
+2026-11-18T09:26:51Z ERROR [agent-ws] trace=ff38b918f8f9a45d Atmosphere broadcaster closed unexpectedly agent=17850 tenant=fabrikam-retail code=1006
+2026-11-18T09:26:56Z INFO  [report-svc] trace=d872f72ee5b4a1ae report=40339 tenant=acme-collections generated rows=361
+2026-11-18T09:27:13Z INFO  [agent-ws] trace=1877bc0694ad6252 agent=21128 tenant=contoso-bank websocket connected
+2026-11-18T09:27:30Z INFO  [dialer-svc] trace=0ff1c51f915cb31b campaign=87580 tenant=fabrikam-retail dialed batch size=615
+2026-11-18T09:27:44Z INFO  [auth-svc] trace=d9d57b0242d04d55 login ok user=48230 tenant=northwind-health method=oidc
+2026-11-18T09:27:55Z ERROR [dialer-svc] trace=459ee67473e7f042 gRPC call to script-engine failed status=UNAVAILABLE deadline=2674ms campaign=51688 tenant=acme-collections
+2026-11-18T09:28:03Z INFO  [dialer-svc] trace=27c8fc6c1be5a4c3 campaign=86638 tenant=northwind-health dialed batch size=1117
+2026-11-18T09:28:07Z INFO  [dialer-svc] trace=893259f31ee89a4c campaign=63282 tenant=fabrikam-retail dialed batch size=2574
+2026-11-18T09:28:19Z ERROR [script-engine] trace=43d78f2b769de1e3 DELETE script_url id=50410 failed: row already deleted by concurrent request tenant=northwind-health
+2026-11-18T09:28:23Z INFO  [dialer-svc] trace=d5ff2a1f370b9a29 campaign=15286 tenant=contoso-bank dialed batch size=4944
+2026-11-18T09:28:34Z INFO  [dialer-svc] trace=0c880714837217e0 campaign=61936 tenant=northwind-health dialed batch size=2916
+2026-11-18T09:28:44Z INFO  [dialer-svc] trace=73c374a6dac726b6 campaign=63004 tenant=northwind-health dialed batch size=256
+2026-11-18T09:29:02Z INFO  [report-svc] trace=cdcc2d6a1a16998c report=70560 tenant=northwind-health generated rows=777
+2026-11-18T09:29:07Z INFO  [dialer-svc] trace=d2dc42c832b8d8aa campaign=27133 tenant=acme-collections dialed batch size=1822
+2026-11-18T09:29:20Z INFO  [agent-ws] trace=eadc9960424211e2 agent=86823 tenant=acme-collections websocket connected
+2026-11-18T09:29:23Z INFO  [dialer-svc] trace=cf2e32967184b713 campaign=94670 tenant=acme-collections dialed batch size=1621
+2026-11-18T09:29:28Z INFO  [dialer-svc] trace=7603c36cf1394e3c campaign=15596 tenant=contoso-bank dialed batch size=1005
+2026-11-18T09:29:30Z INFO  [dialer-svc] trace=61fa8e7a078c26ce campaign=75028 tenant=fabrikam-retail dialed batch size=3237
+2026-11-18T09:29:44Z INFO  [dialer-svc] trace=722dce1347a48c42 campaign=46042 tenant=northwind-health dialed batch size=1535
+2026-11-18T09:29:49Z INFO  [dialer-svc] trace=e1fdc6d169785221 campaign=75390 tenant=northwind-health dialed batch size=2419
+2026-11-18T09:30:07Z INFO  [agent-ws] trace=6b52f93c2321e64e agent=60202 tenant=acme-collections websocket connected
+2026-11-18T09:30:14Z INFO  [auth-svc] trace=61eb64e6fd498e20 login ok user=12559 tenant=northwind-health method=oidc
+2026-11-18T09:30:26Z INFO  [agent-ws] trace=5254aad3809cd839 agent=84141 tenant=fabrikam-retail websocket connected
+2026-11-18T09:30:39Z INFO  [dialer-svc] trace=07806e713811b519 campaign=88265 tenant=acme-collections dialed batch size=2614
+2026-11-18T09:30:48Z INFO  [dialer-svc] trace=95804c2ac44fc4b8 campaign=56849 tenant=fabrikam-retail dialed batch size=4339
+2026-11-18T09:30:56Z ERROR [script-engine] trace=443b1d0f3dbc3093 DELETE script_url id=96096 failed: row already deleted by concurrent request tenant=acme-collections
+2026-11-18T09:31:14Z WARN  [agent-ws] trace=fb8fe8c4d8b48ead agent=85457 tenant=acme-collections heartbeat missed count=1799
+2026-11-18T09:31:27Z INFO  [agent-ws] trace=5168bbf297af5bde agent=41005 tenant=northwind-health websocket connected
+2026-11-18T09:31:39Z ERROR [dialer-svc] trace=2460d0d2904883c1 gRPC call to script-engine failed status=UNAVAILABLE deadline=2882ms campaign=84403 tenant=acme-collections
+2026-11-18T09:31:58Z ERROR [report-svc] trace=7d8d3ddd2cf149cb HikariPool-1 - Connection is not available, request timed out after 4443ms tenant=fabrikam-retail
+2026-11-18T09:32:00Z INFO  [dialer-svc] trace=86c5547c051a0039 campaign=38679 tenant=northwind-health dialed batch size=4930
+2026-11-18T09:32:16Z INFO  [dialer-svc] trace=2d6e0291b7893986 campaign=54663 tenant=northwind-health dialed batch size=1070
+2026-11-18T09:32:27Z INFO  [dialer-svc] trace=1c654aa2c63ce21d campaign=28566 tenant=northwind-health dialed batch size=4807
+2026-11-18T09:32:44Z ERROR [auth-svc] trace=5628ddcd19dd3e8c OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=86810
+2026-11-18T09:32:54Z INFO  [agent-ws] trace=7cb923f5f5edf382 agent=93789 tenant=northwind-health websocket connected
+2026-11-18T09:33:05Z INFO  [dialer-svc] trace=d08012b896c56fe7 campaign=97232 tenant=contoso-bank dialed batch size=1830
+2026-11-18T09:33:11Z INFO  [agent-ws] trace=0075d3d5ba94aa66 agent=33292 tenant=contoso-bank websocket connected
+2026-11-18T09:33:30Z INFO  [agent-ws] trace=ebc929145176a9d1 agent=88956 tenant=acme-collections websocket connected
+2026-11-18T09:33:50Z INFO  [dialer-svc] trace=beced21a54c7743b campaign=28434 tenant=acme-collections dialed batch size=4066
+2026-11-18T09:33:53Z INFO  [dialer-svc] trace=f68c62e6e2a45909 campaign=93386 tenant=contoso-bank dialed batch size=1377
+2026-11-18T09:33:56Z WARN  [agent-ws] trace=35adde8843e4f668 agent=11493 tenant=contoso-bank heartbeat missed count=3660
+2026-11-18T09:34:04Z INFO  [report-svc] trace=0053f649b86d066b report=24160 tenant=contoso-bank generated rows=2104
+2026-11-18T09:34:06Z INFO  [agent-ws] trace=e1bbb8cd7e3a9f07 agent=64266 tenant=fabrikam-retail websocket connected
+2026-11-18T09:34:19Z INFO  [agent-ws] trace=dd326d9cc9ea356a agent=72847 tenant=fabrikam-retail websocket connected
+2026-11-18T09:34:38Z INFO  [auth-svc] trace=cc9803de12de9e5a login ok user=69151 tenant=northwind-health method=oidc
+2026-11-18T09:34:40Z INFO  [dialer-svc] trace=5780be1712fecc2b campaign=23726 tenant=contoso-bank dialed batch size=2141
+2026-11-18T09:34:46Z ERROR [auth-svc] trace=981262ac5683ede0 SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=22203
+2026-11-18T09:35:06Z ERROR [auth-svc] trace=6f27c1b9e3c6dedb SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=89602
+2026-11-18T09:35:12Z INFO  [dialer-svc] trace=b27b7bb468c690b2 campaign=34901 tenant=contoso-bank dialed batch size=1685
+2026-11-18T09:35:30Z INFO  [report-svc] trace=188df23b3ccff6eb report=48980 tenant=contoso-bank generated rows=2308
+2026-11-18T09:35:32Z INFO  [agent-ws] trace=00fa0eb45c5f48d4 agent=17144 tenant=fabrikam-retail websocket connected
+2026-11-18T09:35:46Z INFO  [dialer-svc] trace=34fadee106969d48 campaign=22712 tenant=fabrikam-retail dialed batch size=1637
+2026-11-18T09:35:52Z INFO  [auth-svc] trace=c8edabdd4ef03f80 login ok user=25139 tenant=acme-collections method=oidc
+2026-11-18T09:36:05Z INFO  [agent-ws] trace=6334fa2a8b4bd7e7 agent=94130 tenant=contoso-bank websocket connected
+2026-11-18T09:36:11Z INFO  [agent-ws] trace=0b6c03c8721e5419 agent=34455 tenant=fabrikam-retail websocket connected
+2026-11-18T09:36:20Z INFO  [agent-ws] trace=0fc79913907276ea agent=45200 tenant=contoso-bank websocket connected
+2026-11-18T09:36:25Z INFO  [report-svc] trace=cee4e5125802b640 report=97574 tenant=acme-collections generated rows=704
+2026-11-18T09:36:43Z INFO  [agent-ws] trace=6319629bd73e7bb9 agent=17993 tenant=northwind-health websocket connected
+2026-11-18T09:37:00Z INFO  [agent-ws] trace=4c81926079ec533c agent=40886 tenant=fabrikam-retail websocket connected
+2026-11-18T09:37:03Z INFO  [agent-ws] trace=844e250be684390c agent=84870 tenant=acme-collections websocket connected
+2026-11-18T09:37:22Z INFO  [auth-svc] trace=f2f5b1762c41cbd3 login ok user=68856 tenant=northwind-health method=oidc
+2026-11-18T09:37:28Z ERROR [script-engine] trace=140ff5896c624c2c DELETE script_url id=15593 failed: row already deleted by concurrent request tenant=northwind-health
+2026-11-18T09:37:42Z INFO  [dialer-svc] trace=e92a7b9751db1a37 campaign=43801 tenant=northwind-health dialed batch size=4876
+2026-11-18T09:37:45Z INFO  [dialer-svc] trace=46b518dedb4bb8eb campaign=52746 tenant=fabrikam-retail dialed batch size=4524
+2026-11-18T09:38:02Z INFO  [agent-ws] trace=6b6a8061c81c8d31 agent=78493 tenant=acme-collections websocket connected
+2026-11-18T09:38:06Z INFO  [agent-ws] trace=c2250530952a5345 agent=87061 tenant=northwind-health websocket connected
+2026-11-18T09:38:10Z ERROR [dialer-svc] trace=693016eae0bda1ee gRPC call to script-engine failed status=UNAVAILABLE deadline=4389ms campaign=55071 tenant=acme-collections
+2026-11-18T09:38:19Z INFO  [agent-ws] trace=099759a37919955c agent=89817 tenant=fabrikam-retail websocket connected
+2026-11-18T09:38:25Z INFO  [dialer-svc] trace=66d71d97b193c8b8 campaign=99235 tenant=northwind-health dialed batch size=4988
+2026-11-18T09:38:27Z INFO  [agent-ws] trace=79a7e63bbee975da agent=16460 tenant=contoso-bank websocket connected
+2026-11-18T09:38:36Z ERROR [auth-svc] trace=d7c4caed47c4cc51 SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=50756
+2026-11-18T09:38:52Z ERROR [auth-svc] trace=f96671a54cec495b OIDC token exchange failed tenant=acme-collections error=invalid_grant detail="authorization code expired or already used" user=27614
+2026-11-18T09:39:07Z WARN  [dialer-svc] trace=a543148e9adfe981 campaign=64627 tenant=contoso-bank lines-per-agent=2209 below target
+2026-11-18T09:39:10Z INFO  [dialer-svc] trace=84396fc0c26e2706 campaign=73499 tenant=northwind-health dialed batch size=3337
+2026-11-18T09:39:22Z WARN  [agent-ws] trace=81bd55d5b5a6571c agent=50779 tenant=northwind-health heartbeat missed count=539
+2026-11-18T09:39:35Z INFO  [dialer-svc] trace=d53ae57fe00bd534 campaign=35265 tenant=acme-collections dialed batch size=1425
+2026-11-18T09:39:42Z WARN  [agent-ws] trace=eb04159c0cf173f9 agent=69827 tenant=northwind-health heartbeat missed count=272
+2026-11-18T09:39:54Z INFO  [report-svc] trace=659e0258814ff657 report=70846 tenant=contoso-bank generated rows=3019
+2026-11-18T09:39:58Z INFO  [auth-svc] trace=7233d5af98133da1 login ok user=74066 tenant=northwind-health method=oidc
+2026-11-18T09:40:04Z ERROR [script-engine] trace=5820b3f25989dd6c DELETE script_url id=82264 failed: row already deleted by concurrent request tenant=fabrikam-retail
+2026-11-18T09:40:10Z WARN  [agent-ws] trace=62f5f7c20706fec2 agent=47364 tenant=contoso-bank heartbeat missed count=742
+2026-11-18T09:40:12Z INFO  [dialer-svc] trace=ad7d6f8139a0f145 campaign=94853 tenant=northwind-health dialed batch size=1815
+2026-11-18T09:40:19Z INFO  [dialer-svc] trace=c7c1fb1bdd58631b campaign=12628 tenant=fabrikam-retail dialed batch size=4206
+2026-11-18T09:40:20Z INFO  [agent-ws] trace=022aaddacd0579e2 agent=88792 tenant=northwind-health websocket connected
+2026-11-18T09:40:28Z INFO  [dialer-svc] trace=6060b1ebe53e5f4c campaign=65549 tenant=contoso-bank dialed batch size=2257
+2026-11-18T09:40:40Z INFO  [agent-ws] trace=8548867bad5cba24 agent=49602 tenant=northwind-health websocket connected
+2026-11-18T09:41:00Z INFO  [agent-ws] trace=a9902071ffda9a93 agent=77045 tenant=acme-collections websocket connected
+2026-11-18T09:41:12Z INFO  [auth-svc] trace=7b53359e1bacbd0d login ok user=99707 tenant=contoso-bank method=oidc
+2026-11-18T09:41:15Z INFO  [agent-ws] trace=a7f7745142da8609 agent=46291 tenant=contoso-bank websocket connected
+2026-11-18T09:41:25Z INFO  [dialer-svc] trace=a91883fc6772fe9f campaign=88647 tenant=northwind-health dialed batch size=467
+2026-11-18T09:41:36Z INFO  [auth-svc] trace=e82b5b364269c28c login ok user=48745 tenant=acme-collections method=oidc
+2026-11-18T09:41:50Z INFO  [agent-ws] trace=309e47bad0e656e5 agent=84978 tenant=acme-collections websocket connected
+2026-11-18T09:42:01Z INFO  [report-svc] trace=79c9c839c8ef0377 report=93665 tenant=northwind-health generated rows=4381
+2026-11-18T09:42:13Z INFO  [agent-ws] trace=18fc83b74b356e9a agent=33741 tenant=northwind-health websocket connected
+2026-11-18T09:42:29Z INFO  [dialer-svc] trace=ae01a122f269921c campaign=33995 tenant=contoso-bank dialed batch size=4581
+2026-11-18T09:42:40Z INFO  [auth-svc] trace=df162ec3be848aa2 login ok user=39272 tenant=northwind-health method=oidc
+2026-11-18T09:42:50Z INFO  [agent-ws] trace=4b46ef3395e7f614 agent=44152 tenant=contoso-bank websocket connected
+2026-11-18T09:43:05Z WARN  [agent-ws] trace=948f664a9565257b agent=93151 tenant=fabrikam-retail heartbeat missed count=441
+2026-11-18T09:43:25Z INFO  [dialer-svc] trace=ae423568de14553b campaign=25704 tenant=northwind-health dialed batch size=4101
+2026-11-18T09:43:38Z INFO  [auth-svc] trace=fe0a824e232a5e82 login ok user=29762 tenant=fabrikam-retail method=oidc
+2026-11-18T09:43:45Z INFO  [agent-ws] trace=b7360c4fdcc5d975 agent=51469 tenant=fabrikam-retail websocket connected
+2026-11-18T09:43:51Z WARN  [dialer-svc] trace=2d445af8fc9476b1 campaign=92710 tenant=fabrikam-retail lines-per-agent=2726 below target
+2026-11-18T09:44:02Z INFO  [auth-svc] trace=c2dd901d359a1533 login ok user=45851 tenant=acme-collections method=oidc
+2026-11-18T09:44:08Z INFO  [auth-svc] trace=9d4e8b5d2120bfba login ok user=21539 tenant=northwind-health method=oidc
+2026-11-18T09:44:22Z INFO  [auth-svc] trace=0131ff3b62210670 login ok user=72573 tenant=fabrikam-retail method=oidc
+2026-11-18T09:44:24Z INFO  [auth-svc] trace=d54e7948c1c0c5e3 login ok user=52233 tenant=contoso-bank method=oidc
+2026-11-18T09:44:41Z INFO  [dialer-svc] trace=e0821918b18ad67d campaign=39657 tenant=acme-collections dialed batch size=2040
+2026-11-18T09:44:53Z INFO  [dialer-svc] trace=4e5d8f1296b31f4a campaign=75973 tenant=acme-collections dialed batch size=3144
+2026-11-18T09:44:59Z INFO  [dialer-svc] trace=ba53312274b79620 campaign=48119 tenant=acme-collections dialed batch size=2444
+2026-11-18T09:45:16Z INFO  [auth-svc] trace=ff02f5b057bd56c9 login ok user=27536 tenant=contoso-bank method=oidc
+2026-11-18T09:45:32Z INFO  [agent-ws] trace=3a799efa04e55bd5 agent=62873 tenant=northwind-health websocket connected
+2026-11-18T09:45:40Z INFO  [report-svc] trace=812faa3896f61c09 report=12872 tenant=northwind-health generated rows=1732
+2026-11-18T09:45:46Z INFO  [dialer-svc] trace=c5709e30417b6634 campaign=93928 tenant=acme-collections dialed batch size=3075
+2026-11-18T09:46:04Z INFO  [auth-svc] trace=050dcbfed60bf603 login ok user=95664 tenant=acme-collections method=oidc
+2026-11-18T09:46:06Z INFO  [report-svc] trace=8c1ab2c71fa3ed1f report=59840 tenant=fabrikam-retail generated rows=3641
+2026-11-18T09:46:15Z INFO  [agent-ws] trace=0261c87aa15c159a agent=99881 tenant=northwind-health websocket connected
+2026-11-18T09:46:25Z INFO  [agent-ws] trace=9b0ada0b9f6facc1 agent=45386 tenant=acme-collections websocket connected
+2026-11-18T09:46:30Z INFO  [agent-ws] trace=485f78881e23da4b agent=90962 tenant=acme-collections websocket connected
+2026-11-18T09:46:34Z WARN  [dialer-svc] trace=c72850c13322c68b campaign=89823 tenant=fabrikam-retail lines-per-agent=1629 below target
+2026-11-18T09:46:43Z WARN  [agent-ws] trace=290e3e894b9c22f4 agent=63707 tenant=northwind-health heartbeat missed count=2934
+2026-11-18T09:46:45Z INFO  [auth-svc] trace=00b3700f3c088990 login ok user=53332 tenant=northwind-health method=oidc
+2026-11-18T09:46:46Z INFO  [auth-svc] trace=262e55597e7d9a19 login ok user=97690 tenant=acme-collections method=oidc
+2026-11-18T09:46:49Z WARN  [dialer-svc] trace=3b2d520ba4f34185 campaign=43540 tenant=acme-collections lines-per-agent=831 below target
+2026-11-18T09:47:04Z ERROR [agent-ws] trace=198d13a40cd20e43 Atmosphere broadcaster closed unexpectedly agent=70853 tenant=contoso-bank code=1006
+2026-11-18T09:47:10Z ERROR [auth-svc] trace=1dabb10abd10f87c OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=65836
+2026-11-18T09:47:14Z WARN  [agent-ws] trace=a5aecf37a9d1a28e agent=28139 tenant=acme-collections heartbeat missed count=81
+2026-11-18T09:47:20Z INFO  [agent-ws] trace=d0a17fe85f642a53 agent=22183 tenant=fabrikam-retail websocket connected
+2026-11-18T09:47:31Z INFO  [dialer-svc] trace=d5f0fb6a4596da75 campaign=69839 tenant=fabrikam-retail dialed batch size=3280
+2026-11-18T09:47:44Z INFO  [report-svc] trace=cc0243c6e2d903c8 report=95045 tenant=fabrikam-retail generated rows=3456
+2026-11-18T09:47:50Z INFO  [dialer-svc] trace=e94628206a80cac2 campaign=23593 tenant=acme-collections dialed batch size=1307
+2026-11-18T09:48:09Z INFO  [agent-ws] trace=c7774fae613758c3 agent=90127 tenant=fabrikam-retail websocket connected
+2026-11-18T09:48:21Z INFO  [auth-svc] trace=e3395b1a1ce97871 login ok user=73979 tenant=northwind-health method=oidc
+2026-11-18T09:48:35Z INFO  [agent-ws] trace=032a09e05071e5f0 agent=95848 tenant=acme-collections websocket connected
+2026-11-18T09:48:52Z INFO  [report-svc] trace=b0309aaf85ea16e0 report=78039 tenant=northwind-health generated rows=2773
+2026-11-18T09:49:12Z INFO  [dialer-svc] trace=ad21b4cca9e8f0d8 campaign=55318 tenant=northwind-health dialed batch size=3949
+2026-11-18T09:49:25Z INFO  [dialer-svc] trace=282c6470ef32f72a campaign=94331 tenant=acme-collections dialed batch size=97
+2026-11-18T09:49:42Z WARN  [agent-ws] trace=7ddca413c05db774 agent=19812 tenant=fabrikam-retail heartbeat missed count=1356
+2026-11-18T09:49:53Z INFO  [dialer-svc] trace=8ced470739034b65 campaign=76444 tenant=contoso-bank dialed batch size=414
+2026-11-18T09:50:06Z INFO  [agent-ws] trace=cd1f75a371b65ca1 agent=70174 tenant=northwind-health websocket connected
+2026-11-18T09:50:25Z INFO  [agent-ws] trace=fb0d3cda1e639261 agent=51426 tenant=fabrikam-retail websocket connected
+2026-11-18T09:50:41Z INFO  [report-svc] trace=092c4801698f04f8 report=62879 tenant=acme-collections generated rows=842
+2026-11-18T09:50:59Z INFO  [auth-svc] trace=4dfa21bea335b2c8 login ok user=91142 tenant=acme-collections method=oidc
+2026-11-18T09:51:16Z INFO  [auth-svc] trace=0de4faf4d34794cc login ok user=57624 tenant=fabrikam-retail method=oidc
+2026-11-18T09:51:24Z WARN  [agent-ws] trace=791f49f699966612 agent=91232 tenant=contoso-bank heartbeat missed count=4590
+2026-11-18T09:51:36Z INFO  [report-svc] trace=008ffab938c46b38 report=96364 tenant=acme-collections generated rows=800
+2026-11-18T09:51:47Z INFO  [agent-ws] trace=b3bc912f5fb7474e agent=78417 tenant=contoso-bank websocket connected
+2026-11-18T09:51:51Z INFO  [dialer-svc] trace=b783e1d5d26404b9 campaign=28408 tenant=northwind-health dialed batch size=4035
+2026-11-18T09:52:05Z INFO  [dialer-svc] trace=da296905ee22a70b campaign=25826 tenant=northwind-health dialed batch size=1538
+2026-11-18T09:52:18Z INFO  [dialer-svc] trace=6a1aba9dc1d48a10 campaign=24125 tenant=northwind-health dialed batch size=2770
+2026-11-18T09:52:20Z ERROR [dialer-svc] trace=96dd6c82a8909e31 gRPC call to script-engine failed status=UNAVAILABLE deadline=3692ms campaign=69950 tenant=acme-collections
+2026-11-18T09:52:37Z INFO  [dialer-svc] trace=0c6f3051bc788423 campaign=79515 tenant=fabrikam-retail dialed batch size=37
+2026-11-18T09:52:55Z ERROR [dialer-svc] trace=bb01b2a52c745800 gRPC call to script-engine failed status=UNAVAILABLE deadline=1453ms campaign=85832 tenant=fabrikam-retail
+2026-11-18T09:53:00Z INFO  [dialer-svc] trace=fac08fc46b2d9ccc campaign=60418 tenant=contoso-bank dialed batch size=4131
+2026-11-18T09:53:20Z ERROR [dialer-svc] trace=ce072a5273edb223 gRPC call to script-engine failed status=UNAVAILABLE deadline=2810ms campaign=48557 tenant=acme-collections
+2026-11-18T09:53:25Z INFO  [dialer-svc] trace=bca0258eb63d65d5 campaign=51144 tenant=contoso-bank dialed batch size=4489
+2026-11-18T09:53:43Z INFO  [auth-svc] trace=4a636af5b6e1e7ac login ok user=91810 tenant=northwind-health method=oidc
+2026-11-18T09:53:55Z ERROR [dialer-svc] trace=b1be6df28ae0b8a0 gRPC call to script-engine failed status=UNAVAILABLE deadline=1458ms campaign=76046 tenant=northwind-health
+2026-11-18T09:54:06Z INFO  [report-svc] trace=9215583a9532caba report=72963 tenant=contoso-bank generated rows=4608
+2026-11-18T09:54:20Z INFO  [auth-svc] trace=1b41a61e85d1a1ef login ok user=11673 tenant=contoso-bank method=oidc
+2026-11-18T09:54:21Z INFO  [agent-ws] trace=c00c200c4458b006 agent=36201 tenant=acme-collections websocket connected
+2026-11-18T09:54:27Z ERROR [agent-ws] trace=c8cba592b0cad2eb Atmosphere broadcaster closed unexpectedly agent=18130 tenant=contoso-bank code=1006
+2026-11-18T09:54:37Z INFO  [dialer-svc] trace=9db94eee1a3c2131 campaign=69322 tenant=acme-collections dialed batch size=2940
+2026-11-18T09:54:55Z ERROR [auth-svc] trace=ed2e1bcd0c06df90 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=97096
+2026-11-18T09:55:08Z INFO  [agent-ws] trace=be6127a80351b09d agent=17051 tenant=contoso-bank websocket connected
+2026-11-18T09:55:17Z INFO  [dialer-svc] trace=b5a4c55bb4629214 campaign=93071 tenant=fabrikam-retail dialed batch size=1849
+2026-11-18T09:55:29Z INFO  [report-svc] trace=2d6bc88272e588e9 report=48558 tenant=northwind-health generated rows=1587
+2026-11-18T09:55:32Z INFO  [dialer-svc] trace=0a6701436090103c campaign=25643 tenant=northwind-health dialed batch size=4211
+2026-11-18T09:55:46Z INFO  [dialer-svc] trace=d89462e895801c3a campaign=31093 tenant=contoso-bank dialed batch size=1067
+2026-11-18T09:55:55Z INFO  [dialer-svc] trace=edba948427591ad4 campaign=15235 tenant=fabrikam-retail dialed batch size=1270
+2026-11-18T09:56:06Z INFO  [auth-svc] trace=5bab7f4a8cd74c27 login ok user=85061 tenant=contoso-bank method=oidc
+2026-11-18T09:56:09Z WARN  [dialer-svc] trace=2f120b9ef4fd25b7 campaign=38830 tenant=contoso-bank lines-per-agent=4306 below target
+2026-11-18T09:56:26Z INFO  [dialer-svc] trace=67465743897b303d campaign=81182 tenant=northwind-health dialed batch size=3409
+2026-11-18T09:56:29Z INFO  [agent-ws] trace=4b27b0795c5d3f1b agent=53393 tenant=northwind-health websocket connected
+2026-11-18T09:56:36Z ERROR [report-svc] trace=1d5e6aee0240f59a HikariPool-1 - Connection is not available, request timed out after 4600ms tenant=fabrikam-retail
+2026-11-18T09:56:48Z INFO  [agent-ws] trace=5228ed8de2ba9fce agent=99463 tenant=northwind-health websocket connected
+2026-11-18T09:57:01Z ERROR [dialer-svc] trace=e94d4fbe06531d47 gRPC call to script-engine failed status=UNAVAILABLE deadline=4427ms campaign=47070 tenant=acme-collections
+2026-11-18T09:57:18Z WARN  [agent-ws] trace=7c9f3bc37210045a agent=76680 tenant=contoso-bank heartbeat missed count=4215
+2026-11-18T09:57:20Z INFO  [dialer-svc] trace=f2be029f15149755 campaign=77357 tenant=northwind-health dialed batch size=2626
+2026-11-18T09:57:24Z INFO  [dialer-svc] trace=a127dc6bab9b153d campaign=37627 tenant=acme-collections dialed batch size=538
+2026-11-18T09:57:31Z ERROR [auth-svc] trace=b3e6f4c6d428df6c OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=80484
+2026-11-18T09:57:45Z INFO  [auth-svc] trace=b784ae08758fc8fa login ok user=13113 tenant=acme-collections method=oidc
+2026-11-18T09:57:56Z INFO  [dialer-svc] trace=407d0affcb51a911 campaign=33329 tenant=acme-collections dialed batch size=446
+2026-11-18T09:58:14Z INFO  [dialer-svc] trace=737cf8b563561add campaign=63429 tenant=northwind-health dialed batch size=2120
+2026-11-18T09:58:27Z INFO  [agent-ws] trace=88eae7d41e494952 agent=98250 tenant=acme-collections websocket connected
+2026-11-18T09:58:28Z INFO  [auth-svc] trace=d926fe41b36d0121 login ok user=15965 tenant=acme-collections method=oidc
+2026-11-18T09:58:31Z INFO  [agent-ws] trace=9b47e6394d2551eb agent=99899 tenant=acme-collections websocket connected
+2026-11-18T09:58:34Z INFO  [dialer-svc] trace=a9252745d2769c96 campaign=61788 tenant=fabrikam-retail dialed batch size=3126
+2026-11-18T09:58:35Z INFO  [agent-ws] trace=cc27f386cbf925b5 agent=61248 tenant=northwind-health websocket connected
+2026-11-18T09:58:53Z INFO  [dialer-svc] trace=ea06f94be310ff72 campaign=98773 tenant=northwind-health dialed batch size=2443
+2026-11-18T09:59:05Z ERROR [report-svc] trace=1f8c56e0243113fd HikariPool-1 - Connection is not available, request timed out after 4536ms tenant=acme-collections
+2026-11-18T09:59:07Z INFO  [dialer-svc] trace=15cadfaff26d3dd3 campaign=81765 tenant=fabrikam-retail dialed batch size=4402
+2026-11-18T09:59:17Z INFO  [dialer-svc] trace=a55bc44fe7d73d1d campaign=64087 tenant=contoso-bank dialed batch size=1736
+2026-11-18T09:59:34Z INFO  [dialer-svc] trace=40b3af7cd5b211a9 campaign=90856 tenant=northwind-health dialed batch size=1810
+2026-11-18T09:59:41Z INFO  [dialer-svc] trace=8cb6d1f0a5096396 campaign=70458 tenant=acme-collections dialed batch size=4498
+2026-11-18T09:59:44Z INFO  [dialer-svc] trace=b9c037aa3289f58b campaign=22871 tenant=acme-collections dialed batch size=2055
+2026-11-18T10:00:03Z INFO  [agent-ws] trace=a7cd13cbabda06b2 agent=26805 tenant=contoso-bank websocket connected
+2026-11-18T10:00:11Z INFO  [dialer-svc] trace=735d88f37c6166df campaign=51652 tenant=acme-collections dialed batch size=1587
+2026-11-18T10:00:22Z INFO  [auth-svc] trace=911ddc7990c80420 login ok user=29974 tenant=contoso-bank method=oidc
+2026-11-18T10:00:34Z WARN  [dialer-svc] trace=3f05557c502ed818 campaign=10633 tenant=fabrikam-retail lines-per-agent=1383 below target
+2026-11-18T10:00:42Z INFO  [report-svc] trace=adf8f7672261ddef report=57118 tenant=fabrikam-retail generated rows=2268
+2026-11-18T10:00:53Z ERROR [auth-svc] trace=1bdc74a98d3a5d76 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=73828
+2026-11-18T10:00:59Z INFO  [auth-svc] trace=89e2df24e42c0aea login ok user=28350 tenant=acme-collections method=oidc
+2026-11-18T10:01:06Z INFO  [dialer-svc] trace=81d67019d97e8d3c campaign=12441 tenant=acme-collections dialed batch size=619
+2026-11-18T10:01:07Z WARN  [agent-ws] trace=09624ec9e80382eb agent=37886 tenant=fabrikam-retail heartbeat missed count=4835
+2026-11-18T10:01:25Z INFO  [dialer-svc] trace=392a9fc4647ac591 campaign=57948 tenant=fabrikam-retail dialed batch size=1219
+2026-11-18T10:01:44Z INFO  [report-svc] trace=82aa5c4680499bbf report=70909 tenant=contoso-bank generated rows=1098
+2026-11-18T10:01:47Z INFO  [agent-ws] trace=2a74b90caf2537f5 agent=90482 tenant=acme-collections websocket connected
+2026-11-18T10:02:04Z INFO  [dialer-svc] trace=90d9170cf2dec75c campaign=84233 tenant=northwind-health dialed batch size=1469
+2026-11-18T10:02:09Z INFO  [report-svc] trace=c2efda8b38048786 report=15297 tenant=fabrikam-retail generated rows=2941
+2026-11-18T10:02:25Z INFO  [dialer-svc] trace=ab286d090af57e60 campaign=40673 tenant=contoso-bank dialed batch size=3028
+2026-11-18T10:02:32Z INFO  [agent-ws] trace=7463835eeafb9f20 agent=71561 tenant=contoso-bank websocket connected
+2026-11-18T10:02:34Z INFO  [dialer-svc] trace=d463c183a2317211 campaign=78337 tenant=contoso-bank dialed batch size=847
+2026-11-18T10:02:43Z WARN  [agent-ws] trace=2c816bf091f60406 agent=81349 tenant=contoso-bank heartbeat missed count=4742
+2026-11-18T10:02:56Z INFO  [auth-svc] trace=d5e14d1fe5f22dfb login ok user=95634 tenant=contoso-bank method=oidc
+2026-11-18T10:02:59Z INFO  [agent-ws] trace=5a57860767e54646 agent=77681 tenant=fabrikam-retail websocket connected
+2026-11-18T10:03:11Z INFO  [agent-ws] trace=e1ccff0d8078636d agent=10864 tenant=fabrikam-retail websocket connected
+2026-11-18T10:03:16Z INFO  [agent-ws] trace=47e321c2a4bae8bf agent=77441 tenant=northwind-health websocket connected
+2026-11-18T10:03:23Z INFO  [dialer-svc] trace=d123f7c1b7a1267e campaign=88908 tenant=northwind-health dialed batch size=2969
+2026-11-18T10:03:27Z INFO  [auth-svc] trace=acdbd5f27b44acd0 login ok user=24855 tenant=fabrikam-retail method=oidc
+2026-11-18T10:03:43Z INFO  [agent-ws] trace=0b0b81de3e612d66 agent=12942 tenant=northwind-health websocket connected
+2026-11-18T10:03:48Z INFO  [auth-svc] trace=0a086989833c8f55 login ok user=92515 tenant=northwind-health method=oidc
+2026-11-18T10:04:07Z INFO  [dialer-svc] trace=f54f1b928442906f campaign=33597 tenant=northwind-health dialed batch size=2117
+2026-11-18T10:04:20Z INFO  [auth-svc] trace=72fefdc23772aa97 login ok user=21239 tenant=acme-collections method=oidc
+2026-11-18T10:04:40Z ERROR [agent-ws] trace=6928043ed492b51a Atmosphere broadcaster closed unexpectedly agent=38752 tenant=fabrikam-retail code=1006
+2026-11-18T10:05:00Z INFO  [dialer-svc] trace=b9644e4f2aefcf3b campaign=44671 tenant=northwind-health dialed batch size=4186
+2026-11-18T10:05:11Z ERROR [dialer-svc] trace=043d72db1bcb404c gRPC call to script-engine failed status=UNAVAILABLE deadline=3159ms campaign=27329 tenant=acme-collections
+2026-11-18T10:05:18Z INFO  [agent-ws] trace=2d6b8a4e18a70609 agent=89365 tenant=fabrikam-retail websocket connected
+2026-11-18T10:05:34Z ERROR [auth-svc] trace=1e158e2fc09c2ebe SAML assertion rejected tenant=acme-collections reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=75972
+2026-11-18T10:05:37Z INFO  [agent-ws] trace=004ea81ad3d877a8 agent=80685 tenant=northwind-health websocket connected
+2026-11-18T10:05:51Z INFO  [agent-ws] trace=3abf9c656dd013f3 agent=79444 tenant=contoso-bank websocket connected
+2026-11-18T10:06:07Z WARN  [dialer-svc] trace=bdcbfffccdfba4e9 campaign=87207 tenant=fabrikam-retail lines-per-agent=2873 below target
+2026-11-18T10:06:26Z INFO  [dialer-svc] trace=3b85f6e1c40f5405 campaign=72539 tenant=northwind-health dialed batch size=2087
+2026-11-18T10:06:29Z INFO  [dialer-svc] trace=b58ac73801667221 campaign=34775 tenant=fabrikam-retail dialed batch size=2113
+2026-11-18T10:06:30Z INFO  [auth-svc] trace=a79055b06001f54d login ok user=10942 tenant=acme-collections method=oidc
+2026-11-18T10:06:37Z INFO  [report-svc] trace=279f91ab1b4909b6 report=57483 tenant=contoso-bank generated rows=3351
+2026-11-18T10:06:51Z INFO  [auth-svc] trace=908e3a956c6e8796 login ok user=80268 tenant=contoso-bank method=oidc
+2026-11-18T10:07:03Z INFO  [auth-svc] trace=c8a65b858d56bff6 login ok user=64162 tenant=fabrikam-retail method=oidc
+2026-11-18T10:07:21Z INFO  [agent-ws] trace=40f7924b7bd7b4bf agent=82733 tenant=contoso-bank websocket connected
+2026-11-18T10:07:31Z INFO  [auth-svc] trace=bf70c0421e7c6795 login ok user=96413 tenant=fabrikam-retail method=oidc
+2026-11-18T10:07:39Z INFO  [agent-ws] trace=668b28da8222cd7f agent=38109 tenant=northwind-health websocket connected
+2026-11-18T10:07:50Z WARN  [dialer-svc] trace=a2c8cf62f6ee137d campaign=61000 tenant=acme-collections lines-per-agent=1318 below target
+2026-11-18T10:07:51Z WARN  [dialer-svc] trace=1690636b6f74e55d campaign=88675 tenant=northwind-health lines-per-agent=3865 below target
+2026-11-18T10:07:54Z INFO  [dialer-svc] trace=b9787c4b09aa5570 campaign=89826 tenant=contoso-bank dialed batch size=657
+2026-11-18T10:08:07Z ERROR [dialer-svc] trace=f6a9e3e3b62bccb1 gRPC call to script-engine failed status=UNAVAILABLE deadline=4270ms campaign=47548 tenant=acme-collections
+2026-11-18T10:08:27Z INFO  [dialer-svc] trace=33a315f302bdeabe campaign=67536 tenant=northwind-health dialed batch size=4051
+2026-11-18T10:08:44Z INFO  [dialer-svc] trace=b2cd9a0a840c5cb0 campaign=76918 tenant=acme-collections dialed batch size=4913
+2026-11-18T10:08:52Z INFO  [auth-svc] trace=0012d399a7af5545 login ok user=41359 tenant=acme-collections method=oidc
+2026-11-18T10:08:58Z INFO  [dialer-svc] trace=65281970ab6ef8dd campaign=56285 tenant=contoso-bank dialed batch size=3274
+2026-11-18T10:09:11Z INFO  [auth-svc] trace=48d495a48cb21aa2 login ok user=21818 tenant=acme-collections method=oidc
+2026-11-18T10:09:29Z ERROR [dialer-svc] trace=f68ae9b79b3aa1d1 gRPC call to script-engine failed status=UNAVAILABLE deadline=2267ms campaign=39661 tenant=acme-collections
+2026-11-18T10:09:36Z INFO  [agent-ws] trace=2ccf147242d7f112 agent=10609 tenant=fabrikam-retail websocket connected
+2026-11-18T10:09:50Z INFO  [agent-ws] trace=f26f9b195708013e agent=48568 tenant=acme-collections websocket connected
+2026-11-18T10:09:54Z WARN  [dialer-svc] trace=b1b68ecd400945ce campaign=85352 tenant=contoso-bank lines-per-agent=4408 below target
+2026-11-18T10:10:09Z ERROR [script-engine] trace=c68da4b2f613bda0 DELETE script_url id=54520 failed: row already deleted by concurrent request tenant=fabrikam-retail
+2026-11-18T10:10:24Z INFO  [auth-svc] trace=114b3c79420079f5 login ok user=25239 tenant=acme-collections method=oidc
+2026-11-18T10:10:37Z INFO  [auth-svc] trace=f49816ad6994bf84 login ok user=51383 tenant=northwind-health method=oidc
+2026-11-18T10:10:49Z INFO  [agent-ws] trace=17cf775f498bcf67 agent=42539 tenant=acme-collections websocket connected
+2026-11-18T10:11:02Z INFO  [auth-svc] trace=2db13debee6ffbea login ok user=82686 tenant=contoso-bank method=oidc
+2026-11-18T10:11:18Z INFO  [dialer-svc] trace=f27655132ecaf629 campaign=45268 tenant=northwind-health dialed batch size=4701
+2026-11-18T10:11:25Z INFO  [agent-ws] trace=43f19b58df6c0d60 agent=41726 tenant=northwind-health websocket connected
+2026-11-18T10:11:32Z INFO  [dialer-svc] trace=1b4ffd5fc7688339 campaign=30446 tenant=northwind-health dialed batch size=2918
+2026-11-18T10:11:36Z ERROR [dialer-svc] trace=7b777e71d91738f8 gRPC call to script-engine failed status=UNAVAILABLE deadline=4437ms campaign=15539 tenant=acme-collections
+2026-11-18T10:11:48Z INFO  [auth-svc] trace=2ed0b0b27da56b6e login ok user=46009 tenant=fabrikam-retail method=oidc
+2026-11-18T10:12:05Z INFO  [dialer-svc] trace=869699010ddca788 campaign=26809 tenant=northwind-health dialed batch size=4726
+2026-11-18T10:12:19Z INFO  [agent-ws] trace=dc432ed564caa1c7 agent=55519 tenant=acme-collections websocket connected
+2026-11-18T10:12:25Z INFO  [agent-ws] trace=b0701a5350ce857f agent=70302 tenant=acme-collections websocket connected
+2026-11-18T10:12:26Z INFO  [dialer-svc] trace=534fc96d19ca9c1b campaign=86153 tenant=northwind-health dialed batch size=3110
+2026-11-18T10:12:38Z INFO  [auth-svc] trace=3cb526d7434a130e login ok user=81901 tenant=contoso-bank method=oidc
+2026-11-18T10:12:47Z INFO  [agent-ws] trace=6c8785467faf6458 agent=34105 tenant=contoso-bank websocket connected
+2026-11-18T10:12:54Z INFO  [agent-ws] trace=7362f9b74795cd1d agent=62506 tenant=contoso-bank websocket connected
+2026-11-18T10:13:00Z INFO  [auth-svc] trace=3c5dba42cdd8af09 login ok user=45382 tenant=northwind-health method=oidc
+2026-11-18T10:13:18Z INFO  [agent-ws] trace=f58ab7c7cccf4130 agent=29116 tenant=fabrikam-retail websocket connected
+2026-11-18T10:13:23Z INFO  [agent-ws] trace=226cbc6a7fe5a4b6 agent=65249 tenant=acme-collections websocket connected
+2026-11-18T10:13:40Z INFO  [auth-svc] trace=8fe84e20403fd582 login ok user=49326 tenant=contoso-bank method=oidc
+2026-11-18T10:13:59Z INFO  [dialer-svc] trace=d05661993728ddc2 campaign=17869 tenant=acme-collections dialed batch size=1340
+2026-11-18T10:14:08Z INFO  [agent-ws] trace=5c6801d642803aa0 agent=53864 tenant=acme-collections websocket connected
+2026-11-18T10:14:20Z INFO  [auth-svc] trace=1f096b9d696929b2 login ok user=12599 tenant=contoso-bank method=oidc
+2026-11-18T10:14:32Z ERROR [auth-svc] trace=c7c2564afab8328f OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=32877
+2026-11-18T10:14:42Z INFO  [agent-ws] trace=9d1911a5618dde71 agent=20277 tenant=fabrikam-retail websocket connected
+2026-11-18T10:14:52Z INFO  [agent-ws] trace=edb68b81cec68cfe agent=93962 tenant=northwind-health websocket connected
+2026-11-18T10:15:03Z INFO  [agent-ws] trace=57f7d71f2978cc73 agent=20369 tenant=fabrikam-retail websocket connected
+2026-11-18T10:15:11Z INFO  [dialer-svc] trace=653c8f74a5076897 campaign=89349 tenant=contoso-bank dialed batch size=2193
+2026-11-18T10:15:20Z ERROR [auth-svc] trace=2ad55c0b69fb2fe6 SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=69020
+2026-11-18T10:15:26Z ERROR [auth-svc] trace=2abaa4f935e80364 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=20494
+2026-11-18T10:15:39Z INFO  [dialer-svc] trace=06bfd9c40dc78104 campaign=81884 tenant=acme-collections dialed batch size=3878
+2026-11-18T10:15:52Z INFO  [agent-ws] trace=27c00f899e3bf1b3 agent=44400 tenant=acme-collections websocket connected
+2026-11-18T10:15:55Z INFO  [auth-svc] trace=bcd2e8eb3f5560cd login ok user=40062 tenant=fabrikam-retail method=oidc
+2026-11-18T10:16:05Z INFO  [agent-ws] trace=2bacf712d6a919e8 agent=79041 tenant=northwind-health websocket connected
+2026-11-18T10:16:06Z INFO  [dialer-svc] trace=f99863f27799fddb campaign=72410 tenant=contoso-bank dialed batch size=2666
+2026-11-18T10:16:24Z ERROR [dialer-svc] trace=98fb47279740b212 gRPC call to script-engine failed status=UNAVAILABLE deadline=4419ms campaign=33204 tenant=acme-collections
+2026-11-18T10:16:39Z INFO  [auth-svc] trace=88a613b4a3b81f92 login ok user=93858 tenant=fabrikam-retail method=oidc
+2026-11-18T10:16:49Z ERROR [dialer-svc] trace=5da3f9cf4ed0730d gRPC call to script-engine failed status=UNAVAILABLE deadline=735ms campaign=67915 tenant=acme-collections
+2026-11-18T10:17:03Z INFO  [dialer-svc] trace=d0bcbad585f80d9b campaign=10012 tenant=contoso-bank dialed batch size=88
+2026-11-18T10:17:08Z INFO  [agent-ws] trace=ec0dfc3ab011b125 agent=11090 tenant=fabrikam-retail websocket connected
+2026-11-18T10:17:24Z ERROR [report-svc] trace=6e310234c4100108 HikariPool-1 - Connection is not available, request timed out after 2456ms tenant=fabrikam-retail
+2026-11-18T10:17:34Z INFO  [auth-svc] trace=6967858630463008 login ok user=58974 tenant=acme-collections method=oidc
+2026-11-18T10:17:52Z INFO  [agent-ws] trace=d413c85063c4e76d agent=94671 tenant=northwind-health websocket connected
+2026-11-18T10:18:05Z INFO  [dialer-svc] trace=84408e983d53ec43 campaign=91962 tenant=acme-collections dialed batch size=3460
+2026-11-18T10:18:25Z WARN  [dialer-svc] trace=882d7fc1be3074f8 campaign=94994 tenant=contoso-bank lines-per-agent=2334 below target
+2026-11-18T10:18:34Z INFO  [agent-ws] trace=1c4050454a22eae9 agent=27907 tenant=acme-collections websocket connected
+2026-11-18T10:18:49Z INFO  [auth-svc] trace=04f718c85215b503 login ok user=34613 tenant=contoso-bank method=oidc
+2026-11-18T10:18:54Z INFO  [dialer-svc] trace=44e9f8fb4838a888 campaign=23405 tenant=acme-collections dialed batch size=1525
+2026-11-18T10:18:59Z INFO  [report-svc] trace=03c501fe269334ef report=21822 tenant=acme-collections generated rows=1909
+2026-11-18T10:19:15Z INFO  [dialer-svc] trace=5f13e10bff7a884d campaign=75325 tenant=fabrikam-retail dialed batch size=2554
+2026-11-18T10:19:30Z INFO  [report-svc] trace=c02553ead7f2a678 report=20515 tenant=acme-collections generated rows=2707
+2026-11-18T10:19:35Z INFO  [dialer-svc] trace=2e7d952b785b8a07 campaign=81197 tenant=fabrikam-retail dialed batch size=586
+2026-11-18T10:19:42Z ERROR [auth-svc] trace=c4a531cdf97f4994 SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=25985
+2026-11-18T10:19:50Z INFO  [agent-ws] trace=75f9423032fd73c5 agent=14392 tenant=fabrikam-retail websocket connected
+2026-11-18T10:19:54Z INFO  [agent-ws] trace=f6121d2cae7300eb agent=61003 tenant=northwind-health websocket connected
+2026-11-18T10:20:04Z ERROR [dialer-svc] trace=1f44aa88855b6c5b gRPC call to script-engine failed status=UNAVAILABLE deadline=347ms campaign=82034 tenant=acme-collections
+2026-11-18T10:20:13Z INFO  [agent-ws] trace=0d559b64e3347bac agent=57241 tenant=contoso-bank websocket connected
+2026-11-18T10:20:20Z ERROR [script-engine] trace=2ad820ca03db7a2e DELETE script_url id=52534 failed: row already deleted by concurrent request tenant=northwind-health
+2026-11-18T10:20:29Z INFO  [auth-svc] trace=0ac013d5f80590f0 login ok user=11170 tenant=fabrikam-retail method=oidc
+2026-11-18T10:20:48Z WARN  [dialer-svc] trace=c552f3c55f13fb98 campaign=30315 tenant=fabrikam-retail lines-per-agent=4886 below target
+2026-11-18T10:20:51Z INFO  [dialer-svc] trace=56a2d49d9e5f8273 campaign=99908 tenant=fabrikam-retail dialed batch size=750
+2026-11-18T10:20:53Z INFO  [dialer-svc] trace=7ce3456320363a73 campaign=24076 tenant=northwind-health dialed batch size=4395
+2026-11-18T10:21:01Z INFO  [agent-ws] trace=b072afc805776108 agent=35292 tenant=contoso-bank websocket connected
+2026-11-18T10:21:14Z INFO  [agent-ws] trace=b4e570ba7c3cc2bc agent=15175 tenant=northwind-health websocket connected
+2026-11-18T10:21:29Z INFO  [auth-svc] trace=8b2ab7592fc6c4e6 login ok user=84278 tenant=fabrikam-retail method=oidc
+2026-11-18T10:21:41Z INFO  [agent-ws] trace=dc4db762ea1af7d2 agent=88470 tenant=fabrikam-retail websocket connected
+2026-11-18T10:21:59Z INFO  [dialer-svc] trace=436adb9dd1c56a00 campaign=48754 tenant=northwind-health dialed batch size=3683
+2026-11-18T10:22:17Z INFO  [agent-ws] trace=2f7f2cd7bbd0fe6c agent=59681 tenant=acme-collections websocket connected
+2026-11-18T10:22:18Z INFO  [auth-svc] trace=10372a5cb893b08a login ok user=52034 tenant=contoso-bank method=oidc
+2026-11-18T10:22:36Z WARN  [agent-ws] trace=c40726547f5f61aa agent=99551 tenant=northwind-health heartbeat missed count=4295
+2026-11-18T10:22:54Z INFO  [dialer-svc] trace=52702b29a41247a2 campaign=63713 tenant=contoso-bank dialed batch size=2644
+2026-11-18T10:22:58Z INFO  [dialer-svc] trace=df9d39102dbb45bd campaign=27009 tenant=acme-collections dialed batch size=360
+2026-11-18T10:23:00Z INFO  [dialer-svc] trace=922ddab608252b39 campaign=22943 tenant=fabrikam-retail dialed batch size=1571
+2026-11-18T10:23:13Z INFO  [auth-svc] trace=9b1fc6d1388149dc login ok user=58018 tenant=contoso-bank method=oidc
+2026-11-18T10:23:16Z INFO  [dialer-svc] trace=cd0fa4a677d2b94f campaign=20480 tenant=northwind-health dialed batch size=4027
+2026-11-18T10:23:18Z INFO  [agent-ws] trace=9def57b4d2da43ec agent=17641 tenant=fabrikam-retail websocket connected
+2026-11-18T10:23:27Z INFO  [auth-svc] trace=374539f2f1d188b9 login ok user=20215 tenant=acme-collections method=oidc
+2026-11-18T10:23:44Z INFO  [dialer-svc] trace=317046b930807a5d campaign=60506 tenant=northwind-health dialed batch size=4357
+2026-11-18T10:24:01Z INFO  [auth-svc] trace=bf00f56c6a4989a6 login ok user=83156 tenant=northwind-health method=oidc
+2026-11-18T10:24:05Z INFO  [report-svc] trace=e200c1576d54c95a report=97194 tenant=contoso-bank generated rows=3759
+2026-11-18T10:24:09Z INFO  [dialer-svc] trace=56673e4981338bdc campaign=62632 tenant=northwind-health dialed batch size=4507
+2026-11-18T10:24:15Z INFO  [auth-svc] trace=fdd084a18cd2216f login ok user=51307 tenant=fabrikam-retail method=oidc
+2026-11-18T10:24:26Z WARN  [agent-ws] trace=3d9ffe599bc0fa93 agent=52395 tenant=fabrikam-retail heartbeat missed count=3529
+2026-11-18T10:24:45Z INFO  [auth-svc] trace=f62ecf885c29850b login ok user=43303 tenant=fabrikam-retail method=oidc
+2026-11-18T10:25:00Z INFO  [agent-ws] trace=48d3d2cefba3091f agent=14543 tenant=fabrikam-retail websocket connected
+2026-11-18T10:25:20Z INFO  [dialer-svc] trace=fc0145e14ce2afa2 campaign=10860 tenant=northwind-health dialed batch size=2474
+2026-11-18T10:25:28Z INFO  [dialer-svc] trace=8dbcde5aeb4aede6 campaign=46170 tenant=contoso-bank dialed batch size=179
+2026-11-18T10:25:45Z INFO  [auth-svc] trace=5b0c417075dacbbe login ok user=14946 tenant=northwind-health method=oidc
+2026-11-18T10:25:50Z INFO  [dialer-svc] trace=4199322e3ba58126 campaign=42749 tenant=contoso-bank dialed batch size=4771
+2026-11-18T10:26:00Z INFO  [dialer-svc] trace=13c37b5dbbf8da91 campaign=38499 tenant=fabrikam-retail dialed batch size=4663
+2026-11-18T10:26:11Z WARN  [dialer-svc] trace=e85c1ec9d1cbc092 campaign=85527 tenant=northwind-health lines-per-agent=4001 below target
+2026-11-18T10:26:15Z INFO  [auth-svc] trace=1417182a61ad018a login ok user=85534 tenant=contoso-bank method=oidc
+2026-11-18T10:26:17Z ERROR [dialer-svc] trace=de2a2ddfee249b72 gRPC call to script-engine failed status=UNAVAILABLE deadline=3559ms campaign=64594 tenant=acme-collections
+2026-11-18T10:26:21Z ERROR [auth-svc] trace=c704e80ea2466cd7 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=11498
+2026-11-18T10:26:34Z INFO  [dialer-svc] trace=264ae04f909e21ba campaign=80769 tenant=acme-collections dialed batch size=2617
+2026-11-18T10:26:45Z INFO  [agent-ws] trace=bb48bbbaac735be0 agent=16621 tenant=northwind-health websocket connected
+2026-11-18T10:26:58Z ERROR [script-engine] trace=c94f6ed34a2f3876 DELETE script_url id=66614 failed: row already deleted by concurrent request tenant=acme-collections
+2026-11-18T10:27:11Z INFO  [dialer-svc] trace=beccf7609249ee3a campaign=72371 tenant=contoso-bank dialed batch size=678
+2026-11-18T10:27:13Z INFO  [auth-svc] trace=6f3acf3380777ac5 login ok user=62235 tenant=contoso-bank method=oidc
+2026-11-18T10:27:18Z INFO  [report-svc] trace=65339cf07ce4770e report=35966 tenant=fabrikam-retail generated rows=4583
+2026-11-18T10:27:37Z INFO  [dialer-svc] trace=c6da85f144296ca2 campaign=19390 tenant=northwind-health dialed batch size=1987
+2026-11-18T10:27:51Z INFO  [agent-ws] trace=6c6d282b69e08370 agent=98047 tenant=acme-collections websocket connected
+2026-11-18T10:28:03Z INFO  [agent-ws] trace=06326b36a7c8f0c5 agent=87840 tenant=contoso-bank websocket connected
+2026-11-18T10:28:13Z INFO  [dialer-svc] trace=70c2360025545c1a campaign=91681 tenant=contoso-bank dialed batch size=3624
+2026-11-18T10:28:15Z ERROR [dialer-svc] trace=ba7e1b86c1fad753 gRPC call to script-engine failed status=UNAVAILABLE deadline=3064ms campaign=30446 tenant=acme-collections
+2026-11-18T10:28:18Z INFO  [dialer-svc] trace=25ce2a21ed3e2846 campaign=91396 tenant=acme-collections dialed batch size=1993
+2026-11-18T10:28:28Z INFO  [dialer-svc] trace=05d2d205789fed96 campaign=68990 tenant=acme-collections dialed batch size=2501
+2026-11-18T10:28:39Z INFO  [dialer-svc] trace=c017466e85f4c0a2 campaign=81620 tenant=northwind-health dialed batch size=1671
+2026-11-18T10:28:48Z INFO  [auth-svc] trace=e7f2418a953fcfd4 login ok user=59362 tenant=northwind-health method=oidc
+2026-11-18T10:29:05Z INFO  [dialer-svc] trace=ca0841de3360d115 campaign=47226 tenant=northwind-health dialed batch size=494
+2026-11-18T10:29:25Z INFO  [dialer-svc] trace=a90e319d637e3f94 campaign=18729 tenant=fabrikam-retail dialed batch size=70
+2026-11-18T10:29:34Z INFO  [auth-svc] trace=de0e9c534ae0fd7a login ok user=12500 tenant=contoso-bank method=oidc
+2026-11-18T10:29:47Z INFO  [dialer-svc] trace=50c1b8f7e76428c4 campaign=23055 tenant=fabrikam-retail dialed batch size=4167
+2026-11-18T10:30:03Z ERROR [auth-svc] trace=ed25459e8f8937fa OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=70029
+2026-11-18T10:30:04Z INFO  [dialer-svc] trace=be9063fb64b5d9a5 campaign=74216 tenant=contoso-bank dialed batch size=2734
+2026-11-18T10:30:10Z INFO  [dialer-svc] trace=3c77ea4a4d654036 campaign=91950 tenant=contoso-bank dialed batch size=2913
+2026-11-18T10:30:27Z INFO  [dialer-svc] trace=fffcd743e3f16406 campaign=60747 tenant=acme-collections dialed batch size=2112
+2026-11-18T10:30:28Z ERROR [report-svc] trace=e5ad481d577f4c16 HikariPool-1 - Connection is not available, request timed out after 1849ms tenant=contoso-bank
+2026-11-18T10:30:41Z INFO  [auth-svc] trace=ad9112c5f5ea4128 login ok user=78251 tenant=acme-collections method=oidc
+2026-11-18T10:31:01Z ERROR [auth-svc] trace=f8751fd46d2ccf42 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=30021
+2026-11-18T10:31:11Z ERROR [dialer-svc] trace=2379c05fa7087280 gRPC call to script-engine failed status=UNAVAILABLE deadline=1081ms campaign=37100 tenant=acme-collections
+2026-11-18T10:31:30Z INFO  [auth-svc] trace=b483d162b043a39a login ok user=50501 tenant=northwind-health method=oidc
+2026-11-18T10:31:47Z ERROR [dialer-svc] trace=9099a283eedb0ce5 gRPC call to script-engine failed status=UNAVAILABLE deadline=1191ms campaign=96013 tenant=fabrikam-retail
+2026-11-18T10:31:53Z INFO  [agent-ws] trace=e12ff6cdd6eaf269 agent=51628 tenant=acme-collections websocket connected
+2026-11-18T10:31:58Z INFO  [report-svc] trace=7168bdec4da838b7 report=63903 tenant=contoso-bank generated rows=3393
+2026-11-18T10:32:07Z INFO  [dialer-svc] trace=06b4ed272f4b8be8 campaign=27241 tenant=northwind-health dialed batch size=876
+2026-11-18T10:32:27Z INFO  [auth-svc] trace=aff7ff5d3b1d12cf login ok user=40432 tenant=northwind-health method=oidc
+2026-11-18T10:32:28Z INFO  [agent-ws] trace=9ace63ccd89c83f6 agent=75840 tenant=fabrikam-retail websocket connected
+2026-11-18T10:32:44Z INFO  [report-svc] trace=794e08387dcf60fd report=60785 tenant=contoso-bank generated rows=1509
+2026-11-18T10:32:49Z INFO  [dialer-svc] trace=f80443eec3b8d179 campaign=63554 tenant=northwind-health dialed batch size=266
+2026-11-18T10:32:50Z ERROR [dialer-svc] trace=2d54ff2b10ee4f77 gRPC call to script-engine failed status=UNAVAILABLE deadline=1663ms campaign=36812 tenant=acme-collections
+2026-11-18T10:33:05Z ERROR [auth-svc] trace=67a559366d744a0b OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=42346
+2026-11-18T10:33:07Z INFO  [auth-svc] trace=f06b6c129c8b9550 login ok user=61662 tenant=fabrikam-retail method=oidc
+2026-11-18T10:33:26Z INFO  [auth-svc] trace=74f76d09739cafa5 login ok user=24328 tenant=acme-collections method=oidc
+2026-11-18T10:33:28Z ERROR [auth-svc] trace=632c817e8ec57d47 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=15144
+2026-11-18T10:33:45Z INFO  [report-svc] trace=65e5f13f70869a45 report=48165 tenant=acme-collections generated rows=1557
+2026-11-18T10:33:55Z WARN  [dialer-svc] trace=4b5f174b6c267b56 campaign=31821 tenant=contoso-bank lines-per-agent=3781 below target
+2026-11-18T10:34:15Z ERROR [dialer-svc] trace=802b1bf4b8ff615c gRPC call to script-engine failed status=UNAVAILABLE deadline=3702ms campaign=21854 tenant=acme-collections
+2026-11-18T10:34:19Z INFO  [dialer-svc] trace=736d417c52ce55e3 campaign=64206 tenant=northwind-health dialed batch size=3222
+2026-11-18T10:34:20Z INFO  [dialer-svc] trace=52f69081400564b8 campaign=21820 tenant=northwind-health dialed batch size=3726
+2026-11-18T10:34:26Z INFO  [report-svc] trace=730bc657b4cb4613 report=24963 tenant=acme-collections generated rows=749
+2026-11-18T10:34:38Z INFO  [dialer-svc] trace=28ef2f46f323123e campaign=90225 tenant=fabrikam-retail dialed batch size=4193
+2026-11-18T10:34:51Z INFO  [auth-svc] trace=df0ddef190c40e45 login ok user=53934 tenant=acme-collections method=oidc
+2026-11-18T10:34:56Z INFO  [dialer-svc] trace=4edd2a2a6b69b4ae campaign=16725 tenant=northwind-health dialed batch size=1467
+2026-11-18T10:35:06Z INFO  [report-svc] trace=1e18046d2e421840 report=92110 tenant=fabrikam-retail generated rows=2367
+2026-11-18T10:35:11Z ERROR [script-engine] trace=7f6485de75699aef DELETE script_url id=11600 failed: row already deleted by concurrent request tenant=acme-collections
+2026-11-18T10:35:27Z INFO  [auth-svc] trace=37850b5c3ce5988c login ok user=74679 tenant=acme-collections method=oidc
+2026-11-18T10:35:46Z INFO  [auth-svc] trace=99e954331453e17e login ok user=67917 tenant=fabrikam-retail method=oidc
+2026-11-18T10:36:06Z INFO  [dialer-svc] trace=2f51ac6e0c85f154 campaign=37215 tenant=contoso-bank dialed batch size=4569
+2026-11-18T10:36:11Z INFO  [dialer-svc] trace=084d7822da948e70 campaign=29054 tenant=contoso-bank dialed batch size=302
+2026-11-18T10:36:30Z WARN  [agent-ws] trace=1be00f8e0c8d51d2 agent=21495 tenant=contoso-bank heartbeat missed count=2714
+2026-11-18T10:36:44Z ERROR [agent-ws] trace=b107094ea9325ae1 Atmosphere broadcaster closed unexpectedly agent=90096 tenant=northwind-health code=1006
+2026-11-18T10:37:04Z INFO  [auth-svc] trace=ee7576375c3552b3 login ok user=85886 tenant=northwind-health method=oidc
+2026-11-18T10:37:06Z INFO  [dialer-svc] trace=61022b56e5c482ff campaign=58309 tenant=contoso-bank dialed batch size=2646
+2026-11-18T10:37:09Z INFO  [report-svc] trace=1f3cea1d227197ca report=71710 tenant=acme-collections generated rows=2400
+2026-11-18T10:37:18Z INFO  [agent-ws] trace=35845d71b221e1c5 agent=37504 tenant=fabrikam-retail websocket connected
+2026-11-18T10:37:38Z INFO  [dialer-svc] trace=c9c67b51ef13864b campaign=89269 tenant=acme-collections dialed batch size=3964
+2026-11-18T10:37:48Z INFO  [agent-ws] trace=feb9ea24933c8d00 agent=78864 tenant=contoso-bank websocket connected
+2026-11-18T10:38:08Z INFO  [agent-ws] trace=baabd9f2850b7073 agent=75063 tenant=northwind-health websocket connected
+2026-11-18T10:38:24Z INFO  [agent-ws] trace=4a5d6ceab565f64e agent=40503 tenant=northwind-health websocket connected
+2026-11-18T10:38:31Z INFO  [dialer-svc] trace=1e30614fcbf6aa23 campaign=91980 tenant=acme-collections dialed batch size=3810
+2026-11-18T10:38:38Z WARN  [dialer-svc] trace=5982aa44557368cf campaign=15962 tenant=fabrikam-retail lines-per-agent=3393 below target
+2026-11-18T10:38:56Z WARN  [dialer-svc] trace=b0a4f5573381001f campaign=93967 tenant=northwind-health lines-per-agent=94 below target
+2026-11-18T10:39:06Z INFO  [dialer-svc] trace=8ccc617e81b66951 campaign=49358 tenant=acme-collections dialed batch size=2523
+2026-11-18T10:39:17Z INFO  [report-svc] trace=b9720eec65637d1f report=54742 tenant=acme-collections generated rows=2732
+2026-11-18T10:39:36Z INFO  [auth-svc] trace=d5759337549c9eb9 login ok user=35430 tenant=acme-collections method=oidc
+2026-11-18T10:39:47Z ERROR [dialer-svc] trace=7b434a7222c0c475 gRPC call to script-engine failed status=UNAVAILABLE deadline=293ms campaign=94626 tenant=fabrikam-retail
+2026-11-18T10:39:52Z INFO  [auth-svc] trace=be1a070fed83a4c8 login ok user=64257 tenant=contoso-bank method=oidc
+2026-11-18T10:39:54Z WARN  [agent-ws] trace=8e2017e150c4cb4b agent=98892 tenant=contoso-bank heartbeat missed count=4630
+2026-11-18T10:40:12Z INFO  [dialer-svc] trace=2638d8bef83893a2 campaign=18678 tenant=contoso-bank dialed batch size=2898
+2026-11-18T10:40:21Z WARN  [agent-ws] trace=d7a7e7b188c62063 agent=92118 tenant=contoso-bank heartbeat missed count=3075
+2026-11-18T10:40:27Z INFO  [auth-svc] trace=dd56030e1de987a2 login ok user=88012 tenant=fabrikam-retail method=oidc
+2026-11-18T10:40:37Z INFO  [report-svc] trace=1638613769f35b2d report=45585 tenant=contoso-bank generated rows=261
+2026-11-18T10:40:53Z ERROR [auth-svc] trace=4d64bb63866cfb2b OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=38329
+2026-11-18T10:40:59Z INFO  [dialer-svc] trace=8188de48719b2dd6 campaign=22137 tenant=acme-collections dialed batch size=1657
+2026-11-18T10:41:00Z WARN  [dialer-svc] trace=7bc4d138ec737598 campaign=54579 tenant=northwind-health lines-per-agent=1560 below target
+2026-11-18T10:41:17Z INFO  [dialer-svc] trace=fb764637d277ab64 campaign=22878 tenant=contoso-bank dialed batch size=1175
+2026-11-18T10:41:34Z INFO  [auth-svc] trace=6338fb2975992b0a login ok user=14791 tenant=northwind-health method=oidc
+2026-11-18T10:41:51Z INFO  [dialer-svc] trace=164a9b18df3334c6 campaign=87894 tenant=contoso-bank dialed batch size=362
+2026-11-18T10:42:02Z INFO  [agent-ws] trace=a8b331a0c4246277 agent=78233 tenant=acme-collections websocket connected
+2026-11-18T10:42:12Z INFO  [dialer-svc] trace=314aabdd33579b27 campaign=52058 tenant=contoso-bank dialed batch size=1721
+2026-11-18T10:42:22Z INFO  [dialer-svc] trace=45ccaa931e1e5d91 campaign=97965 tenant=contoso-bank dialed batch size=3615
+2026-11-18T10:42:27Z INFO  [dialer-svc] trace=83997ac58f43a250 campaign=91650 tenant=acme-collections dialed batch size=126
+2026-11-18T10:42:31Z INFO  [dialer-svc] trace=243d116d4563abbe campaign=51744 tenant=contoso-bank dialed batch size=4502
+2026-11-18T10:42:41Z INFO  [auth-svc] trace=e46a0b429cfecbd8 login ok user=50812 tenant=northwind-health method=oidc
+2026-11-18T10:42:52Z INFO  [auth-svc] trace=e73e2bc578822064 login ok user=13800 tenant=acme-collections method=oidc
+2026-11-18T10:42:54Z INFO  [dialer-svc] trace=2dd1d45b6454a82a campaign=65897 tenant=acme-collections dialed batch size=707
+2026-11-18T10:43:14Z ERROR [auth-svc] trace=32b9c542d143e0a2 SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=53559
+2026-11-18T10:43:32Z INFO  [dialer-svc] trace=d017010817c95aaa campaign=27274 tenant=fabrikam-retail dialed batch size=4653
+2026-11-18T10:43:47Z INFO  [dialer-svc] trace=f28bf8463b504fda campaign=71675 tenant=contoso-bank dialed batch size=3814
+2026-11-18T10:43:55Z INFO  [dialer-svc] trace=b319f18d2ef03a1b campaign=61390 tenant=contoso-bank dialed batch size=2979
+2026-11-18T10:44:06Z WARN  [dialer-svc] trace=10bbc60d07bf63ee campaign=73898 tenant=contoso-bank lines-per-agent=3715 below target
+2026-11-18T10:44:22Z INFO  [dialer-svc] trace=c497d0a8484204d5 campaign=32387 tenant=fabrikam-retail dialed batch size=3780
+2026-11-18T10:44:34Z INFO  [auth-svc] trace=d14b256c67db0943 login ok user=23491 tenant=northwind-health method=oidc
+2026-11-18T10:44:38Z INFO  [agent-ws] trace=669be896760272ba agent=79828 tenant=acme-collections websocket connected
+2026-11-18T10:44:57Z INFO  [agent-ws] trace=7b7ce7ccf950f7fa agent=30843 tenant=northwind-health websocket connected
+2026-11-18T10:45:10Z INFO  [dialer-svc] trace=faeebacdc8c8ccf9 campaign=66511 tenant=northwind-health dialed batch size=4843
+2026-11-18T10:45:24Z INFO  [auth-svc] trace=a9a0f4ef2c4f5416 login ok user=40953 tenant=contoso-bank method=oidc
+2026-11-18T10:45:27Z INFO  [report-svc] trace=76812ad798986758 report=87616 tenant=fabrikam-retail generated rows=938
+2026-11-18T10:45:38Z INFO  [auth-svc] trace=67e2189bf4b4c704 login ok user=50374 tenant=fabrikam-retail method=oidc
+2026-11-18T10:45:41Z INFO  [auth-svc] trace=a9008ecda51e01ad login ok user=74788 tenant=fabrikam-retail method=oidc
+2026-11-18T10:45:43Z INFO  [dialer-svc] trace=000c14a5cf51a203 campaign=93379 tenant=northwind-health dialed batch size=4759
+2026-11-18T10:45:48Z INFO  [auth-svc] trace=9d96232d63d5e750 login ok user=48207 tenant=fabrikam-retail method=oidc
+2026-11-18T10:46:07Z INFO  [agent-ws] trace=cb5a4d7791fda27f agent=49286 tenant=northwind-health websocket connected
+2026-11-18T10:46:17Z ERROR [dialer-svc] trace=02141a68952d986c gRPC call to script-engine failed status=UNAVAILABLE deadline=2822ms campaign=21703 tenant=acme-collections
+2026-11-18T10:46:37Z ERROR [agent-ws] trace=5e85643c0ffa2366 Atmosphere broadcaster closed unexpectedly agent=48559 tenant=fabrikam-retail code=1006
+2026-11-18T10:46:55Z ERROR [script-engine] trace=dc7abd161c153057 DELETE script_url id=57086 failed: row already deleted by concurrent request tenant=acme-collections
+2026-11-18T10:47:05Z ERROR [auth-svc] trace=5170ca8aa00e0b60 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=61677
+2026-11-18T10:47:18Z INFO  [agent-ws] trace=2c649adfa998c8e1 agent=37684 tenant=fabrikam-retail websocket connected
+2026-11-18T10:47:34Z INFO  [dialer-svc] trace=49d93a08277e0fbc campaign=64687 tenant=fabrikam-retail dialed batch size=2953
+2026-11-18T10:47:39Z INFO  [dialer-svc] trace=e288109db8a9b014 campaign=28873 tenant=acme-collections dialed batch size=130
+2026-11-18T10:47:55Z INFO  [auth-svc] trace=ce52309da46a07c2 login ok user=27985 tenant=northwind-health method=oidc
+2026-11-18T10:48:09Z ERROR [auth-svc] trace=8d5326916c936f69 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=76770
+2026-11-18T10:48:24Z INFO  [agent-ws] trace=01e6ee9a9ac55023 agent=65675 tenant=northwind-health websocket connected
+2026-11-18T10:48:43Z INFO  [agent-ws] trace=ed3353fc692caaae agent=45291 tenant=northwind-health websocket connected
+2026-11-18T10:49:01Z INFO  [auth-svc] trace=b4732eb67bb775d4 login ok user=84468 tenant=acme-collections method=oidc
+2026-11-18T10:49:13Z INFO  [dialer-svc] trace=bb3607b0baed6f49 campaign=28623 tenant=fabrikam-retail dialed batch size=657
+2026-11-18T10:49:30Z ERROR [agent-ws] trace=85fab5ea14072edb Atmosphere broadcaster closed unexpectedly agent=77757 tenant=contoso-bank code=1006
+2026-11-18T10:49:50Z INFO  [dialer-svc] trace=8a08d40ea2395ad5 campaign=99662 tenant=fabrikam-retail dialed batch size=641
+2026-11-18T10:50:09Z INFO  [dialer-svc] trace=02c2b367c74d8df0 campaign=80127 tenant=acme-collections dialed batch size=2816
+2026-11-18T10:50:25Z INFO  [agent-ws] trace=5a589b676bc7b635 agent=53452 tenant=fabrikam-retail websocket connected
+2026-11-18T10:50:35Z INFO  [dialer-svc] trace=c8f72c2dba1ad160 campaign=49855 tenant=acme-collections dialed batch size=4897
+2026-11-18T10:50:54Z INFO  [dialer-svc] trace=0d36f5e492a6f3e6 campaign=32161 tenant=fabrikam-retail dialed batch size=4738
+2026-11-18T10:51:04Z WARN  [dialer-svc] trace=20775ce4151f62f9 campaign=73538 tenant=acme-collections lines-per-agent=2351 below target
+2026-11-18T10:51:21Z INFO  [dialer-svc] trace=47edc6dd9da4ec0f campaign=27372 tenant=contoso-bank dialed batch size=2066
+2026-11-18T10:51:30Z ERROR [auth-svc] trace=977e3f2ce8fe6095 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=32886
+2026-11-18T10:51:35Z INFO  [auth-svc] trace=b365fb7cc853bc55 login ok user=44242 tenant=contoso-bank method=oidc
+2026-11-18T10:51:43Z INFO  [agent-ws] trace=252352f6f7a3f6a6 agent=21062 tenant=acme-collections websocket connected
+2026-11-18T10:52:03Z ERROR [dialer-svc] trace=a9217ddc3cea1f89 gRPC call to script-engine failed status=UNAVAILABLE deadline=3384ms campaign=60222 tenant=northwind-health
+2026-11-18T10:52:18Z INFO  [report-svc] trace=d7825ea3bbff16e9 report=85727 tenant=northwind-health generated rows=1729
+2026-11-18T10:52:30Z INFO  [dialer-svc] trace=76c9aeb22ae7dc19 campaign=16884 tenant=contoso-bank dialed batch size=952
+2026-11-18T10:52:43Z INFO  [agent-ws] trace=aefa823b613a9ff9 agent=40626 tenant=fabrikam-retail websocket connected
+2026-11-18T10:52:56Z INFO  [agent-ws] trace=49ee4969030974c0 agent=66981 tenant=northwind-health websocket connected
+2026-11-18T10:53:11Z INFO  [agent-ws] trace=0a802167f4b3f20e agent=99505 tenant=contoso-bank websocket connected
+2026-11-18T10:53:15Z ERROR [dialer-svc] trace=a6edcaddeb04cd29 gRPC call to script-engine failed status=UNAVAILABLE deadline=3539ms campaign=90017 tenant=contoso-bank
+2026-11-18T10:53:24Z INFO  [agent-ws] trace=958c9cfda7830a8f agent=43468 tenant=contoso-bank websocket connected
+2026-11-18T10:53:37Z INFO  [agent-ws] trace=56604762851b9860 agent=35549 tenant=northwind-health websocket connected
+2026-11-18T10:53:43Z INFO  [dialer-svc] trace=69479974030fe73e campaign=18906 tenant=acme-collections dialed batch size=71
+2026-11-18T10:53:47Z INFO  [agent-ws] trace=4886274cb9aa06f5 agent=38759 tenant=fabrikam-retail websocket connected
+2026-11-18T10:53:56Z INFO  [dialer-svc] trace=98197749f041e4f7 campaign=17455 tenant=acme-collections dialed batch size=755
+2026-11-18T10:54:03Z ERROR [report-svc] trace=9accb00ddb3fb4a2 HikariPool-1 - Connection is not available, request timed out after 984ms tenant=acme-collections
+2026-11-18T10:54:08Z INFO  [agent-ws] trace=4b68d94d40da9c7d agent=34151 tenant=northwind-health websocket connected
+2026-11-18T10:54:23Z INFO  [auth-svc] trace=6d4ec8a4c4f4b844 login ok user=46226 tenant=acme-collections method=oidc
+2026-11-18T10:54:34Z INFO  [dialer-svc] trace=637aa99961ff1d9a campaign=18177 tenant=acme-collections dialed batch size=2273
+2026-11-18T10:54:45Z ERROR [agent-ws] trace=11c4194a70c98336 Atmosphere broadcaster closed unexpectedly agent=33321 tenant=contoso-bank code=1006
+2026-11-18T10:55:01Z ERROR [agent-ws] trace=7df77791a53e62ba Atmosphere broadcaster closed unexpectedly agent=33388 tenant=northwind-health code=1006
+2026-11-18T10:55:05Z INFO  [dialer-svc] trace=1b332e43a4b1cf6a campaign=90473 tenant=fabrikam-retail dialed batch size=1791
+2026-11-18T10:55:20Z INFO  [report-svc] trace=9243a30112068ad6 report=19557 tenant=acme-collections generated rows=287
+2026-11-18T10:55:29Z WARN  [dialer-svc] trace=a3ed033aa7222ea2 campaign=29510 tenant=acme-collections lines-per-agent=4079 below target
+2026-11-18T10:55:30Z ERROR [dialer-svc] trace=00f2baa4931b9fae gRPC call to script-engine failed status=UNAVAILABLE deadline=2703ms campaign=61292 tenant=acme-collections
+2026-11-18T10:55:47Z INFO  [report-svc] trace=d8139af76766d37b report=67154 tenant=fabrikam-retail generated rows=3918
+2026-11-18T10:55:50Z INFO  [auth-svc] trace=9136e5301f0733df login ok user=73185 tenant=acme-collections method=oidc
+2026-11-18T10:56:08Z ERROR [dialer-svc] trace=a1dc9cab0e213ce5 gRPC call to script-engine failed status=UNAVAILABLE deadline=2482ms campaign=62509 tenant=acme-collections
+2026-11-18T10:56:11Z INFO  [agent-ws] trace=c439dfcfc2ad0d97 agent=70245 tenant=contoso-bank websocket connected
+2026-11-18T10:56:21Z INFO  [auth-svc] trace=62588ce9f7aeede8 login ok user=15155 tenant=northwind-health method=oidc
+2026-11-18T10:56:28Z INFO  [dialer-svc] trace=5bf88967b057fcd4 campaign=92656 tenant=fabrikam-retail dialed batch size=876
+2026-11-18T10:56:44Z INFO  [dialer-svc] trace=316e8645092385fe campaign=28342 tenant=fabrikam-retail dialed batch size=1554
+2026-11-18T10:56:45Z INFO  [report-svc] trace=caf0f442102048e6 report=60956 tenant=northwind-health generated rows=4009
+2026-11-18T10:57:03Z INFO  [auth-svc] trace=feeef3e1f7716700 login ok user=68891 tenant=fabrikam-retail method=oidc
+2026-11-18T10:57:04Z INFO  [dialer-svc] trace=1e4182bb67cf5ce0 campaign=15611 tenant=acme-collections dialed batch size=2768
+2026-11-18T10:57:11Z WARN  [dialer-svc] trace=94500024bdb58d06 campaign=29523 tenant=fabrikam-retail lines-per-agent=4397 below target
+2026-11-18T10:57:19Z ERROR [dialer-svc] trace=78a1d98804e1502a gRPC call to script-engine failed status=UNAVAILABLE deadline=4007ms campaign=95699 tenant=acme-collections
+2026-11-18T10:57:39Z INFO  [dialer-svc] trace=0cca0c05a1f619ed campaign=32577 tenant=northwind-health dialed batch size=119
+2026-11-18T10:57:49Z WARN  [agent-ws] trace=d5d9a3852bb24cbc agent=90114 tenant=acme-collections heartbeat missed count=3739
+2026-11-18T10:58:08Z INFO  [dialer-svc] trace=cc96bf4398507072 campaign=75161 tenant=acme-collections dialed batch size=937
+2026-11-18T10:58:28Z INFO  [dialer-svc] trace=d5fd46d7cfbfd796 campaign=54216 tenant=northwind-health dialed batch size=3493
+2026-11-18T10:58:41Z INFO  [agent-ws] trace=0bab8f53c3a4704f agent=37948 tenant=northwind-health websocket connected
+2026-11-18T10:59:00Z INFO  [dialer-svc] trace=c1eecd7a2428185a campaign=45899 tenant=acme-collections dialed batch size=991
+2026-11-18T10:59:14Z INFO  [dialer-svc] trace=3e5f7e23704c19e2 campaign=31627 tenant=contoso-bank dialed batch size=4535
+2026-11-18T10:59:33Z INFO  [dialer-svc] trace=e12f3b2104005940 campaign=30677 tenant=acme-collections dialed batch size=3083
+2026-11-18T10:59:49Z INFO  [dialer-svc] trace=a6d977a1b4ecfe8d campaign=21683 tenant=acme-collections dialed batch size=1471
+2026-11-18T11:00:08Z ERROR [auth-svc] trace=24a167fd34c6ea9b SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=26632
+2026-11-18T11:00:17Z INFO  [agent-ws] trace=b11184e79c4c37b3 agent=32878 tenant=fabrikam-retail websocket connected
+2026-11-18T11:00:19Z INFO  [auth-svc] trace=c8575c8ad3946dc7 login ok user=92207 tenant=fabrikam-retail method=oidc
+2026-11-18T11:00:29Z INFO  [agent-ws] trace=1e14fe0431208bde agent=40885 tenant=acme-collections websocket connected
+2026-11-18T11:00:46Z ERROR [script-engine] trace=76d6dc3938227b0d DELETE script_url id=76524 failed: row already deleted by concurrent request tenant=contoso-bank
+2026-11-18T11:00:53Z INFO  [dialer-svc] trace=d80213baaf6c2278 campaign=29558 tenant=northwind-health dialed batch size=925
+2026-11-18T11:01:09Z INFO  [agent-ws] trace=5d3bc1d3a5159982 agent=17081 tenant=northwind-health websocket connected
+2026-11-18T11:01:19Z INFO  [dialer-svc] trace=e3dc419dce1e8d1f campaign=90847 tenant=contoso-bank dialed batch size=2740
+2026-11-18T11:01:34Z INFO  [dialer-svc] trace=c91601472875ad5d campaign=33053 tenant=acme-collections dialed batch size=4404
+2026-11-18T11:01:35Z INFO  [agent-ws] trace=71dfc82cb8addf54 agent=40841 tenant=acme-collections websocket connected
+2026-11-18T11:01:54Z INFO  [auth-svc] trace=536016e7e5fbc1c0 login ok user=98716 tenant=fabrikam-retail method=oidc
+2026-11-18T11:02:02Z WARN  [dialer-svc] trace=bcdd0b483cb3c9fa campaign=22853 tenant=contoso-bank lines-per-agent=1867 below target
+2026-11-18T11:02:16Z ERROR [auth-svc] trace=7c0224e595c89b2d OIDC token exchange failed tenant=fabrikam-retail error=invalid_grant detail="authorization code expired or already used" user=71733
+2026-11-18T11:02:18Z ERROR [auth-svc] trace=6328143e2d9563ed SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=69636
+2026-11-18T11:02:30Z INFO  [dialer-svc] trace=55fcf99133c417d5 campaign=45349 tenant=northwind-health dialed batch size=2939
+2026-11-18T11:02:35Z INFO  [dialer-svc] trace=da05d2fc1c71a821 campaign=27891 tenant=acme-collections dialed batch size=2300
+2026-11-18T11:02:50Z INFO  [agent-ws] trace=4b8fb475e2ebb2d2 agent=38816 tenant=northwind-health websocket connected
+2026-11-18T11:03:10Z INFO  [dialer-svc] trace=3acdc514dae18b28 campaign=82450 tenant=northwind-health dialed batch size=4737
+2026-11-18T11:03:13Z INFO  [agent-ws] trace=d644e9ae7936931e agent=87539 tenant=fabrikam-retail websocket connected
+2026-11-18T11:03:28Z INFO  [dialer-svc] trace=6f2aec8a53c9aacb campaign=42483 tenant=fabrikam-retail dialed batch size=2022
+2026-11-18T11:03:47Z INFO  [dialer-svc] trace=faed57776af31899 campaign=10665 tenant=northwind-health dialed batch size=4701
+2026-11-18T11:03:49Z INFO  [dialer-svc] trace=87f797fa6cfa855f campaign=14406 tenant=fabrikam-retail dialed batch size=4132
+2026-11-18T11:04:02Z INFO  [agent-ws] trace=15457c643d922952 agent=74918 tenant=acme-collections websocket connected
+2026-11-18T11:04:20Z INFO  [report-svc] trace=4bb8ebe25bc07988 report=27394 tenant=fabrikam-retail generated rows=1787
+2026-11-18T11:04:28Z INFO  [auth-svc] trace=4e09c596ab45eaf0 login ok user=72886 tenant=acme-collections method=oidc
+2026-11-18T11:04:34Z INFO  [report-svc] trace=237cdb55c596fab7 report=70786 tenant=acme-collections generated rows=3728
+2026-11-18T11:04:47Z INFO  [dialer-svc] trace=dc42098000595e29 campaign=93021 tenant=contoso-bank dialed batch size=3805
+2026-11-18T11:04:50Z INFO  [agent-ws] trace=6d07ee0b4bed523c agent=14287 tenant=contoso-bank websocket connected
+2026-11-18T11:04:59Z INFO  [report-svc] trace=55f01600e17f348d report=91324 tenant=northwind-health generated rows=665
+2026-11-18T11:05:01Z INFO  [agent-ws] trace=5d975cdc620956a8 agent=24544 tenant=contoso-bank websocket connected
+2026-11-18T11:05:16Z INFO  [auth-svc] trace=8f0ce422a5eea4a2 login ok user=32972 tenant=contoso-bank method=oidc
+2026-11-18T11:05:19Z INFO  [auth-svc] trace=8a2571593d170879 login ok user=53899 tenant=northwind-health method=oidc
+2026-11-18T11:05:23Z INFO  [auth-svc] trace=e5def08e5a4b4fdb login ok user=52003 tenant=northwind-health method=oidc
+2026-11-18T11:05:32Z INFO  [agent-ws] trace=5f70b9511038f676 agent=17138 tenant=fabrikam-retail websocket connected
+2026-11-18T11:05:44Z INFO  [agent-ws] trace=d34c0a09ada59cb2 agent=79717 tenant=acme-collections websocket connected
+2026-11-18T11:06:02Z ERROR [auth-svc] trace=e24c724be453c4c2 SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=34687
+2026-11-18T11:06:17Z INFO  [dialer-svc] trace=f4e580aaf5504c52 campaign=47797 tenant=fabrikam-retail dialed batch size=1466
+2026-11-18T11:06:20Z INFO  [dialer-svc] trace=26870a987f0f6662 campaign=29392 tenant=contoso-bank dialed batch size=919
+2026-11-18T11:06:27Z INFO  [agent-ws] trace=aeb1fcd3f8360a87 agent=64596 tenant=acme-collections websocket connected
+2026-11-18T11:06:45Z ERROR [dialer-svc] trace=4aa0d842057fdd20 gRPC call to script-engine failed status=UNAVAILABLE deadline=3638ms campaign=94500 tenant=acme-collections
+2026-11-18T11:06:52Z INFO  [dialer-svc] trace=6964a11255fc0f2b campaign=94498 tenant=northwind-health dialed batch size=4258
+2026-11-18T11:07:11Z INFO  [agent-ws] trace=b265a6c2aa757eeb agent=87772 tenant=contoso-bank websocket connected
+2026-11-18T11:07:28Z WARN  [agent-ws] trace=21c7c0f6913767ab agent=49856 tenant=fabrikam-retail heartbeat missed count=3753
+2026-11-18T11:07:38Z INFO  [dialer-svc] trace=f8815f185f34fd6c campaign=73470 tenant=contoso-bank dialed batch size=1859
+2026-11-18T11:07:48Z WARN  [dialer-svc] trace=74b799ec48cd42c0 campaign=56284 tenant=acme-collections lines-per-agent=1217 below target
+2026-11-18T11:07:54Z INFO  [auth-svc] trace=f92408c32ea9ef6c login ok user=47387 tenant=northwind-health method=oidc
+2026-11-18T11:08:00Z WARN  [agent-ws] trace=0a88e6ca1dee4b6d agent=41182 tenant=northwind-health heartbeat missed count=1322
+2026-11-18T11:08:11Z INFO  [auth-svc] trace=34850fcd2f3b2b18 login ok user=58453 tenant=fabrikam-retail method=oidc
+2026-11-18T11:08:29Z INFO  [report-svc] trace=72cc3fc55f775a7a report=29391 tenant=contoso-bank generated rows=2818
+2026-11-18T11:08:47Z ERROR [script-engine] trace=ee5a88566791659c DELETE script_url id=13266 failed: row already deleted by concurrent request tenant=contoso-bank
+2026-11-18T11:09:03Z WARN  [dialer-svc] trace=f85bc2d301196e6d campaign=30454 tenant=fabrikam-retail lines-per-agent=2625 below target
+2026-11-18T11:09:21Z ERROR [script-engine] trace=4a321d2ae55ec749 DELETE script_url id=72116 failed: row already deleted by concurrent request tenant=contoso-bank
+2026-11-18T11:09:40Z INFO  [auth-svc] trace=7a9e8394bb4ccb14 login ok user=24721 tenant=fabrikam-retail method=oidc
+2026-11-18T11:09:42Z INFO  [dialer-svc] trace=9e15ebcc66d137f6 campaign=13250 tenant=acme-collections dialed batch size=2525
+2026-11-18T11:09:50Z INFO  [agent-ws] trace=a42d10f59bafcc20 agent=17213 tenant=acme-collections websocket connected
+2026-11-18T11:09:57Z INFO  [auth-svc] trace=15661feb05c5bf8d login ok user=35652 tenant=northwind-health method=oidc
+2026-11-18T11:10:15Z WARN  [agent-ws] trace=7d8f235031c77a44 agent=61697 tenant=acme-collections heartbeat missed count=4194
+2026-11-18T11:10:26Z INFO  [auth-svc] trace=b74966cb25dfc8fa login ok user=62108 tenant=acme-collections method=oidc
+2026-11-18T11:10:40Z INFO  [agent-ws] trace=59f2674c584cb0f7 agent=47309 tenant=contoso-bank websocket connected
+2026-11-18T11:10:50Z ERROR [script-engine] trace=fe1ad905bdd4c1f2 DELETE script_url id=68224 failed: row already deleted by concurrent request tenant=acme-collections
+2026-11-18T11:11:04Z WARN  [dialer-svc] trace=e57c5c02ba85e403 campaign=65552 tenant=contoso-bank lines-per-agent=1343 below target
+2026-11-18T11:11:18Z INFO  [dialer-svc] trace=79803efa4da08e48 campaign=37234 tenant=acme-collections dialed batch size=1178
+2026-11-18T11:11:35Z ERROR [agent-ws] trace=01b1c62616a48bfa Atmosphere broadcaster closed unexpectedly agent=59253 tenant=acme-collections code=1006
+2026-11-18T11:11:49Z INFO  [auth-svc] trace=764d7e7c8e49d0f9 login ok user=32923 tenant=contoso-bank method=oidc
+2026-11-18T11:12:08Z INFO  [report-svc] trace=61bba5fbd5108bc0 report=34380 tenant=northwind-health generated rows=1634
+2026-11-18T11:12:18Z INFO  [auth-svc] trace=7e7d5e884dcd5534 login ok user=86704 tenant=acme-collections method=oidc
+2026-11-18T11:12:36Z INFO  [report-svc] trace=433ecd2c276e1d67 report=10320 tenant=northwind-health generated rows=221
+2026-11-18T11:12:46Z ERROR [report-svc] trace=e4871ab3aa794de7 HikariPool-1 - Connection is not available, request timed out after 1019ms tenant=fabrikam-retail
+2026-11-18T11:12:56Z INFO  [agent-ws] trace=c3c495061e8e06ed agent=13728 tenant=fabrikam-retail websocket connected
+2026-11-18T11:13:05Z INFO  [agent-ws] trace=7b011fdd94c0b9e0 agent=57416 tenant=acme-collections websocket connected
+2026-11-18T11:13:24Z INFO  [agent-ws] trace=8334e5245f8a2e3c agent=25674 tenant=contoso-bank websocket connected
+2026-11-18T11:13:43Z INFO  [dialer-svc] trace=25693e130efa8993 campaign=86238 tenant=contoso-bank dialed batch size=1336
+2026-11-18T11:13:54Z INFO  [agent-ws] trace=45cdb96b0d8a16f3 agent=31405 tenant=northwind-health websocket connected
+2026-11-18T11:14:06Z INFO  [agent-ws] trace=8794ac7e4aaa7f99 agent=47992 tenant=contoso-bank websocket connected
+2026-11-18T11:14:09Z INFO  [agent-ws] trace=2ac96b60c0ac430a agent=88480 tenant=northwind-health websocket connected
+2026-11-18T11:14:27Z INFO  [agent-ws] trace=b2adffa6af793d4a agent=45580 tenant=contoso-bank websocket connected
+2026-11-18T11:14:39Z INFO  [dialer-svc] trace=84a6d693230f1e69 campaign=11690 tenant=contoso-bank dialed batch size=1179
+2026-11-18T11:14:49Z INFO  [agent-ws] trace=e92966beebc095f5 agent=54605 tenant=fabrikam-retail websocket connected
+2026-11-18T11:14:55Z INFO  [dialer-svc] trace=303c1503d4e20134 campaign=38981 tenant=northwind-health dialed batch size=4125
+2026-11-18T11:15:13Z INFO  [auth-svc] trace=138ef8ccea8104ad login ok user=70357 tenant=acme-collections method=oidc
+2026-11-18T11:15:17Z WARN  [agent-ws] trace=b0e8b2fa4fc34759 agent=55640 tenant=acme-collections heartbeat missed count=3930
+2026-11-18T11:15:29Z INFO  [dialer-svc] trace=f859396dc37a9ab0 campaign=78566 tenant=fabrikam-retail dialed batch size=4897
+2026-11-18T11:15:40Z INFO  [dialer-svc] trace=20f36e9238ec71aa campaign=25544 tenant=contoso-bank dialed batch size=237
+2026-11-18T11:15:45Z INFO  [report-svc] trace=fb29ff362155fba8 report=37504 tenant=contoso-bank generated rows=1028
+2026-11-18T11:15:48Z INFO  [agent-ws] trace=7bf820f6c6523c3d agent=12464 tenant=acme-collections websocket connected
+2026-11-18T11:16:02Z INFO  [dialer-svc] trace=97da64cb83735f49 campaign=96479 tenant=acme-collections dialed batch size=270
+2026-11-18T11:16:04Z INFO  [agent-ws] trace=aae6f1a14d38a8d0 agent=18683 tenant=contoso-bank websocket connected
+2026-11-18T11:16:05Z INFO  [report-svc] trace=e6b36561966d2735 report=36922 tenant=acme-collections generated rows=4931
+2026-11-18T11:16:12Z INFO  [dialer-svc] trace=d88a617b254338df campaign=21898 tenant=contoso-bank dialed batch size=241
+2026-11-18T11:16:21Z ERROR [report-svc] trace=802993b1daea544a HikariPool-1 - Connection is not available, request timed out after 2887ms tenant=contoso-bank
+2026-11-18T11:16:41Z INFO  [dialer-svc] trace=039479c1c363f61f campaign=85777 tenant=acme-collections dialed batch size=813
+2026-11-18T11:16:58Z INFO  [dialer-svc] trace=c10750bce6d33572 campaign=32514 tenant=northwind-health dialed batch size=2310
+2026-11-18T11:17:16Z INFO  [dialer-svc] trace=b52f80c9d9ee9678 campaign=76085 tenant=acme-collections dialed batch size=1755
+2026-11-18T11:17:32Z INFO  [agent-ws] trace=1b799e6bf52ef4a6 agent=98280 tenant=northwind-health websocket connected
+2026-11-18T11:17:38Z WARN  [agent-ws] trace=3a40fe3983a5f421 agent=38085 tenant=fabrikam-retail heartbeat missed count=3476
+2026-11-18T11:17:52Z INFO  [dialer-svc] trace=850cddfd1c3dae19 campaign=71066 tenant=contoso-bank dialed batch size=1014
+2026-11-18T11:17:57Z INFO  [agent-ws] trace=0a6552a5b8ddf15d agent=83024 tenant=contoso-bank websocket connected
+2026-11-18T11:18:00Z INFO  [agent-ws] trace=99b3207074fa65ce agent=47173 tenant=acme-collections websocket connected
+2026-11-18T11:18:10Z INFO  [report-svc] trace=4a640fc16843a5c3 report=82602 tenant=fabrikam-retail generated rows=1852
+2026-11-18T11:18:24Z INFO  [dialer-svc] trace=2de66d5b5e10a3a0 campaign=99015 tenant=acme-collections dialed batch size=3898
+2026-11-18T11:18:25Z ERROR [agent-ws] trace=85cd338470249792 Atmosphere broadcaster closed unexpectedly agent=61952 tenant=fabrikam-retail code=1006
+2026-11-18T11:18:28Z INFO  [dialer-svc] trace=1a0a7680fa42156e campaign=87405 tenant=fabrikam-retail dialed batch size=3283
+2026-11-18T11:18:34Z INFO  [dialer-svc] trace=d8125123984f5a56 campaign=36248 tenant=northwind-health dialed batch size=2776
+2026-11-18T11:18:47Z INFO  [dialer-svc] trace=b6a787b1c3cb0c28 campaign=46505 tenant=fabrikam-retail dialed batch size=4090
+2026-11-18T11:19:06Z INFO  [auth-svc] trace=9a690cadaaab5830 login ok user=72367 tenant=fabrikam-retail method=oidc
+2026-11-18T11:19:19Z ERROR [agent-ws] trace=1f47d9021ba84a91 Atmosphere broadcaster closed unexpectedly agent=69589 tenant=contoso-bank code=1006
+2026-11-18T11:19:28Z INFO  [agent-ws] trace=bce05a63197f9b8d agent=13895 tenant=northwind-health websocket connected
+2026-11-18T11:19:30Z WARN  [agent-ws] trace=9ac6030661f43c2b agent=33474 tenant=fabrikam-retail heartbeat missed count=221
+2026-11-18T11:19:41Z INFO  [dialer-svc] trace=851b5f38c0697f1d campaign=96649 tenant=acme-collections dialed batch size=628
+2026-11-18T11:19:57Z WARN  [dialer-svc] trace=7d810c217f764fce campaign=96781 tenant=northwind-health lines-per-agent=2406 below target
+2026-11-18T11:20:14Z INFO  [dialer-svc] trace=f3dc50bf04860bee campaign=81646 tenant=contoso-bank dialed batch size=4430
+2026-11-18T11:20:16Z ERROR [agent-ws] trace=da55f8255086f384 Atmosphere broadcaster closed unexpectedly agent=68997 tenant=acme-collections code=1006
+2026-11-18T11:20:29Z INFO  [agent-ws] trace=a8cf29368e81b2f0 agent=33182 tenant=acme-collections websocket connected
+2026-11-18T11:20:39Z ERROR [auth-svc] trace=639ac771b739a28a SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=50954
+2026-11-18T11:20:55Z INFO  [report-svc] trace=927c5ea78a159e92 report=99833 tenant=fabrikam-retail generated rows=4538
+2026-11-18T11:21:11Z INFO  [agent-ws] trace=436d977b6431cbbe agent=17305 tenant=northwind-health websocket connected
+2026-11-18T11:21:27Z INFO  [auth-svc] trace=0fb97b5d520b28f6 login ok user=47281 tenant=fabrikam-retail method=oidc
+2026-11-18T11:21:28Z INFO  [auth-svc] trace=bdf774c8cf3ee4aa login ok user=55727 tenant=northwind-health method=oidc
+2026-11-18T11:21:47Z INFO  [dialer-svc] trace=585b4b176d9b1eb1 campaign=22759 tenant=contoso-bank dialed batch size=3119
+2026-11-18T11:21:59Z INFO  [agent-ws] trace=a5e8c1983c10316d agent=42455 tenant=acme-collections websocket connected
+2026-11-18T11:22:09Z INFO  [auth-svc] trace=2b76a718566c93cc login ok user=25003 tenant=acme-collections method=oidc
+2026-11-18T11:22:10Z INFO  [auth-svc] trace=6c27316bdd05b827 login ok user=96214 tenant=acme-collections method=oidc
+2026-11-18T11:22:29Z INFO  [agent-ws] trace=783e40abb22a55a6 agent=12674 tenant=fabrikam-retail websocket connected
+2026-11-18T11:22:48Z INFO  [dialer-svc] trace=528a34f363eac0a1 campaign=84757 tenant=contoso-bank dialed batch size=3096
+2026-11-18T11:23:07Z INFO  [dialer-svc] trace=5601f6a534b6685d campaign=98488 tenant=fabrikam-retail dialed batch size=821
+2026-11-18T11:23:23Z INFO  [agent-ws] trace=5d037a064cad66c5 agent=90586 tenant=contoso-bank websocket connected
+2026-11-18T11:23:37Z INFO  [dialer-svc] trace=43e1346d49902258 campaign=38059 tenant=acme-collections dialed batch size=4391
+2026-11-18T11:23:39Z INFO  [dialer-svc] trace=f53ba020be2de8c8 campaign=91863 tenant=fabrikam-retail dialed batch size=1852
+2026-11-18T11:23:42Z INFO  [report-svc] trace=1138978b45fb3e8a report=54150 tenant=acme-collections generated rows=4850
+2026-11-18T11:24:01Z WARN  [dialer-svc] trace=cbafd54258e9bbad campaign=37490 tenant=fabrikam-retail lines-per-agent=3500 below target
+2026-11-18T11:24:04Z INFO  [auth-svc] trace=a9d84c4f6ed338be login ok user=49309 tenant=contoso-bank method=oidc
+2026-11-18T11:24:22Z INFO  [dialer-svc] trace=83ef3ce99ffda1e7 campaign=42933 tenant=fabrikam-retail dialed batch size=3297
+2026-11-18T11:24:37Z INFO  [auth-svc] trace=84274378b40d8aef login ok user=92292 tenant=northwind-health method=oidc
+2026-11-18T11:24:43Z INFO  [auth-svc] trace=a34f2452efe9e8c9 login ok user=45118 tenant=northwind-health method=oidc
+2026-11-18T11:25:01Z WARN  [dialer-svc] trace=85b375aa0f546781 campaign=92150 tenant=fabrikam-retail lines-per-agent=4639 below target
+2026-11-18T11:25:08Z INFO  [agent-ws] trace=af704164bf164454 agent=29722 tenant=northwind-health websocket connected
+2026-11-18T11:25:18Z WARN  [agent-ws] trace=341c612aa2491260 agent=18444 tenant=fabrikam-retail heartbeat missed count=2612
+2026-11-18T11:25:32Z INFO  [dialer-svc] trace=99ea5bbdafd5b90b campaign=43612 tenant=contoso-bank dialed batch size=1317
+2026-11-18T11:25:40Z INFO  [agent-ws] trace=3edec38e07179ef3 agent=35154 tenant=acme-collections websocket connected
+2026-11-18T11:25:50Z INFO  [agent-ws] trace=097913a0e7d90c1b agent=94793 tenant=fabrikam-retail websocket connected
+2026-11-18T11:25:57Z INFO  [dialer-svc] trace=cdb4adabca27cd69 campaign=43868 tenant=northwind-health dialed batch size=240
+2026-11-18T11:26:06Z INFO  [auth-svc] trace=0518bd4dc840789b login ok user=73680 tenant=northwind-health method=oidc
+2026-11-18T11:26:08Z ERROR [auth-svc] trace=f480ada5e68c1348 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=18333
+2026-11-18T11:26:22Z ERROR [auth-svc] trace=922b4fb21ca79972 SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=40938
+2026-11-18T11:26:39Z ERROR [dialer-svc] trace=1f4d88ce998de3d8 gRPC call to script-engine failed status=UNAVAILABLE deadline=741ms campaign=41205 tenant=acme-collections
+2026-11-18T11:26:50Z INFO  [agent-ws] trace=24ef65a737cf65ca agent=65426 tenant=fabrikam-retail websocket connected
+2026-11-18T11:26:54Z INFO  [dialer-svc] trace=dce70289411a315b campaign=63526 tenant=contoso-bank dialed batch size=3602
+2026-11-18T11:27:13Z INFO  [dialer-svc] trace=6c7ceeb78bb5f242 campaign=51482 tenant=contoso-bank dialed batch size=927
+2026-11-18T11:27:29Z INFO  [auth-svc] trace=b7363ad979a8226b login ok user=57578 tenant=contoso-bank method=oidc
+2026-11-18T11:27:41Z WARN  [agent-ws] trace=bd4c938cd76ac5a8 agent=14562 tenant=acme-collections heartbeat missed count=4964
+2026-11-18T11:27:43Z INFO  [report-svc] trace=4f2c386f627b0edd report=82447 tenant=northwind-health generated rows=2074
+2026-11-18T11:27:55Z ERROR [auth-svc] trace=020383406372d635 SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=67986
+2026-11-18T11:28:08Z ERROR [dialer-svc] trace=dc02bc2935dbe396 gRPC call to script-engine failed status=UNAVAILABLE deadline=1930ms campaign=48983 tenant=acme-collections
+2026-11-18T11:28:14Z ERROR [dialer-svc] trace=ddcf5003462741ec gRPC call to script-engine failed status=UNAVAILABLE deadline=3330ms campaign=14440 tenant=contoso-bank
+2026-11-18T11:28:17Z WARN  [agent-ws] trace=d7567d35ed2eebea agent=64127 tenant=fabrikam-retail heartbeat missed count=3861
+2026-11-18T11:28:28Z INFO  [report-svc] trace=10fd7164819f2393 report=44205 tenant=acme-collections generated rows=1315
+2026-11-18T11:28:40Z INFO  [agent-ws] trace=0d565923c310d2a2 agent=13584 tenant=contoso-bank websocket connected
+2026-11-18T11:28:46Z INFO  [auth-svc] trace=a0d80651333822d1 login ok user=62515 tenant=northwind-health method=oidc
+2026-11-18T11:28:56Z INFO  [dialer-svc] trace=84308e0c3fe604f4 campaign=30686 tenant=acme-collections dialed batch size=909
+2026-11-18T11:29:01Z WARN  [agent-ws] trace=df9e14257a7628e6 agent=69177 tenant=fabrikam-retail heartbeat missed count=2618
+2026-11-18T11:29:06Z INFO  [dialer-svc] trace=6a1c701b159b2b6b campaign=36039 tenant=contoso-bank dialed batch size=2310
+2026-11-18T11:29:18Z INFO  [dialer-svc] trace=f2b74922054edd71 campaign=39423 tenant=fabrikam-retail dialed batch size=4674
+2026-11-18T11:29:19Z ERROR [dialer-svc] trace=b385d9de430438b5 gRPC call to script-engine failed status=UNAVAILABLE deadline=3790ms campaign=35987 tenant=northwind-health
+2026-11-18T11:29:25Z INFO  [dialer-svc] trace=16ccb813263553ba campaign=44099 tenant=fabrikam-retail dialed batch size=4920
+2026-11-18T11:29:37Z INFO  [dialer-svc] trace=c5fae0476f669013 campaign=78922 tenant=acme-collections dialed batch size=117
+2026-11-18T11:29:52Z WARN  [agent-ws] trace=340155bdb6ac1c8e agent=39423 tenant=fabrikam-retail heartbeat missed count=972
+2026-11-18T11:29:59Z ERROR [report-svc] trace=2154be4a61cf91fb HikariPool-1 - Connection is not available, request timed out after 2360ms tenant=contoso-bank
+2026-11-18T11:30:13Z ERROR [auth-svc] trace=6b17bd75307a1acb OIDC token exchange failed tenant=northwind-health error=invalid_grant detail="authorization code expired or already used" user=98760
+2026-11-18T11:30:19Z INFO  [agent-ws] trace=43054a31f9e38905 agent=48036 tenant=northwind-health websocket connected
+2026-11-18T11:30:27Z INFO  [auth-svc] trace=a5b13afdaf2c20ac login ok user=86402 tenant=northwind-health method=oidc
+2026-11-18T11:30:42Z INFO  [dialer-svc] trace=b169fdedf9723977 campaign=52368 tenant=fabrikam-retail dialed batch size=1093
+2026-11-18T11:30:55Z INFO  [report-svc] trace=12b3c5eb41980029 report=88275 tenant=fabrikam-retail generated rows=3469
+2026-11-18T11:30:59Z INFO  [auth-svc] trace=e88188c3788f06ed login ok user=40781 tenant=acme-collections method=oidc
+2026-11-18T11:31:11Z ERROR [agent-ws] trace=9ea1e6178129aa0c Atmosphere broadcaster closed unexpectedly agent=43247 tenant=acme-collections code=1006
+2026-11-18T11:31:24Z INFO  [dialer-svc] trace=e468eb64f7d2a2ee campaign=27332 tenant=fabrikam-retail dialed batch size=3040
+2026-11-18T11:31:42Z INFO  [dialer-svc] trace=7e2ac03a80f58b81 campaign=32264 tenant=northwind-health dialed batch size=2134
+2026-11-18T11:31:53Z ERROR [auth-svc] trace=42a9f7e5244cb9a8 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=66744
+2026-11-18T11:31:57Z INFO  [dialer-svc] trace=5c4fc55ebf715a28 campaign=46831 tenant=northwind-health dialed batch size=4091
+2026-11-18T11:32:11Z INFO  [dialer-svc] trace=6f8ef978502171bd campaign=77760 tenant=contoso-bank dialed batch size=2162
+2026-11-18T11:32:17Z INFO  [dialer-svc] trace=ec4014c6da6069f3 campaign=82833 tenant=fabrikam-retail dialed batch size=1241
+2026-11-18T11:32:32Z INFO  [dialer-svc] trace=092e44b72ee25989 campaign=40128 tenant=northwind-health dialed batch size=449
+2026-11-18T11:32:48Z INFO  [dialer-svc] trace=e52a33e6fec58a89 campaign=25207 tenant=fabrikam-retail dialed batch size=3577
+2026-11-18T11:33:04Z INFO  [dialer-svc] trace=7e347f69752fbd7e campaign=73596 tenant=contoso-bank dialed batch size=4596
+2026-11-18T11:33:08Z WARN  [agent-ws] trace=3427e46617f4b85d agent=55823 tenant=northwind-health heartbeat missed count=1014
+2026-11-18T11:33:18Z INFO  [dialer-svc] trace=e411a9d79030fb0c campaign=45755 tenant=northwind-health dialed batch size=4169
+2026-11-18T11:33:37Z INFO  [dialer-svc] trace=6a9a6f4b2e39c29a campaign=84814 tenant=acme-collections dialed batch size=4311
+2026-11-18T11:33:40Z INFO  [dialer-svc] trace=48c6a7ed06a574ec campaign=53077 tenant=fabrikam-retail dialed batch size=774
+2026-11-18T11:33:44Z INFO  [agent-ws] trace=14c08f6d076451d3 agent=30155 tenant=acme-collections websocket connected
+2026-11-18T11:33:59Z WARN  [agent-ws] trace=44f20d97f4881671 agent=92359 tenant=fabrikam-retail heartbeat missed count=3721
+2026-11-18T11:34:19Z INFO  [auth-svc] trace=f36deb139f534d9a login ok user=96005 tenant=contoso-bank method=oidc
+2026-11-18T11:34:34Z INFO  [agent-ws] trace=a4c5dae5cd32e712 agent=16380 tenant=northwind-health websocket connected
+2026-11-18T11:34:44Z INFO  [agent-ws] trace=9a2fc701f3afbb09 agent=81716 tenant=acme-collections websocket connected
+2026-11-18T11:34:57Z INFO  [dialer-svc] trace=c5583a17f70d78a0 campaign=41467 tenant=contoso-bank dialed batch size=1460
+2026-11-18T11:35:10Z INFO  [dialer-svc] trace=67037089c78cd2c3 campaign=60921 tenant=northwind-health dialed batch size=1336
+2026-11-18T11:35:20Z INFO  [auth-svc] trace=cd14eacb7da80631 login ok user=49131 tenant=northwind-health method=oidc
+2026-11-18T11:35:34Z INFO  [report-svc] trace=aa5f89ca5bea530d report=27208 tenant=contoso-bank generated rows=4945
+2026-11-18T11:35:38Z WARN  [agent-ws] trace=6359d5cee2aa6dc7 agent=68385 tenant=northwind-health heartbeat missed count=4012
+2026-11-18T11:35:54Z INFO  [dialer-svc] trace=5e44b774cf9d539c campaign=65382 tenant=fabrikam-retail dialed batch size=741
+2026-11-18T11:36:14Z INFO  [dialer-svc] trace=577c9717836a5887 campaign=15300 tenant=fabrikam-retail dialed batch size=763
+2026-11-18T11:36:29Z INFO  [auth-svc] trace=a5b09024a12ad119 login ok user=79111 tenant=northwind-health method=oidc
+2026-11-18T11:36:46Z INFO  [dialer-svc] trace=cd320878e83ec3a0 campaign=20378 tenant=fabrikam-retail dialed batch size=3584
+2026-11-18T11:37:02Z INFO  [dialer-svc] trace=6d7fd4e285e95c6c campaign=42591 tenant=northwind-health dialed batch size=2462
+2026-11-18T11:37:12Z INFO  [auth-svc] trace=82ba0fed1b8dc821 login ok user=77294 tenant=acme-collections method=oidc
+2026-11-18T11:37:26Z INFO  [agent-ws] trace=413e84bd5aff4594 agent=43211 tenant=fabrikam-retail websocket connected
+2026-11-18T11:37:45Z INFO  [dialer-svc] trace=2df721e0767f3c15 campaign=96714 tenant=acme-collections dialed batch size=935
+2026-11-18T11:37:51Z WARN  [agent-ws] trace=b4522738e07309de agent=64558 tenant=acme-collections heartbeat missed count=684
+2026-11-18T11:38:01Z INFO  [dialer-svc] trace=43dbea42cece36ae campaign=91764 tenant=fabrikam-retail dialed batch size=3687
+2026-11-18T11:38:12Z ERROR [script-engine] trace=bf3d5023140642a8 DELETE script_url id=34259 failed: row already deleted by concurrent request tenant=northwind-health
+2026-11-18T11:38:32Z INFO  [dialer-svc] trace=017f319f04961795 campaign=80041 tenant=acme-collections dialed batch size=3555
+2026-11-18T11:38:45Z INFO  [dialer-svc] trace=67b41520b11a3696 campaign=70314 tenant=northwind-health dialed batch size=3910
+2026-11-18T11:39:05Z INFO  [report-svc] trace=b0b710abf69072cf report=98316 tenant=contoso-bank generated rows=2957
+2026-11-18T11:39:18Z WARN  [dialer-svc] trace=30d867cd038d5f5a campaign=27709 tenant=acme-collections lines-per-agent=1026 below target
+2026-11-18T11:39:22Z WARN  [agent-ws] trace=a60c2bed7b2a7f10 agent=37424 tenant=northwind-health heartbeat missed count=221
+2026-11-18T11:39:27Z INFO  [auth-svc] trace=4d08f416160a3a13 login ok user=35023 tenant=fabrikam-retail method=oidc
+2026-11-18T11:39:42Z INFO  [dialer-svc] trace=e704b1152a85e3b1 campaign=25264 tenant=fabrikam-retail dialed batch size=180
+2026-11-18T11:39:47Z INFO  [report-svc] trace=dc1b9eb10506536c report=71799 tenant=fabrikam-retail generated rows=3975
+2026-11-18T11:40:02Z INFO  [auth-svc] trace=d5767137d456e29d login ok user=84636 tenant=northwind-health method=oidc
+2026-11-18T11:40:15Z INFO  [dialer-svc] trace=b68d4037d8fe3fb8 campaign=92629 tenant=acme-collections dialed batch size=843
+2026-11-18T11:40:29Z ERROR [agent-ws] trace=8de6e6b3bb27f6bc Atmosphere broadcaster closed unexpectedly agent=88097 tenant=fabrikam-retail code=1006
+2026-11-18T11:40:39Z INFO  [dialer-svc] trace=b98050a6974e598d campaign=77286 tenant=fabrikam-retail dialed batch size=3984
+2026-11-18T11:40:59Z ERROR [dialer-svc] trace=6c087d6c04de78f8 gRPC call to script-engine failed status=UNAVAILABLE deadline=499ms campaign=79246 tenant=acme-collections
+2026-11-18T11:41:18Z INFO  [agent-ws] trace=e39eb7c26ac98528 agent=94974 tenant=acme-collections websocket connected
+2026-11-18T11:41:34Z INFO  [dialer-svc] trace=294d25fc05539a50 campaign=67177 tenant=contoso-bank dialed batch size=3674
+2026-11-18T11:41:44Z INFO  [report-svc] trace=81f46dfd3b6b1c0d report=67424 tenant=fabrikam-retail generated rows=2818
+2026-11-18T11:41:52Z INFO  [auth-svc] trace=21939b9377ed78d9 login ok user=96108 tenant=contoso-bank method=oidc
+2026-11-18T11:42:02Z INFO  [report-svc] trace=bc0dbd13a70a409d report=98225 tenant=fabrikam-retail generated rows=3416
+2026-11-18T11:42:14Z WARN  [dialer-svc] trace=bfcf214eb0d18df1 campaign=47022 tenant=northwind-health lines-per-agent=1699 below target
+2026-11-18T11:42:17Z INFO  [auth-svc] trace=9b125dfb2804335a login ok user=36146 tenant=northwind-health method=oidc
+2026-11-18T11:42:33Z INFO  [dialer-svc] trace=359d65ae3c1689c2 campaign=49800 tenant=fabrikam-retail dialed batch size=4046
+2026-11-18T11:42:51Z INFO  [dialer-svc] trace=ad4b24ec5b673a25 campaign=44184 tenant=acme-collections dialed batch size=2941
+2026-11-18T11:42:57Z INFO  [dialer-svc] trace=1d2d17716e3d2494 campaign=54267 tenant=acme-collections dialed batch size=523
+2026-11-18T11:43:17Z INFO  [dialer-svc] trace=571f7cdbfe60afde campaign=43793 tenant=northwind-health dialed batch size=3986
+2026-11-18T11:43:29Z WARN  [dialer-svc] trace=ab636d669ab2b735 campaign=77552 tenant=contoso-bank lines-per-agent=1240 below target
+2026-11-18T11:43:33Z INFO  [report-svc] trace=1b1bba94f9834d4b report=24539 tenant=fabrikam-retail generated rows=3746
+2026-11-18T11:43:53Z INFO  [auth-svc] trace=1afc388c81dec9db login ok user=15501 tenant=acme-collections method=oidc
+2026-11-18T11:43:59Z INFO  [auth-svc] trace=4ac8927eba751921 login ok user=30582 tenant=northwind-health method=oidc
+2026-11-18T11:44:14Z INFO  [report-svc] trace=5d1ddcb7a5a7e280 report=30223 tenant=fabrikam-retail generated rows=815
+2026-11-18T11:44:25Z WARN  [agent-ws] trace=6a6e94cff83a1bce agent=67554 tenant=acme-collections heartbeat missed count=1655
+2026-11-18T11:44:26Z INFO  [dialer-svc] trace=2bd7d03881492b7a campaign=47585 tenant=fabrikam-retail dialed batch size=2798
+2026-11-18T11:44:29Z INFO  [dialer-svc] trace=3ed5e52eaa3d2111 campaign=92502 tenant=fabrikam-retail dialed batch size=2956
+2026-11-18T11:44:34Z INFO  [report-svc] trace=6dc75587cd40b648 report=28087 tenant=fabrikam-retail generated rows=1871
+2026-11-18T11:44:48Z ERROR [dialer-svc] trace=f198f62e5c9d3ead gRPC call to script-engine failed status=UNAVAILABLE deadline=4230ms campaign=99417 tenant=fabrikam-retail
+2026-11-18T11:44:49Z INFO  [agent-ws] trace=569b111f15b4066e agent=19120 tenant=acme-collections websocket connected
+2026-11-18T11:45:00Z INFO  [agent-ws] trace=c25a6eb364ad1905 agent=18056 tenant=northwind-health websocket connected
+2026-11-18T11:45:02Z INFO  [auth-svc] trace=a1b1087efa4cb559 login ok user=17577 tenant=northwind-health method=oidc
+2026-11-18T11:45:19Z ERROR [script-engine] trace=8db969afb366ffd1 DELETE script_url id=99243 failed: row already deleted by concurrent request tenant=fabrikam-retail
+2026-11-18T11:45:29Z INFO  [report-svc] trace=479fb5f3d3b68150 report=11035 tenant=contoso-bank generated rows=2821
+2026-11-18T11:45:46Z INFO  [auth-svc] trace=3483a23ba4d546e1 login ok user=68482 tenant=northwind-health method=oidc
+2026-11-18T11:46:04Z INFO  [auth-svc] trace=c680a2e5678daf97 login ok user=95033 tenant=fabrikam-retail method=oidc
+2026-11-18T11:46:11Z ERROR [auth-svc] trace=b8088e14b9a01137 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=61117
+2026-11-18T11:46:16Z INFO  [agent-ws] trace=8d41d66082fce908 agent=22166 tenant=contoso-bank websocket connected
+2026-11-18T11:46:26Z INFO  [agent-ws] trace=cbede473e3ebf7c1 agent=13655 tenant=northwind-health websocket connected
+2026-11-18T11:46:44Z INFO  [auth-svc] trace=8159ace5fca91028 login ok user=65410 tenant=northwind-health method=oidc
+2026-11-18T11:46:48Z INFO  [report-svc] trace=5abec3fa81eb7abb report=92180 tenant=contoso-bank generated rows=2129
+2026-11-18T11:46:52Z INFO  [dialer-svc] trace=bca2c581928b1e4b campaign=49054 tenant=acme-collections dialed batch size=3678
+2026-11-18T11:46:53Z INFO  [agent-ws] trace=e4f364d5b6f31d02 agent=84133 tenant=northwind-health websocket connected
+2026-11-18T11:47:11Z WARN  [agent-ws] trace=aabb6cac48d75165 agent=49216 tenant=northwind-health heartbeat missed count=2871
+2026-11-18T11:47:30Z INFO  [auth-svc] trace=53edc74f1af026df login ok user=42457 tenant=fabrikam-retail method=oidc
+2026-11-18T11:47:47Z INFO  [auth-svc] trace=b62e110a25848385 login ok user=22843 tenant=contoso-bank method=oidc
+2026-11-18T11:48:01Z WARN  [agent-ws] trace=e37558676cc56071 agent=18151 tenant=acme-collections heartbeat missed count=757
+2026-11-18T11:48:06Z INFO  [agent-ws] trace=86b8afefad443c48 agent=58404 tenant=fabrikam-retail websocket connected
+2026-11-18T11:48:19Z INFO  [auth-svc] trace=a2ef1e217fb32568 login ok user=86585 tenant=fabrikam-retail method=oidc
+2026-11-18T11:48:33Z ERROR [agent-ws] trace=817b2f2124f3df14 Atmosphere broadcaster closed unexpectedly agent=31344 tenant=fabrikam-retail code=1006
+2026-11-18T11:48:38Z INFO  [agent-ws] trace=8775cabfdcff5f1e agent=77264 tenant=fabrikam-retail websocket connected
+2026-11-18T11:48:42Z INFO  [report-svc] trace=2826a561bf1a61d7 report=14273 tenant=fabrikam-retail generated rows=3879
+2026-11-18T11:49:00Z INFO  [agent-ws] trace=1ef11a271c3efda4 agent=63558 tenant=acme-collections websocket connected
+2026-11-18T11:49:12Z INFO  [auth-svc] trace=5f187c021e245a97 login ok user=30093 tenant=acme-collections method=oidc
+2026-11-18T11:49:22Z ERROR [agent-ws] trace=ca8c536607298d47 Atmosphere broadcaster closed unexpectedly agent=73691 tenant=contoso-bank code=1006
+2026-11-18T11:49:27Z INFO  [dialer-svc] trace=48924bd6e39940dd campaign=49998 tenant=fabrikam-retail dialed batch size=400
+2026-11-18T11:49:34Z INFO  [dialer-svc] trace=59410ea38c2b678e campaign=26033 tenant=fabrikam-retail dialed batch size=19
+2026-11-18T11:49:37Z ERROR [auth-svc] trace=e6793a4b73cecf7c OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=84155
+2026-11-18T11:49:48Z WARN  [dialer-svc] trace=2376324fc30f3c69 campaign=27407 tenant=fabrikam-retail lines-per-agent=4963 below target
+2026-11-18T11:50:05Z INFO  [auth-svc] trace=ba554e35ddc8d27b login ok user=29527 tenant=fabrikam-retail method=oidc
+2026-11-18T11:50:16Z INFO  [dialer-svc] trace=6538bf11e6766b0a campaign=40516 tenant=fabrikam-retail dialed batch size=3174
+2026-11-18T11:50:27Z INFO  [auth-svc] trace=ddaf223316a9e518 login ok user=94661 tenant=fabrikam-retail method=oidc
+2026-11-18T11:50:33Z INFO  [report-svc] trace=a4d78f641fb026cc report=94562 tenant=contoso-bank generated rows=4598
+2026-11-18T11:50:51Z INFO  [dialer-svc] trace=c0249b51307c3f63 campaign=78387 tenant=acme-collections dialed batch size=4673
+2026-11-18T11:51:07Z INFO  [agent-ws] trace=8827f0b5efa99c7e agent=96278 tenant=acme-collections websocket connected
+2026-11-18T11:51:13Z ERROR [script-engine] trace=b4a35c95d4669984 DELETE script_url id=42150 failed: row already deleted by concurrent request tenant=contoso-bank
+2026-11-18T11:51:32Z INFO  [agent-ws] trace=7dd12d570b840c50 agent=87187 tenant=contoso-bank websocket connected
+2026-11-18T11:51:33Z INFO  [agent-ws] trace=872491cadc11eb13 agent=13153 tenant=northwind-health websocket connected
+2026-11-18T11:51:44Z INFO  [agent-ws] trace=2b0c456b8ab20bf4 agent=23019 tenant=acme-collections websocket connected
+2026-11-18T11:51:54Z INFO  [dialer-svc] trace=f3c1114d4e8a10cb campaign=30214 tenant=contoso-bank dialed batch size=736
+2026-11-18T11:52:08Z INFO  [auth-svc] trace=b69adeac06f4b0ee login ok user=33784 tenant=acme-collections method=oidc
+2026-11-18T11:52:10Z INFO  [dialer-svc] trace=e49c5edd69aec17b campaign=28672 tenant=acme-collections dialed batch size=2623
+2026-11-18T11:52:21Z INFO  [dialer-svc] trace=c08bd6313d57ee27 campaign=36549 tenant=acme-collections dialed batch size=426
+2026-11-18T11:52:41Z INFO  [auth-svc] trace=f309106e62928cdc login ok user=76115 tenant=fabrikam-retail method=oidc
+2026-11-18T11:52:45Z INFO  [dialer-svc] trace=10c1de9c683629ce campaign=82498 tenant=contoso-bank dialed batch size=3809
+2026-11-18T11:53:01Z INFO  [dialer-svc] trace=f6a646ee8dd7e052 campaign=45279 tenant=northwind-health dialed batch size=154
+2026-11-18T11:53:20Z INFO  [auth-svc] trace=20257194c903cc1d login ok user=95400 tenant=northwind-health method=oidc
+2026-11-18T11:53:30Z INFO  [auth-svc] trace=3415c076801c5617 login ok user=93335 tenant=fabrikam-retail method=oidc
+2026-11-18T11:53:35Z INFO  [agent-ws] trace=6c7b0a77f3de6bc2 agent=80455 tenant=northwind-health websocket connected
+2026-11-18T11:53:53Z INFO  [agent-ws] trace=a72edd5f4a0c408d agent=91360 tenant=acme-collections websocket connected
+2026-11-18T11:53:59Z INFO  [dialer-svc] trace=d6e8aad3403a423a campaign=88363 tenant=fabrikam-retail dialed batch size=2240
+2026-11-18T11:54:12Z ERROR [agent-ws] trace=0ba4e32b4804044c Atmosphere broadcaster closed unexpectedly agent=76889 tenant=northwind-health code=1006
+2026-11-18T11:54:18Z INFO  [report-svc] trace=b2cc43726532b3ae report=21759 tenant=acme-collections generated rows=2464
+2026-11-18T11:54:22Z WARN  [agent-ws] trace=813be64b9c4624d3 agent=37636 tenant=contoso-bank heartbeat missed count=3540
+2026-11-18T11:54:33Z ERROR [auth-svc] trace=a98afcb03ef527fe OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=45784
+2026-11-18T11:54:44Z INFO  [agent-ws] trace=e9fd197204105bd1 agent=53051 tenant=fabrikam-retail websocket connected
+2026-11-18T11:54:49Z INFO  [auth-svc] trace=e6c51969011871cf login ok user=72459 tenant=acme-collections method=oidc
+2026-11-18T11:54:50Z INFO  [auth-svc] trace=648df4c0c330ec14 login ok user=74091 tenant=fabrikam-retail method=oidc
+2026-11-18T11:55:08Z INFO  [dialer-svc] trace=d50372a8e47f9c7e campaign=14056 tenant=acme-collections dialed batch size=4414
+2026-11-18T11:55:23Z INFO  [auth-svc] trace=63021daa5ba3a49c login ok user=88815 tenant=contoso-bank method=oidc
+2026-11-18T11:55:29Z WARN  [agent-ws] trace=efadf0695ed7d1a6 agent=70646 tenant=acme-collections heartbeat missed count=1024
+2026-11-18T11:55:36Z INFO  [agent-ws] trace=ebe0c8c1ae38cf46 agent=46848 tenant=northwind-health websocket connected
+2026-11-18T11:55:48Z INFO  [dialer-svc] trace=7e6a3ea7fae91634 campaign=40704 tenant=contoso-bank dialed batch size=1813
+2026-11-18T11:56:00Z INFO  [dialer-svc] trace=3232be7201d3a033 campaign=37405 tenant=fabrikam-retail dialed batch size=4966
+2026-11-18T11:56:13Z INFO  [dialer-svc] trace=2ba463087e7786aa campaign=75578 tenant=contoso-bank dialed batch size=4664
+2026-11-18T11:56:31Z INFO  [dialer-svc] trace=bef81d8520d4c165 campaign=87091 tenant=northwind-health dialed batch size=537
+2026-11-18T11:56:34Z INFO  [dialer-svc] trace=d900b745311d2ed4 campaign=45956 tenant=northwind-health dialed batch size=4287
+2026-11-18T11:56:35Z ERROR [agent-ws] trace=f019955f00801ed9 Atmosphere broadcaster closed unexpectedly agent=69497 tenant=contoso-bank code=1006
+2026-11-18T11:56:49Z INFO  [auth-svc] trace=febf4c56d826c496 login ok user=66694 tenant=acme-collections method=oidc
+2026-11-18T11:57:03Z INFO  [dialer-svc] trace=c24f3f4c846af2e6 campaign=57378 tenant=fabrikam-retail dialed batch size=4061
+2026-11-18T11:57:05Z ERROR [auth-svc] trace=50f53bd872e89652 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=79784
+2026-11-18T11:57:06Z INFO  [agent-ws] trace=067ec672cec3a6f4 agent=84949 tenant=contoso-bank websocket connected
+2026-11-18T11:57:14Z ERROR [script-engine] trace=2a1b76e3326684ff DELETE script_url id=42765 failed: row already deleted by concurrent request tenant=fabrikam-retail
+2026-11-18T11:57:25Z INFO  [dialer-svc] trace=cedcf5bf6e9434ab campaign=72910 tenant=acme-collections dialed batch size=230
+2026-11-18T11:57:26Z INFO  [auth-svc] trace=793c4fbf1b9b71f0 login ok user=42394 tenant=contoso-bank method=oidc
+2026-11-18T11:57:34Z ERROR [script-engine] trace=3c9b3b84cb4addc6 DELETE script_url id=78114 failed: row already deleted by concurrent request tenant=acme-collections
+2026-11-18T11:57:37Z WARN  [dialer-svc] trace=94350cb1724af3fb campaign=91965 tenant=fabrikam-retail lines-per-agent=785 below target
+2026-11-18T11:57:41Z INFO  [dialer-svc] trace=e3dc8702503314b1 campaign=59465 tenant=acme-collections dialed batch size=275
+2026-11-18T11:57:44Z WARN  [dialer-svc] trace=9c595e034d2d3557 campaign=17181 tenant=acme-collections lines-per-agent=3622 below target
+2026-11-18T11:57:58Z INFO  [dialer-svc] trace=d994f7ba4b7faa4c campaign=16842 tenant=acme-collections dialed batch size=4583
+2026-11-18T11:58:11Z INFO  [agent-ws] trace=a8e3ac9bc997f2fa agent=88587 tenant=fabrikam-retail websocket connected
+2026-11-18T11:58:31Z INFO  [dialer-svc] trace=9ec620e0e143a0ad campaign=66112 tenant=fabrikam-retail dialed batch size=3804
+2026-11-18T11:58:51Z INFO  [dialer-svc] trace=967aefbb5404801d campaign=77792 tenant=acme-collections dialed batch size=3721
+2026-11-18T11:58:58Z INFO  [dialer-svc] trace=ca1731d097c768d6 campaign=18853 tenant=acme-collections dialed batch size=4877
+2026-11-18T11:59:05Z ERROR [auth-svc] trace=7b3cfc106bc71d7f SAML assertion rejected tenant=contoso-bank reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=56581
+2026-11-18T11:59:25Z INFO  [agent-ws] trace=20afaf9e0f7c59ad agent=15776 tenant=northwind-health websocket connected
+2026-11-18T11:59:35Z INFO  [auth-svc] trace=8a8864c7e29de722 login ok user=86502 tenant=contoso-bank method=oidc
+2026-11-18T11:59:40Z INFO  [dialer-svc] trace=5e6ba4604a832ab5 campaign=54944 tenant=contoso-bank dialed batch size=4944
+2026-11-18T11:59:41Z INFO  [agent-ws] trace=d1b6075581d1d226 agent=41114 tenant=northwind-health websocket connected
+2026-11-18T11:59:59Z ERROR [auth-svc] trace=3385db3be893786d OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=93958
+2026-11-18T12:00:02Z INFO  [agent-ws] trace=54c5f266b1420898 agent=88612 tenant=fabrikam-retail websocket connected
+2026-11-18T12:00:21Z INFO  [auth-svc] trace=298b2e78542060ce login ok user=64879 tenant=contoso-bank method=oidc
+2026-11-18T12:00:25Z INFO  [agent-ws] trace=00f24a96eb821435 agent=38757 tenant=acme-collections websocket connected
+2026-11-18T12:00:33Z INFO  [report-svc] trace=bc0dd6ed7b122ee5 report=41328 tenant=fabrikam-retail generated rows=1748
+2026-11-18T12:00:44Z WARN  [dialer-svc] trace=d37a430a2f2aa5e8 campaign=62469 tenant=fabrikam-retail lines-per-agent=1683 below target
+2026-11-18T12:00:45Z INFO  [agent-ws] trace=1d7d0bb38e0044e2 agent=13934 tenant=acme-collections websocket connected
+2026-11-18T12:00:50Z INFO  [dialer-svc] trace=f9adde7d0b3d58ad campaign=57174 tenant=northwind-health dialed batch size=4799
+2026-11-18T12:00:51Z INFO  [dialer-svc] trace=43125b58e2a868e7 campaign=38697 tenant=contoso-bank dialed batch size=1428
+2026-11-18T12:00:57Z INFO  [agent-ws] trace=2d1368f305808066 agent=35688 tenant=northwind-health websocket connected
+2026-11-18T12:01:06Z ERROR [dialer-svc] trace=c993f819a7a581e8 gRPC call to script-engine failed status=UNAVAILABLE deadline=1126ms campaign=59666 tenant=acme-collections
+2026-11-18T12:01:10Z INFO  [agent-ws] trace=5ea0c5033d7a774e agent=69795 tenant=northwind-health websocket connected
+2026-11-18T12:01:22Z INFO  [auth-svc] trace=e1fa246624f982ec login ok user=25531 tenant=fabrikam-retail method=oidc
+2026-11-18T12:01:27Z WARN  [dialer-svc] trace=5fcf3219b1c12d4b campaign=59570 tenant=northwind-health lines-per-agent=4364 below target
+2026-11-18T12:01:38Z INFO  [auth-svc] trace=3068ffdd965afd0f login ok user=90744 tenant=northwind-health method=oidc
+2026-11-18T12:01:56Z INFO  [dialer-svc] trace=a1243bea0da26154 campaign=42397 tenant=northwind-health dialed batch size=2686
+2026-11-18T12:02:05Z ERROR [auth-svc] trace=a9db47b9ca7ecb33 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=71691
+2026-11-18T12:02:25Z INFO  [dialer-svc] trace=84d621487fa372cd campaign=59055 tenant=fabrikam-retail dialed batch size=4173
+2026-11-18T12:02:40Z INFO  [dialer-svc] trace=f4ac27efb734d467 campaign=73346 tenant=contoso-bank dialed batch size=4306
+2026-11-18T12:02:56Z INFO  [agent-ws] trace=350b0860095ee97c agent=95162 tenant=fabrikam-retail websocket connected
+2026-11-18T12:03:04Z ERROR [auth-svc] trace=6cce4c234e55f3fe SAML assertion rejected tenant=fabrikam-retail reason=AudienceRestriction expected=urn:example:sp actual=urn:example:sp-old user=38651
+2026-11-18T12:03:17Z INFO  [auth-svc] trace=226378ab15b2c2b4 login ok user=82161 tenant=contoso-bank method=oidc
+2026-11-18T12:03:20Z INFO  [dialer-svc] trace=771ad3fe0a8857a5 campaign=86541 tenant=contoso-bank dialed batch size=1887
+2026-11-18T12:03:37Z INFO  [auth-svc] trace=68b1211a6eb8b0e2 login ok user=71282 tenant=fabrikam-retail method=oidc
+2026-11-18T12:03:49Z WARN  [dialer-svc] trace=2df805020653ee85 campaign=60118 tenant=contoso-bank lines-per-agent=2238 below target
+2026-11-18T12:04:04Z INFO  [dialer-svc] trace=d7b4db174b658517 campaign=20802 tenant=acme-collections dialed batch size=2943
+2026-11-18T12:04:21Z INFO  [agent-ws] trace=1e5bc68b193156f5 agent=39850 tenant=acme-collections websocket connected
+2026-11-18T12:04:24Z INFO  [agent-ws] trace=54492845acd3d56f agent=35774 tenant=northwind-health websocket connected
+2026-11-18T12:04:33Z INFO  [dialer-svc] trace=234b20fdff7ca58f campaign=89171 tenant=contoso-bank dialed batch size=1563
+2026-11-18T12:04:51Z ERROR [dialer-svc] trace=ff310f21c87b17d9 gRPC call to script-engine failed status=UNAVAILABLE deadline=2310ms campaign=55433 tenant=acme-collections
+2026-11-18T12:05:04Z ERROR [report-svc] trace=fd411a05833cd4f2 HikariPool-1 - Connection is not available, request timed out after 3868ms tenant=acme-collections
+2026-11-18T12:05:09Z ERROR [auth-svc] trace=840d214b3bd54863 OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=72185
+2026-11-18T12:05:28Z WARN  [dialer-svc] trace=15fbf5dccabaef3c campaign=54650 tenant=fabrikam-retail lines-per-agent=3781 below target
+2026-11-18T12:05:39Z WARN  [agent-ws] trace=73315c49704d628f agent=37470 tenant=fabrikam-retail heartbeat missed count=3423
+2026-11-18T12:05:57Z INFO  [dialer-svc] trace=f17fa5c04e39f65a campaign=26822 tenant=northwind-health dialed batch size=4732
+2026-11-18T12:05:58Z INFO  [agent-ws] trace=6cfbf1736b4d3d1a agent=39555 tenant=contoso-bank websocket connected
+2026-11-18T12:06:11Z INFO  [report-svc] trace=914cc11c05f30bc5 report=86933 tenant=contoso-bank generated rows=2673
+2026-11-18T12:06:13Z ERROR [dialer-svc] trace=cc94d15ca13d2600 gRPC call to script-engine failed status=UNAVAILABLE deadline=2707ms campaign=84473 tenant=northwind-health
+2026-11-18T12:06:33Z ERROR [dialer-svc] trace=88d45ff4104f3fc5 gRPC call to script-engine failed status=UNAVAILABLE deadline=1674ms campaign=61201 tenant=fabrikam-retail
+2026-11-18T12:06:46Z INFO  [dialer-svc] trace=7397d1a1f6419405 campaign=84647 tenant=acme-collections dialed batch size=2695
+2026-11-18T12:06:56Z INFO  [dialer-svc] trace=d393daad0835075f campaign=33283 tenant=acme-collections dialed batch size=4531
+2026-11-18T12:07:16Z INFO  [agent-ws] trace=f686cfa7e94ded1e agent=19108 tenant=northwind-health websocket connected
+2026-11-18T12:07:29Z INFO  [dialer-svc] trace=11ea2c00863ecbe2 campaign=96451 tenant=northwind-health dialed batch size=2386
+2026-11-18T12:07:44Z INFO  [dialer-svc] trace=e8e977f0dc15c7c5 campaign=52830 tenant=acme-collections dialed batch size=1409
+2026-11-18T12:07:58Z INFO  [agent-ws] trace=7a6eaaa56b1d20b9 agent=80313 tenant=acme-collections websocket connected
+2026-11-18T12:08:01Z INFO  [agent-ws] trace=6ea4b4054f4c3f0b agent=36958 tenant=northwind-health websocket connected
+2026-11-18T12:08:17Z INFO  [dialer-svc] trace=b77e5f7a80a233e3 campaign=36604 tenant=contoso-bank dialed batch size=4814
+2026-11-18T12:08:32Z INFO  [dialer-svc] trace=d317d8c91060573a campaign=68422 tenant=acme-collections dialed batch size=1170
+2026-11-18T12:08:45Z INFO  [auth-svc] trace=91b8ff07e9099654 login ok user=53108 tenant=northwind-health method=oidc
+2026-11-18T12:09:01Z INFO  [agent-ws] trace=e188d3d7a573dc30 agent=47737 tenant=acme-collections websocket connected
+2026-11-18T12:09:16Z INFO  [agent-ws] trace=cf5b294dd2cc4853 agent=90350 tenant=contoso-bank websocket connected
+2026-11-18T12:09:22Z INFO  [agent-ws] trace=e92c5b92627967a3 agent=70008 tenant=northwind-health websocket connected
+2026-11-18T12:09:28Z INFO  [report-svc] trace=e2b2de4b3d5cab0e report=15723 tenant=acme-collections generated rows=3225
+2026-11-18T12:09:34Z INFO  [dialer-svc] trace=7e5533bae8a2f417 campaign=38476 tenant=contoso-bank dialed batch size=548
+2026-11-18T12:09:48Z ERROR [agent-ws] trace=1aefff21c161b06c Atmosphere broadcaster closed unexpectedly agent=20031 tenant=acme-collections code=1006
+2026-11-18T12:10:05Z INFO  [report-svc] trace=40b550232a32e553 report=69105 tenant=contoso-bank generated rows=3361
+2026-11-18T12:10:12Z INFO  [agent-ws] trace=b1c9d0dca38cc35f agent=19593 tenant=fabrikam-retail websocket connected
+2026-11-18T12:10:27Z INFO  [agent-ws] trace=02bfaf1c09ab99a3 agent=61992 tenant=fabrikam-retail websocket connected
+2026-11-18T12:10:36Z INFO  [dialer-svc] trace=76d8cbc7bfa93b6e campaign=97856 tenant=northwind-health dialed batch size=2681
+2026-11-18T12:10:52Z INFO  [agent-ws] trace=b6ad478c3e06f427 agent=96117 tenant=acme-collections websocket connected
+2026-11-18T12:11:07Z INFO  [dialer-svc] trace=049ffb5fd6a7aa06 campaign=32359 tenant=contoso-bank dialed batch size=1323
+2026-11-18T12:11:27Z INFO  [dialer-svc] trace=640eb68ebdcf6fd4 campaign=80078 tenant=contoso-bank dialed batch size=1019
+2026-11-18T12:11:33Z INFO  [dialer-svc] trace=5bab96cc70cef646 campaign=30119 tenant=acme-collections dialed batch size=2240
+2026-11-18T12:11:39Z INFO  [dialer-svc] trace=b25db530712ab8eb campaign=38333 tenant=acme-collections dialed batch size=4362
+2026-11-18T12:11:41Z WARN  [agent-ws] trace=0d6b160f71a91c81 agent=50412 tenant=acme-collections heartbeat missed count=3201
+2026-11-18T12:12:01Z INFO  [dialer-svc] trace=e8a442385fe8b710 campaign=42728 tenant=fabrikam-retail dialed batch size=1654
+2026-11-18T12:12:09Z INFO  [dialer-svc] trace=03ba33a0fd42269c campaign=13662 tenant=acme-collections dialed batch size=3456
+2026-11-18T12:12:20Z WARN  [agent-ws] trace=d5dbcbeecc0338d3 agent=22661 tenant=acme-collections heartbeat missed count=1808
+2026-11-18T12:12:26Z INFO  [report-svc] trace=d0ccc1a51b912adc report=77174 tenant=acme-collections generated rows=3407
+2026-11-18T12:12:37Z INFO  [agent-ws] trace=f05d45c76522e8b9 agent=81002 tenant=northwind-health websocket connected
+2026-11-18T12:12:51Z INFO  [dialer-svc] trace=2c72767552c83bfc campaign=56737 tenant=northwind-health dialed batch size=869
+2026-11-18T12:12:52Z INFO  [agent-ws] trace=757256f63677f5b4 agent=61011 tenant=contoso-bank websocket connected
+2026-11-18T12:13:00Z INFO  [dialer-svc] trace=e2ad828b113c9f25 campaign=15759 tenant=contoso-bank dialed batch size=3024
+2026-11-18T12:13:07Z INFO  [agent-ws] trace=fd93754aca90001c agent=80278 tenant=fabrikam-retail websocket connected
+2026-11-18T12:13:26Z INFO  [dialer-svc] trace=a180f402fb3e127f campaign=52513 tenant=acme-collections dialed batch size=4916
+2026-11-18T12:13:39Z INFO  [auth-svc] trace=c2ffd690a2a6861a login ok user=32980 tenant=northwind-health method=oidc
+2026-11-18T12:13:50Z ERROR [script-engine] trace=9bc8d6f60484a1b3 DELETE script_url id=53922 failed: row already deleted by concurrent request tenant=fabrikam-retail
+2026-11-18T12:14:09Z INFO  [agent-ws] trace=fd06875bb462931f agent=87000 tenant=northwind-health websocket connected
+2026-11-18T12:14:10Z INFO  [dialer-svc] trace=6db2094bbce7e298 campaign=40984 tenant=acme-collections dialed batch size=2532
+2026-11-18T12:14:18Z INFO  [auth-svc] trace=4beef1607fac89fe login ok user=59089 tenant=acme-collections method=oidc
+2026-11-18T12:14:25Z INFO  [dialer-svc] trace=b9add00aec648a9b campaign=41203 tenant=northwind-health dialed batch size=312
+2026-11-18T12:14:45Z ERROR [agent-ws] trace=514a36bf47334b73 Atmosphere broadcaster closed unexpectedly agent=27598 tenant=fabrikam-retail code=1006
+2026-11-18T12:14:47Z INFO  [agent-ws] trace=d8d0b8db3aa06694 agent=13105 tenant=fabrikam-retail websocket connected
+2026-11-18T12:14:58Z INFO  [agent-ws] trace=eaecf4e0e81909ce agent=17087 tenant=northwind-health websocket connected
+2026-11-18T12:15:06Z WARN  [dialer-svc] trace=5256cd59857f2f3e campaign=60002 tenant=northwind-health lines-per-agent=4983 below target
+2026-11-18T12:15:12Z INFO  [agent-ws] trace=f42323d911ea8815 agent=74440 tenant=acme-collections websocket connected
+2026-11-18T12:15:19Z INFO  [dialer-svc] trace=2c7604c1177d8b26 campaign=26457 tenant=northwind-health dialed batch size=1674
+2026-11-18T12:15:38Z INFO  [auth-svc] trace=6d1e0d7d140296ee login ok user=76509 tenant=northwind-health method=oidc
+2026-11-18T12:15:53Z INFO  [dialer-svc] trace=9b1911122d2ae08e campaign=65576 tenant=northwind-health dialed batch size=2008
+2026-11-18T12:16:01Z INFO  [dialer-svc] trace=c8028d0edcc7eb51 campaign=45633 tenant=fabrikam-retail dialed batch size=1651
+2026-11-18T12:16:17Z INFO  [dialer-svc] trace=7880adc62af2b718 campaign=59508 tenant=contoso-bank dialed batch size=3264
+2026-11-18T12:16:32Z INFO  [agent-ws] trace=c30dcc74051256b8 agent=73176 tenant=fabrikam-retail websocket connected
+2026-11-18T12:16:45Z INFO  [agent-ws] trace=271dd0f18985c98d agent=88011 tenant=acme-collections websocket connected
+2026-11-18T12:17:03Z INFO  [report-svc] trace=741f55454e4c01f6 report=70771 tenant=contoso-bank generated rows=3118
+2026-11-18T12:17:13Z INFO  [agent-ws] trace=b701492522fbe906 agent=53677 tenant=fabrikam-retail websocket connected
+2026-11-18T12:17:29Z INFO  [dialer-svc] trace=802ddcc4dc956e31 campaign=11682 tenant=northwind-health dialed batch size=36
+2026-11-18T12:17:41Z INFO  [agent-ws] trace=7d5338ca625046c0 agent=58908 tenant=fabrikam-retail websocket connected
+2026-11-18T12:17:51Z INFO  [auth-svc] trace=ebee30cffe12ace5 login ok user=15089 tenant=acme-collections method=oidc
+2026-11-18T12:17:55Z INFO  [agent-ws] trace=41589d90f5044d15 agent=67186 tenant=northwind-health websocket connected
+2026-11-18T12:18:07Z INFO  [agent-ws] trace=62a53193a6a1cc2b agent=17563 tenant=fabrikam-retail websocket connected
+2026-11-18T12:18:21Z INFO  [report-svc] trace=d0290d6bebe55cc4 report=14522 tenant=northwind-health generated rows=3915
+2026-11-18T12:18:33Z INFO  [auth-svc] trace=7499bb6b9afdd464 login ok user=44253 tenant=acme-collections method=oidc
+2026-11-18T12:18:38Z INFO  [dialer-svc] trace=17a15a60c55e6efb campaign=25300 tenant=northwind-health dialed batch size=103
+2026-11-18T12:18:51Z INFO  [agent-ws] trace=6c461d48e041f0a3 agent=34749 tenant=acme-collections websocket connected
+2026-11-18T12:18:57Z WARN  [agent-ws] trace=887fe19cf7ba19f9 agent=75620 tenant=contoso-bank heartbeat missed count=2477
+2026-11-18T12:19:10Z INFO  [auth-svc] trace=9296ae08a2dcb574 login ok user=24322 tenant=fabrikam-retail method=oidc
+2026-11-18T12:19:22Z WARN  [agent-ws] trace=4edfaa12b2f240e3 agent=62162 tenant=contoso-bank heartbeat missed count=1718
+2026-11-18T12:19:23Z ERROR [agent-ws] trace=c614101711e121c7 Atmosphere broadcaster closed unexpectedly agent=22697 tenant=fabrikam-retail code=1006
+2026-11-18T12:19:37Z INFO  [agent-ws] trace=5fe927502d28a2a8 agent=32365 tenant=contoso-bank websocket connected
+2026-11-18T12:19:43Z INFO  [report-svc] trace=f2cfcd6380ab4b7f report=33853 tenant=northwind-health generated rows=3987
+2026-11-18T12:19:47Z INFO  [agent-ws] trace=bffa7a4f0f1972db agent=36337 tenant=northwind-health websocket connected
+2026-11-18T12:19:53Z WARN  [dialer-svc] trace=a0786a1f70d3b5f7 campaign=63581 tenant=northwind-health lines-per-agent=2126 below target
+2026-11-18T12:20:13Z INFO  [dialer-svc] trace=60b2d14b15f0e5ea campaign=48420 tenant=northwind-health dialed batch size=655
+2026-11-18T12:20:17Z INFO  [dialer-svc] trace=7a57772b3c1a8ce2 campaign=86761 tenant=contoso-bank dialed batch size=245
+2026-11-18T12:20:33Z INFO  [auth-svc] trace=c075e119441dde33 login ok user=18002 tenant=acme-collections method=oidc
+2026-11-18T12:20:34Z INFO  [auth-svc] trace=cab285dc85b7b774 login ok user=37665 tenant=acme-collections method=oidc
+2026-11-18T12:20:35Z INFO  [agent-ws] trace=56479889c1c4f618 agent=72027 tenant=contoso-bank websocket connected
+2026-11-18T12:20:55Z INFO  [agent-ws] trace=3d563b0ed11ce5c8 agent=51317 tenant=contoso-bank websocket connected
+2026-11-18T12:21:07Z INFO  [auth-svc] trace=548b9bb7df8200b8 login ok user=56665 tenant=fabrikam-retail method=oidc
+2026-11-18T12:21:11Z INFO  [dialer-svc] trace=1f76043f9a16b853 campaign=13365 tenant=fabrikam-retail dialed batch size=1139
+2026-11-18T12:21:28Z INFO  [dialer-svc] trace=afa9d02c9e4c4be7 campaign=69233 tenant=northwind-health dialed batch size=3020
+2026-11-18T12:21:44Z INFO  [agent-ws] trace=f122d458f521cf35 agent=93633 tenant=northwind-health websocket connected
+2026-11-18T12:21:55Z INFO  [dialer-svc] trace=71be0c72ad8cc85c campaign=52667 tenant=contoso-bank dialed batch size=376
+2026-11-18T12:22:03Z INFO  [auth-svc] trace=f067dba16d8bebc3 login ok user=55656 tenant=fabrikam-retail method=oidc
+2026-11-18T12:22:19Z ERROR [agent-ws] trace=31f090219b6fbe20 Atmosphere broadcaster closed unexpectedly agent=48517 tenant=acme-collections code=1006
+2026-11-18T12:22:24Z ERROR [auth-svc] trace=ac4dcd33d51528af OIDC token exchange failed tenant=contoso-bank error=invalid_grant detail="authorization code expired or already used" user=49498
+2026-11-18T12:22:42Z ERROR [agent-ws] trace=1d9d1d80f47e3ca0 Atmosphere broadcaster closed unexpectedly agent=68495 tenant=fabrikam-retail code=1006
+2026-11-18T12:22:58Z INFO  [auth-svc] trace=c0d528282ba17f78 login ok user=37740 tenant=northwind-health method=oidc
+2026-11-18T12:23:01Z INFO  [dialer-svc] trace=622c636fe713f930 campaign=52795 tenant=acme-collections dialed batch size=1314
+2026-11-18T12:23:10Z INFO  [dialer-svc] trace=aa5ca8cd1f835b8d campaign=97897 tenant=contoso-bank dialed batch size=3903
+2026-11-18T12:23:15Z ERROR [dialer-svc] trace=9372e80dee892190 gRPC call to script-engine failed status=UNAVAILABLE deadline=2728ms campaign=39334 tenant=acme-collections
+2026-11-18T12:23:35Z INFO  [dialer-svc] trace=a460cf44a7674726 campaign=60023 tenant=contoso-bank dialed batch size=3090
+2026-11-18T12:23:53Z ERROR [script-engine] trace=1d9ddb864253fb27 DELETE script_url id=39301 failed: row already deleted by concurrent request tenant=fabrikam-retail
+2026-11-18T12:24:03Z INFO  [dialer-svc] trace=302b0401efed098b campaign=87620 tenant=acme-collections dialed batch size=2789
+2026-11-18T12:24:07Z INFO  [auth-svc] trace=bca6a6b093b0d27e login ok user=59832 tenant=northwind-health method=oidc
+2026-11-18T12:24:08Z INFO  [dialer-svc] trace=c572aa5b51d41f72 campaign=65535 tenant=northwind-health dialed batch size=3181
+2026-11-18T12:24:20Z WARN  [dialer-svc] trace=973d18559a039d06 campaign=96998 tenant=northwind-health lines-per-agent=4259 below target
+2026-11-18T12:24:28Z INFO  [dialer-svc] trace=250b1c5a50e08a81 campaign=70372 tenant=acme-collections dialed batch size=4411
+2026-11-18T12:24:38Z WARN  [agent-ws] trace=488c6ea499f9a338 agent=29323 tenant=fabrikam-retail heartbeat missed count=3735

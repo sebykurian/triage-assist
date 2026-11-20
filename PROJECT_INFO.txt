@@ -1,0 +1,34 @@
+Triage Assist is a working prototype of an AI incident-triage assistant for a contact-center platform. You give it a ticket ID, and it investigates the way a Tier-3 engineer would: it reads the ticket, analyzes logs, matches a runbook and drafts an RCA.
+
+To run with no access to real systems, it uses a fake but realistic “company” stored in the data/ folder. All the data is fictional, and nothing is real customer data.
+
+data/ (what the tools read)
+
+File	Stands in for	Contents
+logs/platform.log	CloudWatch / Splunk	1,500 log lines from 6 services (auth-svc, dialer-svc, agent-ws, report-svc, script-engine) across 4 made-up tenants (contoso-bank, acme-collections…)
+incidents.json	Jira / ServiceNow tickets	4 open incidents (INC-1001 to INC-1004), each with a title, severity, tenant and the customer’s description
+kb/*.md (6 files)	Confluence / knowledge base	Runbooks with symptoms, likely causes, checks and fixes for each failure type
+
+How the logs were made: scripts/generate_sample_logs.py mixes mostly normal INFO lines with planted incident patterns, modeled on problems you know well:
+
+OIDC invalid_grant and SAML audience errors, concentrated on contoso-bank (matches INC-1001)
+dialer → script-engine gRPC UNAVAILABLE, concentrated on acme-collections (INC-1002)
+Hikari connection-pool timeouts across all tenants (INC-1003)
+script DELETE race-condition errors (INC-1004)
+WebSocket 1006 disconnects as background noise, to test whether the agent ignores what’s irrelevant
+
+The seed is fixed, so regenerating gives identical logs, and tests and evals stay repeatable.
+
+What it writes: only reports/INC-xxxx.md, created when write_incident_report runs after you approve it. There’s no database, and every tool call simply reads the files fresh.
+
+How it maps to the real world: all data access goes through src/triage_mcp/core.py. To make it real, you swap one function at a time, for example load_logs() to a CloudWatch Logs Insights query, get_incident() to the Jira API, and search_kb() to Confluence search. The MCP tools, skill, agent and evals stay unchanged. That’s Week 4 of the learning path, and it’s a story you can tell in interviews: “I built it on synthetic data, then connected it to real systems behind the same interface.”
+
+Try it yourself:
+
+bash
+grep -c ERROR data/logs/platform.log
+grep "contoso-bank" data/logs/platform.log | grep ERROR | head -5
+python -m json.tool data/incidents.json | head -20
+cat data/kb/sso-oidc-invalid-grant.md
+
+Read INC-1001 alongside its log lines and runbook, and you’ll see exactly what the agent pieced together in your earlier run.

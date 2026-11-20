@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "triage-assist": {
+      "command": "wsl.exe",
+      "args": ["-d", "Ubuntu-24.04", "--cd", "~/projects/triage-assist", "--",
+               ".venv/bin/python", "-m", "triage_mcp.server"]
+    }
+  }
+}

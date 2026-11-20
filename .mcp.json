@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "triage-assist": {
+      "type": "stdio",
+      "command": ".venv/bin/python",
+      "args": ["-m", "triage_mcp.server"],
+      "env": {
+        "PYTHONPATH": "src"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+# EC2 deployment: MCP server behind Caddy (automatic HTTPS via Let's Encrypt).
+# Usage on the instance:
+#   export MCP_AUTH_TOKEN=$(openssl rand -hex 32)   # keep this somewhere safe
+#   export DOMAIN=mcp.example.com                    # or <ip>.sslip.io for a free hostname
+#   docker compose -f deploy/aws/docker-compose.yml up -d --build
+services:
+  mcp:
+    build:
+      context: ../..
+    environment:
+      MCP_AUTH_TOKEN: ${MCP_AUTH_TOKEN:?set MCP_AUTH_TOKEN}
+      LOG_LEVEL: INFO
+    expose: ["8000"]           # not published to the internet; only Caddy reaches it
+    restart: unless-stopped
+    volumes:
+      - reports:/app/reports
+
+  caddy:
+    image: caddy:2
+    ports: ["80:80", "443:443"]
+    environment:
+      DOMAIN: ${DOMAIN:?set DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    depends_on: [mcp]
+    restart: unless-stopped
+
+volumes:
+  reports:
+  caddy_data:

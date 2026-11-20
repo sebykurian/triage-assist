@@ -1,0 +1,38 @@
+[
+  {
+    "id": "INC-1001",
+    "title": "Contoso Bank agents cannot log in via SSO",
+    "severity": "SEV2",
+    "status": "open",
+    "reported": "2026-11-18T09:12:00Z",
+    "description": "Customer reports agents are redirected back to the login page after signing in with their IdP. Started this morning.",
+    "tenant": "contoso-bank"
+  },
+  {
+    "id": "INC-1002",
+    "title": "Script panel blank for Acme Collections agents",
+    "severity": "SEV2",
+    "status": "open",
+    "reported": "2026-11-18T10:05:00Z",
+    "description": "During outbound campaigns the agent script panel is intermittently blank. Calls continue to connect.",
+    "tenant": "acme-collections"
+  },
+  {
+    "id": "INC-1003",
+    "title": "Reports timing out",
+    "severity": "SEV3",
+    "status": "open",
+    "reported": "2026-11-18T11:30:00Z",
+    "description": "Several customers say scheduled reports fail with a timeout message.",
+    "tenant": null
+  },
+  {
+    "id": "INC-1004",
+    "title": "Agent banner shows script error after URL push",
+    "severity": "SEV4",
+    "status": "open",
+    "reported": "2026-11-18T12:45:00Z",
+    "description": "After a script URL update is pushed, some agents see an error banner, but the script works when reopened.",
+    "tenant": null
+  }
+]

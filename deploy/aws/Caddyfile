@@ -1,0 +1,11 @@
+{$DOMAIN} {
+	encode gzip
+	reverse_proxy mcp:8000 {
+		# Streamable HTTP may hold SSE streams open; don't buffer them.
+		flush_interval -1
+	}
+	log {
+		output stdout
+		format json
+	}
+}
